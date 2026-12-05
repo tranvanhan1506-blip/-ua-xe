@@ -149,7 +149,8 @@ function showMenu(saved) {
   $("ms-start-go").onclick = async (e) => {
     e.currentTarget.blur();
     if (trips[pick.car]) {                                                   // xe đang đi dở: chạy chặng mới thì bỏ hành trình cũ
-      if (!confirm("Bỏ hành trình đang đi dở của xe này và chạy chặng mới?")) return;
+      const { askBox } = await import("./confirm_box.js");
+      if (!(await askBox({ icon: "🛣️", title: "Bỏ hành trình đang đi dở?", text: "Xe này đang đi dở một chặng. Chạy chặng mới thì hành trình cũ sẽ mất.", ok: "Chạy chặng mới", cancel: "Giữ lại", danger: true }))) return;
       await deleteTrip(pick.car); delete trips[pick.car];
     }
     remember(true); launch();

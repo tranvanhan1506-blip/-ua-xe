@@ -29,6 +29,7 @@ import { createAnnouncer, PHRASES } from "./announce.js";
 import { loadQuestions, renderQuestion, SUBJECTS } from "./quiz.js";
 import { getCoins, addCoins, onCoins, getMissionBest, saveMissionRun, getTrips, saveTrip, deleteTrip } from "./storage.js";
 import { createSound } from "../sound.js";
+import { askBox } from "./confirm_box.js";
 import { createDarkSound } from "../dark_sound.js";
 import { createCockpit } from "./lib3d/cockpit.js";
 import { createWeather } from "./lib3d/weather.js";
@@ -1178,12 +1179,12 @@ function restart(auto) {
 }
 $("ms-again").onclick = () => restart(true);
 $("ms-change").onclick = () => restart(false);
-$("ms-start-go").onclick = (e) => {
+$("ms-start-go").onclick = async (e) => {
   e.currentTarget.blur();
   if (APOC && lvIdx(pick.dist) !== LV_MAP && !(resume && resume.seed)) { goStage(true); return; }   // (bảng đang chọn ải khác bản đồ hiện tại)
   if (APOC) try { localStorage.setItem("ms-ai", pick.dist); } catch {}
   if (trips[pick.car]) {                                          // xe đang đi dở: chạy chặng mới thì bỏ hành trình cũ
-    if (!confirm("Bỏ hành trình đang đi dở của xe này và chạy chặng mới?")) return;
+    if (!(await askBox({ icon: "🛣️", title: "Bỏ hành trình đang đi dở?", text: "Xe này đang đi dở một chặng. Chạy chặng mới thì hành trình cũ sẽ mất.", ok: "Chạy chặng mới", cancel: "Giữ lại", danger: true }))) return;
     deleteTrip(pick.car); delete trips[pick.car];
   }
   TRIP = pick.dist * 1000; SUBJ = pick.subj;
@@ -1226,8 +1227,9 @@ function lockTrip() {
 $("ms-exit").onclick = async (e) => {
   e.currentTarget.blur();
   if (!started || finished) return;
-  if (!confirm("Lưu hành trình và thoát?\nLần sau chọn lại xe này để đi tiếp nhé.")) return;
-  input.enabled = false; started = false;
+  const was = input.enabled; input.enabled = false;   // đang hỏi: thả ga, xe không tự chạy
+  if (!(await askBox({ icon: "💾", title: "Lưu hành trình và thoát?", text: "Lần sau chọn lại xe này để đi tiếp từ chỗ đang dừng.", ok: "Lưu và thoát", cancel: "Chơi tiếp" }))) { input.enabled = was; return; }
+  started = false;
   await saveTrip(pick.car, tripData());
   try { sessionStorage.setItem("ms-pick", JSON.stringify({ ...pick, auto: false })); } catch {}
   location.reload();
