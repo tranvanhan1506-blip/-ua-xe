@@ -1,0 +1,265 @@
+/* ---------- Trang nhiệm vụ lái xe (/nhiem-vu) ---------- */
+.ms-pin {
+  position: fixed;
+  z-index: 4;
+  padding: 3px 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, .9);
+  color: #1d3557;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transform: translate(-50%, -100%);
+  pointer-events: none;
+}
+
+/* Đồng hồ tốc độ + chọn xe (góc trên bên trái) */
+.ms-hud {
+  position: fixed;
+  top: 70px;
+  left: 16px;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+.ms-gauge {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  padding: 6px 14px;
+  border-radius: 14px;
+  background: rgba(29, 53, 87, .85);
+  color: #fff;
+}
+.ms-gauge b { font-size: 34px; min-width: 2.2ch; text-align: right; }
+.ms-road { padding: 4px 10px; border-radius: 10px; background: rgba(255, 255, 255, .85); color: #2d6a4f; font-weight: 700; font-size: 14px; }
+.ms-road.off { color: #9d0208; }
+.ms-road.ok { color: #1b4332; background: rgba(216, 243, 220, .95); }
+.ms-pick[hidden] { display: none; }
+.ms-pick { display: flex; gap: 6px; align-items: center; padding: 4px 10px; border-radius: 10px; background: rgba(255, 255, 255, .85); font-size: 14px; }
+.ms-pick select { padding: 3px 6px; border-radius: 8px; border: 2px solid #dee2e6; font-size: 14px; }
+.ms-btn { width: auto; padding: 6px 12px; font-size: 14px; border-radius: 10px; }
+
+/* Bản đồ nhỏ (góc trên bên phải) */
+.ms-mini {
+  position: fixed;
+  top: 70px;
+  right: 16px;
+  z-index: 6;
+  width: 200px;
+  height: 200px;
+  border: 3px solid #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .25);
+}
+
+.ms-toast {
+  position: fixed;
+  top: 42%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 7;
+  padding: 12px 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .95);
+  color: #9d0208;
+  font-size: 20px;
+  font-weight: 700;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .2);
+  pointer-events: none;
+}
+
+/* Nút lái trên màn hình (drive_input.js) */
+.drive-pad {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: calc(var(--taskbar-h, 64px) + 14px);
+  z-index: 6;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.drive-pad-side { display: flex; gap: 14px; pointer-events: auto; }
+.drive-pad button {
+  width: 76px;
+  height: 76px;
+  padding: 0;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, .9);
+  background: rgba(29, 53, 87, .55);
+  color: #fff;
+  font-size: 30px;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.drive-pad button.gas { background: rgba(45, 106, 79, .75); }
+.drive-pad button.brake { background: rgba(157, 2, 8, .65); }
+.drive-pad button.stop { background: rgba(230, 57, 70, .85); font-size: 28px; }
+.drive-pad button.on { transform: scale(.92); filter: brightness(1.3); }
+
+/* Bảng câu hỏi khi gặp chướng ngại vật */
+.ms-quiz {
+  position: fixed;
+  inset: 0;
+  bottom: var(--taskbar-h, 64px);
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 16px 16px;
+  background: rgba(29, 53, 87, .35);
+}
+.ms-quiz[hidden] { display: none; }
+.ms-quiz-card {
+  width: min(620px, 100%);
+  max-height: 100%;
+  overflow: auto;
+  padding: 16px;
+  border-radius: 24px;
+  background: #fff8e1;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, .3);
+  text-align: center;
+  animation: ms-pop .35s ease-out;
+}
+@keyframes ms-pop { from { transform: scale(.85); opacity: 0; } to { transform: none; opacity: 1; } }
+.ms-quiz-title { margin: 0; font-size: 24px; color: #9d0208; }
+.ms-quiz-sub { margin: 4px 0 6px; color: #1d3557; }
+.ms-quiz-dots { display: flex; gap: 8px; justify-content: center; align-items: center; margin-bottom: 10px; font-weight: 700; color: #1d3557; }
+.ms-quiz-dots i { width: 18px; height: 18px; border-radius: 50%; background: #dee2e6; border: 2px solid #adb5bd; }
+.ms-quiz-dots i.on { background: #2ee66b; border-color: #2d6a4f; box-shadow: 0 0 6px #2ee66b; }
+/* Báo trước trạm câu hỏi phía trước */
+.ms-qwarn { position: fixed; top: 178px; left: 50%; transform: translateX(-50%); z-index: 6; padding: 8px 16px; border-radius: 14px; background: rgba(255, 193, 7, .96); color: #5c3c00; font-size: 17px; font-weight: 700; box-shadow: 0 4px 14px rgba(0, 0, 0, .25); white-space: nowrap; pointer-events: none; }
+.ms-qwarn[hidden] { display: none; }
+.ms-quiz-actions { display: flex; gap: 12px; justify-content: center; margin-top: 12px; }
+.ms-quiz-actions .ms-btn { font-size: 18px; padding: 10px 18px; }
+.ms-btn.go { background: #2d6a4f; color: #fff; }
+
+/* Màn chọn nhiệm vụ */
+.ms-start { position: fixed; inset: 0; bottom: var(--taskbar-h, 64px); z-index: 21; display: flex; align-items: center; justify-content: center; padding: 64px 16px 16px; background: rgba(29, 53, 87, .45); }
+.ms-start[hidden] { display: none; }
+.ms-start-card { width: min(900px, 100%); max-height: 100%; overflow: auto; padding: 16px 20px; border-radius: 24px; background: #fff8e1; box-shadow: 0 14px 40px rgba(0, 0, 0, .3); text-align: center; animation: ms-pop .35s ease-out; }
+.ms-start-card h2 { margin: 0 0 4px; color: #1d3557; font-size: 26px; }
+.ms-start-card h3 { margin: 12px 0 6px; color: #2d6a4f; font-size: 18px; text-align: left; }
+.ms-cars { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; }
+.ms-car-btn { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px; border: 3px solid transparent; border-radius: 14px; background: #fff; cursor: pointer; font: inherit; box-shadow: 0 2px 6px rgba(0, 0, 0, .12); }
+.ms-car-btn:hover { transform: translateY(-2px); }
+.ms-car-btn.on { border-color: #2d6a4f; background: #e9f7ef; }
+.ms-car-svg { width: 100%; height: 56px; }
+.ms-car-img { object-fit: contain; }   /* ảnh nhỏ xe GLB (người chơi) */
+.ms-car-btn b { font-size: 13px; color: #1d3557; line-height: 1.2; }
+.ms-tag { font-size: 12px; color: #6c757d; }
+.ms-best { min-height: 16px; font-size: 13px; letter-spacing: 1px; }
+.ms-tripc { font-size: 12px; font-weight: 700; color: #e85d04; }
+.ms-tripc:empty { display: none; }
+.ms-end-record { margin: 4px 0; color: #e85d04; font-size: 20px; font-weight: 700; animation: ms-pop .5s ease-out; }
+.ms-end-record[hidden] { display: none; }
+.ms-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.ms-opts button { width: auto; flex: 0 0 auto; margin: 0; padding: 8px 16px; border: 3px solid transparent; border-radius: 12px; background: #fff; font: inherit; font-size: 17px; font-weight: 700; color: #1d3557; cursor: pointer; box-shadow: 0 2px 6px rgba(0, 0, 0, .12); }
+.ms-opts button.on { border-color: #2d6a4f; background: #e9f7ef; }
+.ms-opts button.locked { opacity: .5; cursor: not-allowed; }   /* ải tận thế chưa mở khoá */
+.ms-opts button small { font-weight: 400; opacity: .75; }
+.ms-mode button[data-v="apoc"].on { border-color: #c92a2a; background: #2b0d0d; color: #ffd8a8; }
+body.apoc .ms-start-card { background: linear-gradient(#2a1a14, #1a1210); color: #f1e3d3; }
+body.apoc .ms-start-card h2, body.apoc .ms-start-card h3 { color: #ffb37a; }
+.ms-arm.auto::after { content: "TỰ ĐỘNG"; position: absolute; left: 50%; bottom: -20px; transform: translateX(-50%); font-size: 11px; font-weight: 800; color: #fff; background: #c92a2a; padding: 1px 6px; border-radius: 6px; white-space: nowrap; }
+.ms-arm { position: relative; }
+.ms-arm.hot { animation: ms-hot .35s infinite alternate; }
+@keyframes ms-hot { from { filter: brightness(1); } to { filter: brightness(1.6) saturate(1.5); } }
+.ms-start-sum { margin: 14px 0 8px; color: #1d3557; font-weight: 700; }
+.ms-btn.big { font-size: 20px; padding: 12px 26px; }
+.ms-end .ms-start-card { width: min(560px, 100%); }
+.ms-stars { display: flex; gap: 10px; justify-content: center; margin: 8px 0; }
+.ms-stars span { font-size: 56px; line-height: 1; filter: grayscale(1) opacity(.3); transform: scale(.6); transition: filter .4s, transform .4s cubic-bezier(.3, 1.8, .5, 1); }
+.ms-stars span.on { filter: none; transform: none; }
+.ms-end-list { margin: 8px auto; padding: 0; list-style: none; text-align: left; width: fit-content; font-size: 17px; color: #1d3557; }
+.ms-end-list li { margin: 6px 0; }
+.ms-end-stats { color: #495057; font-size: 15px; }
+
+/* Bảng chỉ đường (trên giữa màn hình): mũi tên + chữ + khoảng cách + đèn giao thông */
+.ms-nav {
+  position: fixed;
+  top: 118px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 6;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 16px;
+  background: rgba(21, 101, 192, .92);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .25);
+}
+.ms-nav[hidden] { display: none; }
+.ms-nav.wrong { background: rgba(198, 40, 40, .95); }
+.ms-nav-arrow { font-size: 34px; line-height: 1; }
+.ms-nav b { display: block; font-size: 18px; }
+.ms-nav small { font-size: 14px; opacity: .9; }
+.ms-light { display: flex; flex-direction: column; gap: 3px; padding: 4px; border-radius: 8px; background: #212529; }
+.ms-light:empty { display: none; }
+.ms-light i { width: 14px; height: 14px; border-radius: 50%; background: #444; }
+.ms-light i.on.red { background: #ff3b3b; box-shadow: 0 0 8px #ff3b3b; }
+.ms-light i.on.yellow { background: #ffc000; box-shadow: 0 0 8px #ffc000; }
+.ms-light i.on.green { background: #2ee66b; box-shadow: 0 0 8px #2ee66b; }
+
+/* Tiền vàng + hiệu ứng đồng tiền bay lên */
+.ms-coins { padding: 4px 12px; border-radius: 12px; background: linear-gradient(180deg, #ffe066, #fab005); color: #5c3c00; font-size: 18px; box-shadow: 0 2px 6px rgba(0, 0, 0, .2); }
+.ms-coins.bump { animation: ms-bump .5s ease-out; }
+@keyframes ms-bump { 40% { transform: scale(1.25); } }
+.ms-coin-fly {
+  position: fixed;
+  z-index: 30;
+  font-size: 30px;
+  font-weight: 800;
+  color: #f59f00;
+  text-shadow: 0 2px 0 #fff, 0 0 8px rgba(0, 0, 0, .3);
+  pointer-events: none;
+  animation: ms-fly 1.4s ease-out forwards;
+}
+.ms-coin-fly.minus { color: #e03131; }
+@keyframes ms-fly { from { transform: translate(-50%, 0) scale(.6); opacity: 0; } 20% { opacity: 1; transform: translate(-50%, -10px) scale(1.1); } to { transform: translate(-50%, -110px) scale(1); opacity: 0; } }
+
+/* Đồng hồ xăng */
+.ms-fuel { display: flex; gap: 6px; align-items: center; padding: 4px 10px; border-radius: 10px; background: rgba(255, 255, 255, .88); font-size: 14px; color: #1d3557; }
+.ms-fuel i { position: relative; width: 90px; height: 12px; border-radius: 6px; background: #dee2e6; overflow: hidden; }
+.ms-fuel b { position: absolute; inset: 0 auto 0 0; width: 100%; border-radius: 6px; background: linear-gradient(90deg, #2f9e44, #8ce99a); transition: width .3s; }
+.ms-fuel.low b { background: linear-gradient(90deg, #e03131, #ff8787); }
+.ms-fuel.low { animation: ms-blink 1s infinite; }
+@keyframes ms-blink { 50% { background: #ffe3e3; } }
+/* Nút hành động lớn giữa dưới màn hình (đổ xăng, gọi cứu hộ...) */
+.ms-actions { position: fixed; left: 50%; bottom: calc(var(--taskbar-h, 64px) + 24px); transform: translateX(-50%); z-index: 8; display: flex; gap: 12px; }
+.ms-btn.big { font-size: 20px; padding: 12px 22px; border-radius: 16px; background: #1c7ed6; color: #fff; box-shadow: 0 6px 16px rgba(0, 0, 0, .25); }
+.ms-btn.big.warn { background: #e8590c; }
+.ms-btn.big[hidden] { display: none; }
+
+/* Nút điện thoại gọi cứu hộ (phải, trên nút ga) - nhấp nháy khi xe hỏng / hết xăng */
+.ms-phone {
+  position: fixed; right: 24px; bottom: calc(var(--taskbar-h, 64px) + 110px); z-index: 8;
+  width: 64px; height: 64px; padding: 0; border-radius: 50%;
+  border: 3px solid #fff; background: #2b8a3e; color: #fff; font-size: 30px; box-shadow: 0 6px 16px rgba(0, 0, 0, .3);
+}
+.ms-phone.ring { animation: ms-ring 0.9s infinite; background: #e8590c; }
+.ms-phone:disabled { opacity: .5; }
+@keyframes ms-ring { 0%, 100% { transform: rotate(0); } 15% { transform: rotate(-18deg) scale(1.1); } 30% { transform: rotate(18deg) scale(1.1); } 45% { transform: rotate(0); } }
+/* Màn hình tối dần khi chuyển cảnh */
+.ms-fade { position: fixed; inset: 0; z-index: 25; background: #000; opacity: 0; pointer-events: none; transition: opacity .6s; }
+.ms-fade.on { opacity: 1; }
+
+/* nút súng / chiêu nổ (xe chiến đấu, nâng ở gara) */
+.ms-arms { position: fixed; right: 22px; bottom: calc(var(--taskbar-h, 64px) + 150px); z-index: 9; display: flex; gap: 14px; }
+.ms-arm { width: 74px; height: 74px; border-radius: 50%; border: 4px solid #fff; font-size: 34px; background: #c92a2a; color: #fff; box-shadow: 0 6px 16px rgba(0, 0, 0, .3); cursor: pointer; touch-action: none; }
+.ms-arm[hidden] { display: none; }
+.ms-arm.on { transform: scale(.92); background: #f03e3e; }
+#ms-blast { background: #495057; }
+#ms-blast.ready { background: #1c7ed6; box-shadow: 0 0 18px #4dabf7; }
+
+/* tận thế: thanh máu trùm cuối chặng */
+#ms-boss { position: fixed; top: 64px; left: 50%; transform: translateX(-50%); z-index: 30; width: min(520px, 70vw); text-align: center; pointer-events: none; }
+#ms-boss b { display: block; color: #ffd8c2; font: 800 15px "Segoe UI", sans-serif; letter-spacing: .08em; text-shadow: 0 2px 6px #000; margin-bottom: 4px; }
+#ms-boss i { display: block; height: 14px; border-radius: 8px; background: rgba(20, 6, 6, .75); border: 2px solid #7a1f1f; overflow: hidden; }
+#ms-boss u { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #ff3b3b, #ff9a3a); transition: width .2s; }

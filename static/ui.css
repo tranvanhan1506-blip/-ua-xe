@@ -1,0 +1,205 @@
+/* Giao diện dùng chung: thanh trên cùng, taskbar (templates/_ui.html) */
+:root { --taskbar-h: 58px; }
+
+/* ---------- Thanh trên cùng ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background: rgba(255, 255, 255, .75);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, .06);
+}
+.brand { font-weight: 800; font-size: 20px; }
+.topbar a { color: #e63946; }
+
+/* ---------- Taskbar dưới đáy ---------- */
+.taskbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--taskbar-h);
+  z-index: 30;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  background: rgba(29, 53, 87, .88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, .15);
+}
+
+.taskbar .tb-btn {
+  width: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 18px;
+  border: 0;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .14);
+  color: #fff;
+  font: 600 15px "Segoe UI", system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .15s, transform .15s;
+}
+.taskbar .tb-btn:hover,
+.taskbar .tb-btn[aria-expanded="true"] { background: rgba(255, 255, 255, .28); transform: translateY(-2px); box-shadow: none; }
+.taskbar .tb-btn:focus-visible { outline: 3px solid #ffd166; outline-offset: 2px; }
+
+.tb-badge {
+  min-width: 22px;
+  padding: 1px 7px;
+  border-radius: 11px;
+  background: #e63946;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Danh sách xe bật lên */
+.tb-menu {
+  position: absolute;
+  bottom: calc(var(--taskbar-h) + 10px);
+  left: 50%;
+  width: min(560px, calc(100vw - 32px));
+  transform: translateX(-50%);
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .95);
+  box-shadow: 0 16px 40px rgba(29, 53, 87, .3);
+  animation: pop .25s ease-out;
+}
+.tb-menu[hidden] { display: none; }
+.tb-menu-title { margin-bottom: 10px; font-weight: 700; color: #1d3557; text-align: center; }
+.tb-menu-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+.tb-menu form { margin: 0; }
+
+.taskbar .tb-item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 8px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  background: #f1faee;
+  color: #1d3557;
+  font: 600 14px "Segoe UI", system-ui, sans-serif;
+  cursor: pointer;
+  transition: border-color .15s, transform .15s;
+}
+.taskbar .tb-item:hover,
+.taskbar .tb-item:focus-visible { border-color: #f77f00; transform: translateY(-2px); box-shadow: none; outline: none; }
+.tb-icon { width: 100%; max-width: 110px; }
+.tb-item:hover .tb-icon .wheel { animation: spin .5s linear infinite; }
+
+/* ---------- Bảng thông tin xe (templates/_ui.html: vehicle_panel) ---------- */
+.car-panel {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--taskbar-h) + 14px);
+  transform: translateX(-50%);
+  width: min(680px, calc(100vw - 32px));
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 12px 32px rgba(29, 53, 87, .25);
+}
+.car-info { flex: 1; min-width: 0; text-align: center; }
+.car-count { font-size: 13px; color: #6c757d; font-weight: 600; }
+.car-info h2 { margin: 2px 0 4px; color: #1d3557; font-size: 24px; }
+.car-info p { margin: 6px 0 10px; font-size: 14px; color: #457b9d; }
+
+.car-panel button { width: auto; }
+.car-panel .nav {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 18px;
+}
+.car-panel .car-en {
+  padding: 3px 12px;
+  border-radius: 20px;
+  background: #e0fbfc;
+  color: #1d7874;
+  font-size: 15px;
+}
+.car-panel .car-en:hover { box-shadow: none; }
+.car-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.car-actions form { margin: 0; }
+.car-actions button { padding: 9px 16px; font-size: 15px; }
+.car-actions .buy { background: linear-gradient(135deg, #f77f00, #e63946); }
+
+.car-panel[hidden] { display: none; }
+.car-info { position: relative; }
+.car-panel .car-close {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 50%;
+  background: #adb5bd;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .topbar { padding: 10px 16px; }
+  .car-panel { gap: 6px; padding: 10px; }
+  .car-panel .nav { width: 38px; height: 38px; }
+  .car-info h2 { font-size: 19px; }
+  .car-info p { display: none; }
+  .taskbar .tb-btn { padding: 8px 12px; font-size: 14px; }
+}
+.car-panel .car-drive-hint {
+  margin: 6px 0 0;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: #fff3bf;
+  color: #7c5e10;
+  font-size: 14px;
+}
+
+/* ---------- Màn hình chờ dựng bản đồ (macro loader, static/loader.js) ---------- */
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(160deg, #a8d8f0, #e8f5e9);
+  transition: opacity .5s;
+}
+.loader.done { opacity: 0; pointer-events: none; }
+.loader-box { width: min(420px, 84vw); text-align: center; }
+.loader-title { margin-bottom: 18px; font-size: 26px; font-weight: 800; color: #1d3557; }
+.loader-track { height: 18px; border-radius: 9px; background: rgba(255, 255, 255, .8); overflow: hidden; box-shadow: inset 0 1px 3px rgba(0, 0, 0, .15); }
+.loader-bar { width: 0; height: 100%; border-radius: 9px; background: linear-gradient(90deg, #2a9d8f, #e9c46a); transition: width .25s; }
+.loader-info { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; color: #1d3557; font-size: 15px; }
+.loader.error .loader-bar { background: #e63946; }
+.loader-retry { margin-top: 16px; }

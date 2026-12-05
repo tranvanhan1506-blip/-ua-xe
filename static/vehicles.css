@@ -1,0 +1,15 @@
+/* Kiểu dáng các bộ phận xe (templates/_vehicles.html) - dùng ở mọi trang có xe */
+.wheel { transform-box: fill-box; transform-origin: center; }
+
+.smoke circle {
+  fill: #adb5bd;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Điểm xoay của các bộ phận chuyển động */
+.tip  { transform-origin: 30px 112px; transition: transform .8s ease-in-out; }  /* thùng xe ben */
+.arm  { transform-origin: 140px 78px; }                                         /* tay máy xúc */
+.boom { transform-origin: 150px 71px; transition: transform 1s ease-in-out; }   /* cần cẩu */
+.ladder { transform-origin: 160px 46px; transition: transform 1s ease-in-out; } /* thang xe cứu hỏa */

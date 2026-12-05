@@ -1,0 +1,93 @@
+/* =========================================================
+   Chuyển động dùng chung: gắn class anim-* vào phần tử nào cũng được.
+   Chỉnh tốc độ / độ trễ bằng biến CSS: style="--speed: 9s; --delay: -2s"
+   ========================================================= */
+
+/* ---------- Class dùng chung ---------- */
+.anim-sky   { animation: sky   var(--speed, 20s) ease-in-out var(--delay, 0s) infinite alternate; }
+.anim-glow  { animation: glow  var(--speed, 4s)  ease-in-out var(--delay, 0s) infinite alternate; }
+.anim-drift { animation: drift var(--speed, 50s) linear      var(--delay, 0s) infinite; }  /* trôi ngang (mây) */
+.anim-fly   { animation: fly   var(--speed, 26s) linear      var(--delay, 0s) infinite; }  /* bay lượn (chim) */
+.anim-flap  { transform-origin: center; animation: flap .5s ease-in-out infinite alternate; } /* vỗ cánh */
+.anim-fall  { animation: fall  var(--speed, 12s) linear      var(--delay, 0s) infinite; }  /* rơi (lá) */
+.anim-bob   { animation: bob   var(--speed, 1.4s) ease-in-out var(--delay, 0s) infinite; } /* nhún lên xuống */
+.anim-drive { animation: drive var(--speed, 9s)  linear      var(--delay, 0s) infinite; }  /* chạy ngang màn hình */
+.anim-blink { animation: blink var(--speed, .6s) steps(1) var(--delay, 0s) infinite; }        /* nhấp nháy (đèn) */
+.anim-pop   { animation: pop .6s ease-out; }                                        /* hiện ra (khung đăng nhập) */
+.anim-spin  { transform-box: fill-box; transform-origin: center;
+              animation: spin var(--speed, .5s) linear infinite; }                         /* quay tròn */
+
+/* Gắn lên cả chiếc xe: bánh quay, ống xả nhả khói */
+.anim-wheels .wheel { animation: spin var(--wheel-speed, .5s) linear infinite; }
+.anim-smoke .smoke circle { animation: puff 1.2s ease-out infinite; }
+.anim-smoke .smoke circle:nth-child(2) { animation-delay: .4s; }
+.anim-smoke .smoke circle:nth-child(3) { animation-delay: .8s; }
+
+/* ---------- Keyframes ---------- */
+@keyframes sky {
+  from { background-position: 0 0; }
+  to   { background-position: 0 100%; }
+}
+@keyframes glow {
+  to { box-shadow: 0 0 90px 45px rgba(255, 210, 80, .75); transform: scale(1.05); }
+}
+@keyframes drift {
+  from { transform: translateX(-260px); }
+  to   { transform: translateX(110vw); }
+}
+@keyframes fly {
+  0%   { transform: translate(-60px, 0); }
+  50%  { transform: translate(50vw, -40px); }
+  100% { transform: translate(110vw, 10px); }
+}
+@keyframes flap {
+  to { transform: scaleY(.4); }
+}
+@keyframes fall {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+  10%  { opacity: 1; }
+  50%  { transform: translate(60px, 50vh) rotate(180deg); }
+  100% { transform: translate(-30px, 105vh) rotate(360deg); opacity: .8; }
+}
+@keyframes bob { 50% { transform: translateY(10px); } }
+@keyframes drive {
+  from { transform: translateX(-200px); }
+  to   { transform: translateX(calc(100vw + 20px)); }
+}
+@keyframes blink { 50% { opacity: .2; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes puff {
+  from { opacity: .9; transform: translate(0, 0) scale(.5); }
+  to   { opacity: 0;  transform: translate(-16px, -28px) scale(1.8); }
+}
+
+/* Chuyển động riêng của xe (dùng khi rê chuột / bấm vào xe) */
+@keyframes idle { to { transform: translateY(-2px); } }
+@keyframes dig {
+  from { transform: rotate(-6deg); }
+  to   { transform: rotate(16deg); }
+}
+@keyframes mix { to { transform: translateX(30px); } }
+@keyframes vroom {
+  0%   { transform: none; }
+  25%  { transform: translateX(-8px) scale(.97); }
+  55%  { transform: translateX(16px) scale(1.05); }
+  100% { transform: none; }
+}
+
+/* Hiệu ứng khi bấm */
+@keyframes ripple { to { transform: scale(18); opacity: 0; } }
+@keyframes bubble {
+  0%   { opacity: 0; transform: translate(-50%, 10px) scale(.6); }
+  15%  { opacity: 1; transform: translate(-50%, 0) scale(1.1); }
+  25%  { transform: translate(-50%, 0) scale(1); }
+  80%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -14px); }
+}
+@keyframes pop {
+  from { opacity: 0; transform: translateY(20px) scale(.97); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; }
+}

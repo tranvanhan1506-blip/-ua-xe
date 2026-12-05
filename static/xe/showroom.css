@@ -1,0 +1,21 @@
+/* ---------- Trang cửa hàng xe ---------- */
+body.showroom { display: block; height: 100vh; overflow: hidden; }
+#stage { position: fixed; inset: 0; bottom: var(--taskbar-h); }
+#stage canvas { display: block; }
+
+.back-town {
+  position: fixed;
+  top: 70px;
+  left: 16px;
+  z-index: 5;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .85);
+  color: #1d3557;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .12);
+}
+
+@media (max-width: 600px) {
+  .back-town { top: 62px; }
+}

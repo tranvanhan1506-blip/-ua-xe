@@ -1,0 +1,5694 @@
+[
+ {
+  "id": "toan-001",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu ngôi sao?",
+  "say": "Có bao nhiêu ngôi sao?",
+  "lang": "vi",
+  "image": "⭐⭐",
+  "options": [
+   "2",
+   "6",
+   "1",
+   "5"
+  ],
+  "answer": "2",
+  "explain": "Đếm lần lượt từng ngôi sao: có 2 ngôi sao."
+ },
+ {
+  "id": "toan-002",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu con chó?",
+  "say": "Có bao nhiêu con chó?",
+  "lang": "vi",
+  "image": "🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶",
+  "options": [
+   "6",
+   "8",
+   "7",
+   "10"
+  ],
+  "answer": "10",
+  "explain": "Đếm lần lượt từng con chó: có 10 con chó."
+ },
+ {
+  "id": "toan-003",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu quả táo?",
+  "say": "Có bao nhiêu quả táo?",
+  "lang": "vi",
+  "image": "🍎🍎🍎🍎🍎🍎🍎🍎",
+  "options": [
+   "8",
+   "7",
+   "6",
+   "10"
+  ],
+  "answer": "8",
+  "explain": "Đếm lần lượt từng quả táo: có 8 quả táo."
+ },
+ {
+  "id": "toan-004",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu ngôi sao?",
+  "say": "Có bao nhiêu ngôi sao?",
+  "lang": "vi",
+  "image": "⭐⭐⭐⭐⭐⭐",
+  "options": [
+   "7",
+   "9",
+   "8",
+   "6"
+  ],
+  "answer": "6",
+  "explain": "Đếm lần lượt từng ngôi sao: có 6 ngôi sao."
+ },
+ {
+  "id": "toan-005",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu con vịt?",
+  "say": "Có bao nhiêu con vịt?",
+  "lang": "vi",
+  "image": "🦆🦆",
+  "options": [
+   "4",
+   "6",
+   "2",
+   "3"
+  ],
+  "answer": "2",
+  "explain": "Đếm lần lượt từng con vịt: có 2 con vịt."
+ },
+ {
+  "id": "toan-006",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu cái bút chì?",
+  "say": "Có bao nhiêu cái bút chì?",
+  "lang": "vi",
+  "image": "✏️",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "5"
+  ],
+  "answer": "1",
+  "explain": "Đếm lần lượt từng cái bút chì: có 1 cái bút chì."
+ },
+ {
+  "id": "toan-007",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu con vịt?",
+  "say": "Có bao nhiêu con vịt?",
+  "lang": "vi",
+  "image": "🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆",
+  "options": [
+   "10",
+   "6",
+   "9",
+   "7"
+  ],
+  "answer": "10",
+  "explain": "Đếm lần lượt từng con vịt: có 10 con vịt."
+ },
+ {
+  "id": "toan-008",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu quả chuối?",
+  "say": "Có bao nhiêu quả chuối?",
+  "lang": "vi",
+  "image": "🍌🍌🍌🍌🍌🍌🍌",
+  "options": [
+   "6",
+   "9",
+   "8",
+   "7"
+  ],
+  "answer": "7",
+  "explain": "Đếm lần lượt từng quả chuối: có 7 quả chuối."
+ },
+ {
+  "id": "toan-009",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu quả táo?",
+  "say": "Có bao nhiêu quả táo?",
+  "lang": "vi",
+  "image": "🍎🍎🍎",
+  "options": [
+   "6",
+   "3",
+   "7",
+   "1"
+  ],
+  "answer": "3",
+  "explain": "Đếm lần lượt từng quả táo: có 3 quả táo."
+ },
+ {
+  "id": "toan-010",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu con gà?",
+  "say": "Có bao nhiêu con gà?",
+  "lang": "vi",
+  "image": "🐔🐔🐔🐔🐔🐔🐔🐔",
+  "options": [
+   "8",
+   "4",
+   "9",
+   "7"
+  ],
+  "answer": "8",
+  "explain": "Đếm lần lượt từng con gà: có 8 con gà."
+ },
+ {
+  "id": "toan-011",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu con vịt?",
+  "say": "Có bao nhiêu con vịt?",
+  "lang": "vi",
+  "image": "🦆🦆🦆🦆🦆",
+  "options": [
+   "8",
+   "9",
+   "5",
+   "4"
+  ],
+  "answer": "5",
+  "explain": "Đếm lần lượt từng con vịt: có 5 con vịt."
+ },
+ {
+  "id": "toan-012",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu quả táo?",
+  "say": "Có bao nhiêu quả táo?",
+  "lang": "vi",
+  "image": "🍎🍎🍎🍎🍎",
+  "options": [
+   "5",
+   "1",
+   "2",
+   "7"
+  ],
+  "answer": "5",
+  "explain": "Đếm lần lượt từng quả táo: có 5 quả táo."
+ },
+ {
+  "id": "toan-013",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu con gà?",
+  "say": "Có bao nhiêu con gà?",
+  "lang": "vi",
+  "image": "🐔🐔🐔🐔🐔🐔",
+  "options": [
+   "6",
+   "7",
+   "8",
+   "5"
+  ],
+  "answer": "6",
+  "explain": "Đếm lần lượt từng con gà: có 6 con gà."
+ },
+ {
+  "id": "toan-014",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu con vịt?",
+  "say": "Có bao nhiêu con vịt?",
+  "lang": "vi",
+  "image": "🦆🦆🦆🦆🦆🦆🦆",
+  "options": [
+   "5",
+   "7",
+   "9",
+   "3"
+  ],
+  "answer": "7",
+  "explain": "Đếm lần lượt từng con vịt: có 7 con vịt."
+ },
+ {
+  "id": "toan-015",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu cái bút chì?",
+  "say": "Có bao nhiêu cái bút chì?",
+  "lang": "vi",
+  "image": "✏️✏️✏️✏️✏️✏️✏️✏️",
+  "options": [
+   "9",
+   "10",
+   "8",
+   "6"
+  ],
+  "answer": "8",
+  "explain": "Đếm lần lượt từng cái bút chì: có 8 cái bút chì."
+ },
+ {
+  "id": "toan-016",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu quả cam?",
+  "say": "Có bao nhiêu quả cam?",
+  "lang": "vi",
+  "image": "🍊🍊🍊🍊🍊🍊🍊🍊",
+  "options": [
+   "10",
+   "7",
+   "8",
+   "6"
+  ],
+  "answer": "8",
+  "explain": "Đếm lần lượt từng quả cam: có 8 quả cam."
+ },
+ {
+  "id": "toan-017",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu con cá?",
+  "say": "Có bao nhiêu con cá?",
+  "lang": "vi",
+  "image": "🐟🐟🐟🐟🐟🐟🐟",
+  "options": [
+   "3",
+   "9",
+   "6",
+   "7"
+  ],
+  "answer": "7",
+  "explain": "Đếm lần lượt từng con cá: có 7 con cá."
+ },
+ {
+  "id": "toan-018",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu con gà?",
+  "say": "Có bao nhiêu con gà?",
+  "lang": "vi",
+  "image": "🐔🐔🐔🐔🐔🐔🐔🐔🐔🐔",
+  "options": [
+   "10",
+   "7",
+   "8",
+   "6"
+  ],
+  "answer": "10",
+  "explain": "Đếm lần lượt từng con gà: có 10 con gà."
+ },
+ {
+  "id": "toan-019",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu quả chuối?",
+  "say": "Có bao nhiêu quả chuối?",
+  "lang": "vi",
+  "image": "🍌🍌🍌🍌🍌🍌🍌🍌",
+  "options": [
+   "9",
+   "6",
+   "5",
+   "8"
+  ],
+  "answer": "8",
+  "explain": "Đếm lần lượt từng quả chuối: có 8 quả chuối."
+ },
+ {
+  "id": "toan-020",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu quả chuối?",
+  "say": "Có bao nhiêu quả chuối?",
+  "lang": "vi",
+  "image": "🍌🍌🍌🍌🍌🍌",
+  "options": [
+   "7",
+   "10",
+   "6",
+   "5"
+  ],
+  "answer": "6",
+  "explain": "Đếm lần lượt từng quả chuối: có 6 quả chuối."
+ },
+ {
+  "id": "toan-021",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu con chó?",
+  "say": "Có bao nhiêu con chó?",
+  "lang": "vi",
+  "image": "🐶🐶🐶🐶🐶",
+  "options": [
+   "8",
+   "6",
+   "5",
+   "9"
+  ],
+  "answer": "5",
+  "explain": "Đếm lần lượt từng con chó: có 5 con chó."
+ },
+ {
+  "id": "toan-022",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu con gà?",
+  "say": "Có bao nhiêu con gà?",
+  "lang": "vi",
+  "image": "🐔🐔🐔🐔🐔",
+  "options": [
+   "1",
+   "7",
+   "3",
+   "5"
+  ],
+  "answer": "5",
+  "explain": "Đếm lần lượt từng con gà: có 5 con gà."
+ },
+ {
+  "id": "toan-023",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu chiếc ô tô?",
+  "say": "Có bao nhiêu chiếc ô tô?",
+  "lang": "vi",
+  "image": "🚗🚗🚗🚗🚗🚗",
+  "options": [
+   "6",
+   "4",
+   "5",
+   "10"
+  ],
+  "answer": "6",
+  "explain": "Đếm lần lượt từng chiếc ô tô: có 6 chiếc ô tô."
+ },
+ {
+  "id": "toan-024",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu quả bóng bay?",
+  "say": "Có bao nhiêu quả bóng bay?",
+  "lang": "vi",
+  "image": "🎈🎈🎈🎈🎈",
+  "options": [
+   "5",
+   "2",
+   "3",
+   "6"
+  ],
+  "answer": "5",
+  "explain": "Đếm lần lượt từng quả bóng bay: có 5 quả bóng bay."
+ },
+ {
+  "id": "toan-025",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu quả bóng bay?",
+  "say": "Có bao nhiêu quả bóng bay?",
+  "lang": "vi",
+  "image": "🎈🎈🎈🎈🎈🎈🎈🎈",
+  "options": [
+   "8",
+   "6",
+   "5",
+   "7"
+  ],
+  "answer": "8",
+  "explain": "Đếm lần lượt từng quả bóng bay: có 8 quả bóng bay."
+ },
+ {
+  "id": "toan-026",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu quả cam?",
+  "say": "Có bao nhiêu quả cam?",
+  "lang": "vi",
+  "image": "🍊🍊🍊🍊🍊",
+  "options": [
+   "9",
+   "5",
+   "7",
+   "3"
+  ],
+  "answer": "5",
+  "explain": "Đếm lần lượt từng quả cam: có 5 quả cam."
+ },
+ {
+  "id": "toan-027",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu ngôi sao?",
+  "say": "Có bao nhiêu ngôi sao?",
+  "lang": "vi",
+  "image": "⭐⭐⭐⭐⭐",
+  "options": [
+   "9",
+   "6",
+   "5",
+   "3"
+  ],
+  "answer": "5",
+  "explain": "Đếm lần lượt từng ngôi sao: có 5 ngôi sao."
+ },
+ {
+  "id": "toan-028",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu quả chuối?",
+  "say": "Có bao nhiêu quả chuối?",
+  "lang": "vi",
+  "image": "🍌🍌🍌🍌🍌🍌🍌🍌🍌",
+  "options": [
+   "6",
+   "9",
+   "8",
+   "7"
+  ],
+  "answer": "9",
+  "explain": "Đếm lần lượt từng quả chuối: có 9 quả chuối."
+ },
+ {
+  "id": "toan-029",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu bông hoa?",
+  "say": "Có bao nhiêu bông hoa?",
+  "lang": "vi",
+  "image": "🌸🌸🌸🌸🌸",
+  "options": [
+   "2",
+   "9",
+   "4",
+   "5"
+  ],
+  "answer": "5",
+  "explain": "Đếm lần lượt từng bông hoa: có 5 bông hoa."
+ },
+ {
+  "id": "toan-030",
+  "subject": "toan",
+  "topic": "Đếm số lượng",
+  "level": 1,
+  "type": "count",
+  "prompt": "Có bao nhiêu cái bút chì?",
+  "say": "Có bao nhiêu cái bút chì?",
+  "lang": "vi",
+  "image": "✏️✏️✏️✏️✏️✏️✏️",
+  "options": [
+   "3",
+   "7",
+   "10",
+   "4"
+  ],
+  "answer": "7",
+  "explain": "Đếm lần lượt từng cái bút chì: có 7 cái bút chì."
+ },
+ {
+  "id": "toan-031",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Viết số: \"bốn\"",
+  "say": "Viết số bốn",
+  "lang": "vi",
+  "text": "___",
+  "answer": "4",
+  "accept": [
+   "4"
+  ],
+  "options": [
+   "6",
+   "2",
+   "4",
+   "1"
+  ],
+  "explain": "\"bốn\" viết là 4."
+ },
+ {
+  "id": "toan-032",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Số 6 đọc là gì?",
+  "say": "Số 6 đọc là gì?",
+  "lang": "vi",
+  "options": [
+   "bốn",
+   "bảy",
+   "không",
+   "sáu"
+  ],
+  "answer": "sáu",
+  "explain": "Số 6 đọc là \"sáu\"."
+ },
+ {
+  "id": "toan-033",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Viết số: \"không\"",
+  "say": "Viết số không",
+  "lang": "vi",
+  "text": "___",
+  "answer": "0",
+  "accept": [
+   "0"
+  ],
+  "options": [
+   "0",
+   "4",
+   "3",
+   "1"
+  ],
+  "explain": "\"không\" viết là 0."
+ },
+ {
+  "id": "toan-034",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Số 9 đọc là gì?",
+  "say": "Số 9 đọc là gì?",
+  "lang": "vi",
+  "options": [
+   "mười",
+   "chín",
+   "sáu",
+   "không"
+  ],
+  "answer": "chín",
+  "explain": "Số 9 đọc là \"chín\"."
+ },
+ {
+  "id": "toan-035",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Viết số: \"chín\"",
+  "say": "Viết số chín",
+  "lang": "vi",
+  "text": "___",
+  "answer": "9",
+  "accept": [
+   "9"
+  ],
+  "options": [
+   "7",
+   "8",
+   "10",
+   "9"
+  ],
+  "explain": "\"chín\" viết là 9."
+ },
+ {
+  "id": "toan-036",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Số 8 đọc là gì?",
+  "say": "Số 8 đọc là gì?",
+  "lang": "vi",
+  "options": [
+   "mười",
+   "bốn",
+   "tám",
+   "sáu"
+  ],
+  "answer": "tám",
+  "explain": "Số 8 đọc là \"tám\"."
+ },
+ {
+  "id": "toan-037",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Số 4 đọc là gì?",
+  "say": "Số 4 đọc là gì?",
+  "lang": "vi",
+  "options": [
+   "bảy",
+   "không",
+   "bốn",
+   "sáu"
+  ],
+  "answer": "bốn",
+  "explain": "Số 4 đọc là \"bốn\"."
+ },
+ {
+  "id": "toan-038",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Viết số: \"một\"",
+  "say": "Viết số một",
+  "lang": "vi",
+  "text": "___",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "0",
+   "2",
+   "4",
+   "1"
+  ],
+  "explain": "\"một\" viết là 1."
+ },
+ {
+  "id": "toan-039",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Viết số: \"sáu\"",
+  "say": "Viết số sáu",
+  "lang": "vi",
+  "text": "___",
+  "answer": "6",
+  "accept": [
+   "6"
+  ],
+  "options": [
+   "5",
+   "3",
+   "6",
+   "9"
+  ],
+  "explain": "\"sáu\" viết là 6."
+ },
+ {
+  "id": "toan-040",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Số 2 đọc là gì?",
+  "say": "Số 2 đọc là gì?",
+  "lang": "vi",
+  "options": [
+   "ba",
+   "mười",
+   "một",
+   "hai"
+  ],
+  "answer": "hai",
+  "explain": "Số 2 đọc là \"hai\"."
+ },
+ {
+  "id": "toan-041",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Viết số: \"năm\"",
+  "say": "Viết số năm",
+  "lang": "vi",
+  "text": "___",
+  "answer": "5",
+  "accept": [
+   "5"
+  ],
+  "options": [
+   "7",
+   "9",
+   "1",
+   "5"
+  ],
+  "explain": "\"năm\" viết là 5."
+ },
+ {
+  "id": "toan-042",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Số 7 đọc là gì?",
+  "say": "Số 7 đọc là gì?",
+  "lang": "vi",
+  "options": [
+   "bảy",
+   "không",
+   "ba",
+   "hai"
+  ],
+  "answer": "bảy",
+  "explain": "Số 7 đọc là \"bảy\"."
+ },
+ {
+  "id": "toan-043",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Viết số: \"ba\"",
+  "say": "Viết số ba",
+  "lang": "vi",
+  "text": "___",
+  "answer": "3",
+  "accept": [
+   "3"
+  ],
+  "options": [
+   "3",
+   "2",
+   "6",
+   "5"
+  ],
+  "explain": "\"ba\" viết là 3."
+ },
+ {
+  "id": "toan-044",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Viết số: \"mười\"",
+  "say": "Viết số mười",
+  "lang": "vi",
+  "text": "___",
+  "answer": "10",
+  "accept": [
+   "10"
+  ],
+  "options": [
+   "7",
+   "6",
+   "9",
+   "10"
+  ],
+  "explain": "\"mười\" viết là 10."
+ },
+ {
+  "id": "toan-045",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Số 0 đọc là gì?",
+  "say": "Số 0 đọc là gì?",
+  "lang": "vi",
+  "options": [
+   "không",
+   "ba",
+   "năm",
+   "hai"
+  ],
+  "answer": "không",
+  "explain": "Số 0 đọc là \"không\"."
+ },
+ {
+  "id": "toan-046",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Viết số: \"hai\"",
+  "say": "Viết số hai",
+  "lang": "vi",
+  "text": "___",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "options": [
+   "2",
+   "5",
+   "0",
+   "6"
+  ],
+  "explain": "\"hai\" viết là 2."
+ },
+ {
+  "id": "toan-047",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Viết số: \"tám\"",
+  "say": "Viết số tám",
+  "lang": "vi",
+  "text": "___",
+  "answer": "8",
+  "accept": [
+   "8"
+  ],
+  "options": [
+   "5",
+   "4",
+   "10",
+   "8"
+  ],
+  "explain": "\"tám\" viết là 8."
+ },
+ {
+  "id": "toan-048",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Số 5 đọc là gì?",
+  "say": "Số 5 đọc là gì?",
+  "lang": "vi",
+  "options": [
+   "bốn",
+   "năm",
+   "sáu",
+   "một"
+  ],
+  "answer": "năm",
+  "explain": "Số 5 đọc là \"năm\"."
+ },
+ {
+  "id": "toan-049",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Số 1 đọc là gì?",
+  "say": "Số 1 đọc là gì?",
+  "lang": "vi",
+  "options": [
+   "hai",
+   "một",
+   "năm",
+   "bảy"
+  ],
+  "answer": "một",
+  "explain": "Số 1 đọc là \"một\"."
+ },
+ {
+  "id": "toan-050",
+  "subject": "toan",
+  "topic": "Đọc, viết số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Số 3 đọc là gì?",
+  "say": "Số 3 đọc là gì?",
+  "lang": "vi",
+  "options": [
+   "ba",
+   "tám",
+   "hai",
+   "mười"
+  ],
+  "answer": "ba",
+  "explain": "Số 3 đọc là \"ba\"."
+ },
+ {
+  "id": "toan-051",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 1 ... 5",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 1 và 5",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": "<",
+  "explain": "1 bé hơn 5 nên điền dấu <."
+ },
+ {
+  "id": "toan-052",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 4 ... 7",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 4 và 7",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": "<",
+  "explain": "4 bé hơn 7 nên điền dấu <."
+ },
+ {
+  "id": "toan-053",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "Đúng hay sai?",
+  "say": "4 bằng 2, đúng hay sai?",
+  "lang": "vi",
+  "statement": "4 = 2",
+  "answer": false,
+  "explain": "4 lớn hơn 2, nên viết 4 > 2."
+ },
+ {
+  "id": "toan-054",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 3 ... 5",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 3 và 5",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": "<",
+  "explain": "3 bé hơn 5 nên điền dấu <."
+ },
+ {
+  "id": "toan-055",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 2 ... 2",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 2 và 2",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": "=",
+  "explain": "2 bằng 2 nên điền dấu =."
+ },
+ {
+  "id": "toan-056",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "Đúng hay sai?",
+  "say": "1 bé hơn 4, đúng hay sai?",
+  "lang": "vi",
+  "statement": "1 < 4",
+  "answer": true,
+  "explain": "1 bé hơn 4, nên viết 1 < 4."
+ },
+ {
+  "id": "toan-057",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 7 ... 10",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 7 và 10",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": "<",
+  "explain": "7 bé hơn 10 nên điền dấu <."
+ },
+ {
+  "id": "toan-058",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 6 ... 6",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 6 và 6",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": "=",
+  "explain": "6 bằng 6 nên điền dấu =."
+ },
+ {
+  "id": "toan-059",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "Đúng hay sai?",
+  "say": "0 bằng 8, đúng hay sai?",
+  "lang": "vi",
+  "statement": "0 = 8",
+  "answer": false,
+  "explain": "0 bé hơn 8, nên viết 0 < 8."
+ },
+ {
+  "id": "toan-060",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 5 ... 5",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 5 và 5",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": "=",
+  "explain": "5 bằng 5 nên điền dấu =."
+ },
+ {
+  "id": "toan-061",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 10 ... 7",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 10 và 7",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": ">",
+  "explain": "10 lớn hơn 7 nên điền dấu >."
+ },
+ {
+  "id": "toan-062",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "Đúng hay sai?",
+  "say": "10 bé hơn 10, đúng hay sai?",
+  "lang": "vi",
+  "statement": "10 < 10",
+  "answer": false,
+  "explain": "10 bằng 10, nên viết 10 = 10."
+ },
+ {
+  "id": "toan-063",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 6 ... 5",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 6 và 5",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": ">",
+  "explain": "6 lớn hơn 5 nên điền dấu >."
+ },
+ {
+  "id": "toan-064",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 10 ... 5",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 10 và 5",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": ">",
+  "explain": "10 lớn hơn 5 nên điền dấu >."
+ },
+ {
+  "id": "toan-065",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "Đúng hay sai?",
+  "say": "0 bé hơn 0, đúng hay sai?",
+  "lang": "vi",
+  "statement": "0 < 0",
+  "answer": false,
+  "explain": "0 bằng 0, nên viết 0 = 0."
+ },
+ {
+  "id": "toan-066",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 4 ... 8",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 4 và 8",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": "<",
+  "explain": "4 bé hơn 8 nên điền dấu <."
+ },
+ {
+  "id": "toan-067",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 4 ... 2",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 4 và 2",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": ">",
+  "explain": "4 lớn hơn 2 nên điền dấu >."
+ },
+ {
+  "id": "toan-068",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "Đúng hay sai?",
+  "say": "5 bằng 9, đúng hay sai?",
+  "lang": "vi",
+  "statement": "5 = 9",
+  "answer": false,
+  "explain": "5 bé hơn 9, nên viết 5 < 9."
+ },
+ {
+  "id": "toan-069",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 99 ... 60",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 99 và 60",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": ">",
+  "explain": "99 lớn hơn 60 nên điền dấu >."
+ },
+ {
+  "id": "toan-070",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 61 ... 61",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 61 và 61",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": "=",
+  "explain": "61 bằng 61 nên điền dấu =."
+ },
+ {
+  "id": "toan-071",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "truefalse",
+  "prompt": "Đúng hay sai?",
+  "say": "1 lớn hơn 4, đúng hay sai?",
+  "lang": "vi",
+  "statement": "1 > 4",
+  "answer": false,
+  "explain": "1 bé hơn 4, nên viết 1 < 4."
+ },
+ {
+  "id": "toan-072",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 84 ... 34",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 84 và 34",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": ">",
+  "explain": "84 lớn hơn 34 nên điền dấu >."
+ },
+ {
+  "id": "toan-073",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 41 ... 2",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 41 và 2",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": ">",
+  "explain": "41 lớn hơn 2 nên điền dấu >."
+ },
+ {
+  "id": "toan-074",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "truefalse",
+  "prompt": "Đúng hay sai?",
+  "say": "99 bằng 26, đúng hay sai?",
+  "lang": "vi",
+  "statement": "99 = 26",
+  "answer": false,
+  "explain": "99 lớn hơn 26, nên viết 99 > 26."
+ },
+ {
+  "id": "toan-075",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 79 ... 79",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 79 và 79",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": "=",
+  "explain": "79 bằng 79 nên điền dấu =."
+ },
+ {
+  "id": "toan-076",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 47 ... 10",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 47 và 10",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": ">",
+  "explain": "47 lớn hơn 10 nên điền dấu >."
+ },
+ {
+  "id": "toan-077",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "truefalse",
+  "prompt": "Đúng hay sai?",
+  "say": "71 bé hơn 88, đúng hay sai?",
+  "lang": "vi",
+  "statement": "71 < 88",
+  "answer": true,
+  "explain": "71 bé hơn 88, nên viết 71 < 88."
+ },
+ {
+  "id": "toan-078",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 98 ... 1",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 98 và 1",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": ">",
+  "explain": "98 lớn hơn 1 nên điền dấu >."
+ },
+ {
+  "id": "toan-079",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Điền dấu thích hợp: 12 ... 19",
+  "say": "Điền dấu lớn hơn, bé hơn hay bằng vào giữa 12 và 19",
+  "lang": "vi",
+  "options": [
+   ">",
+   "<",
+   "="
+  ],
+  "answer": "<",
+  "explain": "12 bé hơn 19 nên điền dấu <."
+ },
+ {
+  "id": "toan-080",
+  "subject": "toan",
+  "topic": "So sánh số",
+  "level": 2,
+  "type": "truefalse",
+  "prompt": "Đúng hay sai?",
+  "say": "42 bé hơn 42, đúng hay sai?",
+  "lang": "vi",
+  "statement": "42 < 42",
+  "answer": false,
+  "explain": "42 bằng 42, nên viết 42 = 42."
+ },
+ {
+  "id": "toan-081",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "9 + 0 = ?",
+  "say": "9 cộng 0 bằng mấy?",
+  "lang": "vi",
+  "image": "🔵🔵🔵🔵🔵🔵🔵🔵🔵 + ",
+  "options": [
+   "7",
+   "9",
+   "5",
+   "10"
+  ],
+  "answer": "9",
+  "explain": "9 + 0 = 9."
+ },
+ {
+  "id": "toan-082",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "2 trừ 0 bằng mấy?",
+  "lang": "vi",
+  "text": "2 - 0 = ___",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "options": [
+   "0",
+   "2",
+   "4",
+   "3"
+  ],
+  "explain": "2 - 0 = 2."
+ },
+ {
+  "id": "toan-083",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "7 cộng mấy bằng 9?",
+  "lang": "vi",
+  "text": "7 + ___ = 9",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "options": [
+   "2",
+   "6",
+   "3",
+   "5"
+  ],
+  "explain": "7 + 2 = 9, nên số cần điền là 2."
+ },
+ {
+  "id": "toan-084",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "6 - 6 = ?",
+  "say": "6 trừ 6 bằng mấy?",
+  "lang": "vi",
+  "image": "",
+  "options": [
+   "1",
+   "2",
+   "0",
+   "3"
+  ],
+  "answer": "0",
+  "explain": "6 - 6 = 0."
+ },
+ {
+  "id": "toan-085",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "5 cộng 2 bằng mấy?",
+  "lang": "vi",
+  "text": "5 + 2 = ___",
+  "answer": "7",
+  "accept": [
+   "7"
+  ],
+  "options": [
+   "7",
+   "4",
+   "10",
+   "6"
+  ],
+  "explain": "5 + 2 = 7."
+ },
+ {
+  "id": "toan-086",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "5 trừ mấy bằng 4?",
+  "lang": "vi",
+  "text": "5 - ___ = 4",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "2",
+   "5",
+   "0",
+   "1"
+  ],
+  "explain": "5 - 1 = 4, nên số cần điền là 1."
+ },
+ {
+  "id": "toan-087",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "7 + 0 = ?",
+  "say": "7 cộng 0 bằng mấy?",
+  "lang": "vi",
+  "image": "🔵🔵🔵🔵🔵🔵🔵 + ",
+  "options": [
+   "7",
+   "9",
+   "10",
+   "8"
+  ],
+  "answer": "7",
+  "explain": "7 + 0 = 7."
+ },
+ {
+  "id": "toan-088",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "6 trừ 2 bằng mấy?",
+  "lang": "vi",
+  "text": "6 - 2 = ___",
+  "answer": "4",
+  "accept": [
+   "4"
+  ],
+  "options": [
+   "4",
+   "0",
+   "5",
+   "2"
+  ],
+  "explain": "6 - 2 = 4."
+ },
+ {
+  "id": "toan-089",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "1 cộng mấy bằng 10?",
+  "lang": "vi",
+  "text": "1 + ___ = 10",
+  "answer": "9",
+  "accept": [
+   "9"
+  ],
+  "options": [
+   "5",
+   "10",
+   "9",
+   "6"
+  ],
+  "explain": "1 + 9 = 10, nên số cần điền là 9."
+ },
+ {
+  "id": "toan-090",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "9 - 8 = ?",
+  "say": "9 trừ 8 bằng mấy?",
+  "lang": "vi",
+  "image": "",
+  "options": [
+   "5",
+   "2",
+   "1",
+   "4"
+  ],
+  "answer": "1",
+  "explain": "9 - 8 = 1."
+ },
+ {
+  "id": "toan-091",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "5 cộng 5 bằng mấy?",
+  "lang": "vi",
+  "text": "5 + 5 = ___",
+  "answer": "10",
+  "accept": [
+   "10"
+  ],
+  "options": [
+   "6",
+   "10",
+   "8",
+   "9"
+  ],
+  "explain": "5 + 5 = 10."
+ },
+ {
+  "id": "toan-092",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "3 trừ mấy bằng 2?",
+  "lang": "vi",
+  "text": "3 - ___ = 2",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "3",
+   "0",
+   "5",
+   "1"
+  ],
+  "explain": "3 - 1 = 2, nên số cần điền là 1."
+ },
+ {
+  "id": "toan-093",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "2 + 2 = ?",
+  "say": "2 cộng 2 bằng mấy?",
+  "lang": "vi",
+  "image": "🔵🔵 + 🔵🔵",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "8"
+  ],
+  "answer": "4",
+  "explain": "2 + 2 = 4."
+ },
+ {
+  "id": "toan-094",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "3 trừ 1 bằng mấy?",
+  "lang": "vi",
+  "text": "3 - 1 = ___",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "options": [
+   "2",
+   "0",
+   "1",
+   "6"
+  ],
+  "explain": "3 - 1 = 2."
+ },
+ {
+  "id": "toan-095",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "8 cộng mấy bằng 8?",
+  "lang": "vi",
+  "text": "8 + ___ = 8",
+  "answer": "0",
+  "accept": [
+   "0"
+  ],
+  "options": [
+   "2",
+   "1",
+   "3",
+   "0"
+  ],
+  "explain": "8 + 0 = 8, nên số cần điền là 0."
+ },
+ {
+  "id": "toan-096",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "3 - 2 = ?",
+  "say": "3 trừ 2 bằng mấy?",
+  "lang": "vi",
+  "image": "",
+  "options": [
+   "2",
+   "0",
+   "5",
+   "1"
+  ],
+  "answer": "1",
+  "explain": "3 - 2 = 1."
+ },
+ {
+  "id": "toan-097",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "5 cộng 4 bằng mấy?",
+  "lang": "vi",
+  "text": "5 + 4 = ___",
+  "answer": "9",
+  "accept": [
+   "9"
+  ],
+  "options": [
+   "5",
+   "9",
+   "10",
+   "7"
+  ],
+  "explain": "5 + 4 = 9."
+ },
+ {
+  "id": "toan-098",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "2 trừ mấy bằng 1?",
+  "lang": "vi",
+  "text": "2 - ___ = 1",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "2",
+   "0",
+   "1",
+   "4"
+  ],
+  "explain": "2 - 1 = 1, nên số cần điền là 1."
+ },
+ {
+  "id": "toan-099",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "3 + 5 = ?",
+  "say": "3 cộng 5 bằng mấy?",
+  "lang": "vi",
+  "image": "🔵🔵🔵 + 🔵🔵🔵🔵🔵",
+  "options": [
+   "8",
+   "9",
+   "5",
+   "7"
+  ],
+  "answer": "8",
+  "explain": "3 + 5 = 8."
+ },
+ {
+  "id": "toan-100",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "4 trừ 2 bằng mấy?",
+  "lang": "vi",
+  "text": "4 - 2 = ___",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "options": [
+   "6",
+   "4",
+   "5",
+   "2"
+  ],
+  "explain": "4 - 2 = 2."
+ },
+ {
+  "id": "toan-101",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "1 cộng mấy bằng 2?",
+  "lang": "vi",
+  "text": "1 + ___ = 2",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "2",
+   "0",
+   "1",
+   "3"
+  ],
+  "explain": "1 + 1 = 2, nên số cần điền là 1."
+ },
+ {
+  "id": "toan-102",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "4 - 3 = ?",
+  "say": "4 trừ 3 bằng mấy?",
+  "lang": "vi",
+  "image": "",
+  "options": [
+   "1",
+   "3",
+   "0",
+   "2"
+  ],
+  "answer": "1",
+  "explain": "4 - 3 = 1."
+ },
+ {
+  "id": "toan-103",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "6 cộng 0 bằng mấy?",
+  "lang": "vi",
+  "text": "6 + 0 = ___",
+  "answer": "6",
+  "accept": [
+   "6"
+  ],
+  "options": [
+   "6",
+   "5",
+   "10",
+   "7"
+  ],
+  "explain": "6 + 0 = 6."
+ },
+ {
+  "id": "toan-104",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "3 trừ mấy bằng 3?",
+  "lang": "vi",
+  "text": "3 - ___ = 3",
+  "answer": "0",
+  "accept": [
+   "0"
+  ],
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "explain": "3 - 0 = 3, nên số cần điền là 0."
+ },
+ {
+  "id": "toan-105",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "6 trừ 4 bằng mấy?",
+  "lang": "vi",
+  "text": "6 - 4 = ___",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "options": [
+   "0",
+   "2",
+   "5",
+   "6"
+  ],
+  "explain": "6 - 4 = 2."
+ },
+ {
+  "id": "toan-106",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "7 - 7 = ?",
+  "say": "7 trừ 7 bằng mấy?",
+  "lang": "vi",
+  "image": "",
+  "options": [
+   "3",
+   "0",
+   "1",
+   "4"
+  ],
+  "answer": "0",
+  "explain": "7 - 7 = 0."
+ },
+ {
+  "id": "toan-107",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "0 cộng 1 bằng mấy?",
+  "lang": "vi",
+  "text": "0 + 1 = ___",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "4",
+   "5",
+   "1",
+   "0"
+  ],
+  "explain": "0 + 1 = 1."
+ },
+ {
+  "id": "toan-108",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "2 trừ mấy bằng 0?",
+  "lang": "vi",
+  "text": "2 - ___ = 0",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "options": [
+   "2",
+   "0",
+   "3",
+   "5"
+  ],
+  "explain": "2 - 2 = 0, nên số cần điền là 2."
+ },
+ {
+  "id": "toan-109",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "7 trừ 0 bằng mấy?",
+  "lang": "vi",
+  "text": "7 - 0 = ___",
+  "answer": "7",
+  "accept": [
+   "7"
+  ],
+  "options": [
+   "4",
+   "7",
+   "8",
+   "6"
+  ],
+  "explain": "7 - 0 = 7."
+ },
+ {
+  "id": "toan-110",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "7 - 0 = ?",
+  "say": "7 trừ 0 bằng mấy?",
+  "lang": "vi",
+  "image": "",
+  "options": [
+   "4",
+   "8",
+   "7",
+   "6"
+  ],
+  "answer": "7",
+  "explain": "7 - 0 = 7."
+ },
+ {
+  "id": "toan-111",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "4 cộng 6 bằng mấy?",
+  "lang": "vi",
+  "text": "4 + 6 = ___",
+  "answer": "10",
+  "accept": [
+   "10"
+  ],
+  "options": [
+   "9",
+   "10",
+   "6",
+   "8"
+  ],
+  "explain": "4 + 6 = 10."
+ },
+ {
+  "id": "toan-112",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "9 trừ mấy bằng 8?",
+  "lang": "vi",
+  "text": "9 - ___ = 8",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "5",
+   "0",
+   "3",
+   "1"
+  ],
+  "explain": "9 - 1 = 8, nên số cần điền là 1."
+ },
+ {
+  "id": "toan-113",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "7 + 3 = ?",
+  "say": "7 cộng 3 bằng mấy?",
+  "lang": "vi",
+  "image": "🔵🔵🔵🔵🔵🔵🔵 + 🔵🔵🔵",
+  "options": [
+   "6",
+   "9",
+   "10",
+   "7"
+  ],
+  "answer": "10",
+  "explain": "7 + 3 = 10."
+ },
+ {
+  "id": "toan-114",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "4 trừ 0 bằng mấy?",
+  "lang": "vi",
+  "text": "4 - 0 = ___",
+  "answer": "4",
+  "accept": [
+   "4"
+  ],
+  "options": [
+   "1",
+   "4",
+   "5",
+   "7"
+  ],
+  "explain": "4 - 0 = 4."
+ },
+ {
+  "id": "toan-115",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "4 cộng mấy bằng 5?",
+  "lang": "vi",
+  "text": "4 + ___ = 5",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "explain": "4 + 1 = 5, nên số cần điền là 1."
+ },
+ {
+  "id": "toan-116",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "6 - 5 = ?",
+  "say": "6 trừ 5 bằng mấy?",
+  "lang": "vi",
+  "image": "",
+  "options": [
+   "0",
+   "4",
+   "1",
+   "5"
+  ],
+  "answer": "1",
+  "explain": "6 - 5 = 1."
+ },
+ {
+  "id": "toan-117",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "1 cộng 2 bằng mấy?",
+  "lang": "vi",
+  "text": "1 + 2 = ___",
+  "answer": "3",
+  "accept": [
+   "3"
+  ],
+  "options": [
+   "0",
+   "2",
+   "3",
+   "6"
+  ],
+  "explain": "1 + 2 = 3."
+ },
+ {
+  "id": "toan-118",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "10 trừ mấy bằng 0?",
+  "lang": "vi",
+  "text": "10 - ___ = 0",
+  "answer": "10",
+  "accept": [
+   "10"
+  ],
+  "options": [
+   "6",
+   "8",
+   "7",
+   "10"
+  ],
+  "explain": "10 - 10 = 0, nên số cần điền là 10."
+ },
+ {
+  "id": "toan-119",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "8 + 2 = ?",
+  "say": "8 cộng 2 bằng mấy?",
+  "lang": "vi",
+  "image": "🔵🔵🔵🔵🔵🔵🔵🔵 + 🔵🔵",
+  "options": [
+   "6",
+   "7",
+   "10",
+   "9"
+  ],
+  "answer": "10",
+  "explain": "8 + 2 = 10."
+ },
+ {
+  "id": "toan-120",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "8 trừ 1 bằng mấy?",
+  "lang": "vi",
+  "text": "8 - 1 = ___",
+  "answer": "7",
+  "accept": [
+   "7"
+  ],
+  "options": [
+   "3",
+   "7",
+   "4",
+   "9"
+  ],
+  "explain": "8 - 1 = 7."
+ },
+ {
+  "id": "toan-121",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "7 cộng mấy bằng 8?",
+  "lang": "vi",
+  "text": "7 + ___ = 8",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "1",
+   "0",
+   "5",
+   "2"
+  ],
+  "explain": "7 + 1 = 8, nên số cần điền là 1."
+ },
+ {
+  "id": "toan-122",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "7 - 4 = ?",
+  "say": "7 trừ 4 bằng mấy?",
+  "lang": "vi",
+  "image": "",
+  "options": [
+   "6",
+   "7",
+   "3",
+   "1"
+  ],
+  "answer": "3",
+  "explain": "7 - 4 = 3."
+ },
+ {
+  "id": "toan-123",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "5 cộng 0 bằng mấy?",
+  "lang": "vi",
+  "text": "5 + 0 = ___",
+  "answer": "5",
+  "accept": [
+   "5"
+  ],
+  "options": [
+   "6",
+   "5",
+   "8",
+   "3"
+  ],
+  "explain": "5 + 0 = 5."
+ },
+ {
+  "id": "toan-124",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "6 trừ mấy bằng 5?",
+  "lang": "vi",
+  "text": "6 - ___ = 5",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "0",
+   "5",
+   "4",
+   "1"
+  ],
+  "explain": "6 - 1 = 5, nên số cần điền là 1."
+ },
+ {
+  "id": "toan-125",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "5 trừ 1 bằng mấy?",
+  "lang": "vi",
+  "text": "5 - 1 = ___",
+  "answer": "4",
+  "accept": [
+   "4"
+  ],
+  "options": [
+   "1",
+   "4",
+   "8",
+   "3"
+  ],
+  "explain": "5 - 1 = 4."
+ },
+ {
+  "id": "toan-126",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "4 cộng mấy bằng 9?",
+  "lang": "vi",
+  "text": "4 + ___ = 9",
+  "answer": "5",
+  "accept": [
+   "5"
+  ],
+  "options": [
+   "5",
+   "3",
+   "9",
+   "1"
+  ],
+  "explain": "4 + 5 = 9, nên số cần điền là 5."
+ },
+ {
+  "id": "toan-127",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "choice",
+  "prompt": "10 - 1 = ?",
+  "say": "10 trừ 1 bằng mấy?",
+  "lang": "vi",
+  "image": "",
+  "options": [
+   "6",
+   "8",
+   "9",
+   "5"
+  ],
+  "answer": "9",
+  "explain": "10 - 1 = 9."
+ },
+ {
+  "id": "toan-128",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "2 cộng 0 bằng mấy?",
+  "lang": "vi",
+  "text": "2 + 0 = ___",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "options": [
+   "2",
+   "6",
+   "3",
+   "5"
+  ],
+  "explain": "2 + 0 = 2."
+ },
+ {
+  "id": "toan-129",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền số còn thiếu:",
+  "say": "1 trừ mấy bằng 0?",
+  "lang": "vi",
+  "text": "1 - ___ = 0",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "5",
+   "1",
+   "3",
+   "0"
+  ],
+  "explain": "1 - 1 = 0, nên số cần điền là 1."
+ },
+ {
+  "id": "toan-130",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 10",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "5 trừ 3 bằng mấy?",
+  "lang": "vi",
+  "text": "5 - 3 = ___",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "explain": "5 - 3 = 2."
+ },
+ {
+  "id": "toan-131",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "choice",
+  "prompt": "17 + 2 = ?",
+  "say": "17 cộng 2 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "17",
+   "16",
+   "15",
+   "19"
+  ],
+  "answer": "19",
+  "explain": "17 + 2 = 19."
+ },
+ {
+  "id": "toan-132",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "15 trừ 4 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "15 - 4 = ___",
+  "answer": "11",
+  "accept": [
+   "11"
+  ],
+  "options": [],
+  "explain": "15 - 4 = 11."
+ },
+ {
+  "id": "toan-133",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "choice",
+  "prompt": "13 + 6 = ?",
+  "say": "13 cộng 6 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "16",
+   "19",
+   "15",
+   "17"
+  ],
+  "answer": "19",
+  "explain": "13 + 6 = 19."
+ },
+ {
+  "id": "toan-134",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "16 trừ 6 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "16 - 6 = ___",
+  "answer": "10",
+  "accept": [
+   "10"
+  ],
+  "options": [],
+  "explain": "16 - 6 = 10."
+ },
+ {
+  "id": "toan-135",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "choice",
+  "prompt": "18 + 1 = ?",
+  "say": "18 cộng 1 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "19",
+   "16",
+   "17",
+   "18"
+  ],
+  "answer": "19",
+  "explain": "18 + 1 = 19."
+ },
+ {
+  "id": "toan-136",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "16 trừ 4 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "16 - 4 = ___",
+  "answer": "12",
+  "accept": [
+   "12"
+  ],
+  "options": [],
+  "explain": "16 - 4 = 12."
+ },
+ {
+  "id": "toan-137",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "choice",
+  "prompt": "13 + 2 = ?",
+  "say": "13 cộng 2 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "11",
+   "15",
+   "17",
+   "16"
+  ],
+  "answer": "15",
+  "explain": "13 + 2 = 15."
+ },
+ {
+  "id": "toan-138",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "17 trừ 6 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "17 - 6 = ___",
+  "answer": "11",
+  "accept": [
+   "11"
+  ],
+  "options": [],
+  "explain": "17 - 6 = 11."
+ },
+ {
+  "id": "toan-139",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "choice",
+  "prompt": "12 + 4 = ?",
+  "say": "12 cộng 4 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "15",
+   "19",
+   "18",
+   "16"
+  ],
+  "answer": "16",
+  "explain": "12 + 4 = 16."
+ },
+ {
+  "id": "toan-140",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "11 trừ 1 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "11 - 1 = ___",
+  "answer": "10",
+  "accept": [
+   "10"
+  ],
+  "options": [],
+  "explain": "11 - 1 = 10."
+ },
+ {
+  "id": "toan-141",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "14 trừ 4 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "14 - 4 = ___",
+  "answer": "10",
+  "accept": [
+   "10"
+  ],
+  "options": [],
+  "explain": "14 - 4 = 10."
+ },
+ {
+  "id": "toan-142",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "choice",
+  "prompt": "15 + 1 = ?",
+  "say": "15 cộng 1 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "16",
+   "20",
+   "19",
+   "13"
+  ],
+  "answer": "16",
+  "explain": "15 + 1 = 16."
+ },
+ {
+  "id": "toan-143",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "18 trừ 3 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "18 - 3 = ___",
+  "answer": "15",
+  "accept": [
+   "15"
+  ],
+  "options": [],
+  "explain": "18 - 3 = 15."
+ },
+ {
+  "id": "toan-144",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "choice",
+  "prompt": "16 + 3 = ?",
+  "say": "16 cộng 3 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "16",
+   "17",
+   "15",
+   "19"
+  ],
+  "answer": "19",
+  "explain": "16 + 3 = 19."
+ },
+ {
+  "id": "toan-145",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "choice",
+  "prompt": "11 + 8 = ?",
+  "say": "11 cộng 8 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "17",
+   "18",
+   "20",
+   "19"
+  ],
+  "answer": "19",
+  "explain": "11 + 8 = 19."
+ },
+ {
+  "id": "toan-146",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 20",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "16 trừ 3 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "16 - 3 = ___",
+  "answer": "13",
+  "accept": [
+   "13"
+  ],
+  "options": [],
+  "explain": "16 - 3 = 13."
+ },
+ {
+  "id": "toan-147",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "10 + 11 = ?",
+  "say": "10 cộng 11 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "21",
+   "23",
+   "25",
+   "18"
+  ],
+  "answer": "21",
+  "explain": "10 + 11 = 21."
+ },
+ {
+  "id": "toan-148",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "23 trừ 20 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "23 - 20 = ___",
+  "answer": "3",
+  "accept": [
+   "3"
+  ],
+  "options": [],
+  "explain": "23 - 20 = 3."
+ },
+ {
+  "id": "toan-149",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "34 + 64 = ?",
+  "say": "34 cộng 64 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "96",
+   "97",
+   "95",
+   "98"
+  ],
+  "answer": "98",
+  "explain": "34 + 64 = 98."
+ },
+ {
+  "id": "toan-150",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "41 trừ 11 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "41 - 11 = ___",
+  "answer": "30",
+  "accept": [
+   "30"
+  ],
+  "options": [],
+  "explain": "41 - 11 = 30."
+ },
+ {
+  "id": "toan-151",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "69 + 0 = ?",
+  "say": "69 cộng 0 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "65",
+   "69",
+   "67",
+   "72"
+  ],
+  "answer": "69",
+  "explain": "69 + 0 = 69."
+ },
+ {
+  "id": "toan-152",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "67 trừ 30 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "67 - 30 = ___",
+  "answer": "37",
+  "accept": [
+   "37"
+  ],
+  "options": [],
+  "explain": "67 - 30 = 37."
+ },
+ {
+  "id": "toan-153",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "67 + 31 = ?",
+  "say": "67 cộng 31 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "94",
+   "100",
+   "98",
+   "99"
+  ],
+  "answer": "98",
+  "explain": "67 + 31 = 98."
+ },
+ {
+  "id": "toan-154",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "92 trừ 11 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "92 - 11 = ___",
+  "answer": "81",
+  "accept": [
+   "81"
+  ],
+  "options": [],
+  "explain": "92 - 11 = 81."
+ },
+ {
+  "id": "toan-155",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "79 + 20 = ?",
+  "say": "79 cộng 20 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "96",
+   "95",
+   "99",
+   "98"
+  ],
+  "answer": "99",
+  "explain": "79 + 20 = 99."
+ },
+ {
+  "id": "toan-156",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "88 trừ 44 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "88 - 44 = ___",
+  "answer": "44",
+  "accept": [
+   "44"
+  ],
+  "options": [],
+  "explain": "88 - 44 = 44."
+ },
+ {
+  "id": "toan-157",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "65 + 1 = ?",
+  "say": "65 cộng 1 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "68",
+   "66",
+   "69",
+   "62"
+  ],
+  "answer": "66",
+  "explain": "65 + 1 = 66."
+ },
+ {
+  "id": "toan-158",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "84 trừ 42 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "84 - 42 = ___",
+  "answer": "42",
+  "accept": [
+   "42"
+  ],
+  "options": [],
+  "explain": "84 - 42 = 42."
+ },
+ {
+  "id": "toan-159",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "64 + 21 = ?",
+  "say": "64 cộng 21 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "84",
+   "83",
+   "85",
+   "86"
+  ],
+  "answer": "85",
+  "explain": "64 + 21 = 85."
+ },
+ {
+  "id": "toan-160",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "78 trừ 74 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "78 - 74 = ___",
+  "answer": "4",
+  "accept": [
+   "4"
+  ],
+  "options": [],
+  "explain": "78 - 74 = 4."
+ },
+ {
+  "id": "toan-161",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "62 + 23 = ?",
+  "say": "62 cộng 23 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "85",
+   "83",
+   "89",
+   "82"
+  ],
+  "answer": "85",
+  "explain": "62 + 23 = 85."
+ },
+ {
+  "id": "toan-162",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "25 trừ 21 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "25 - 21 = ___",
+  "answer": "4",
+  "accept": [
+   "4"
+  ],
+  "options": [],
+  "explain": "25 - 21 = 4."
+ },
+ {
+  "id": "toan-163",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "10 + 39 = ?",
+  "say": "10 cộng 39 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "47",
+   "51",
+   "53",
+   "49"
+  ],
+  "answer": "49",
+  "explain": "10 + 39 = 49."
+ },
+ {
+  "id": "toan-164",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "62 trừ 51 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "62 - 51 = ___",
+  "answer": "11",
+  "accept": [
+   "11"
+  ],
+  "options": [],
+  "explain": "62 - 51 = 11."
+ },
+ {
+  "id": "toan-165",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "88 + 11 = ?",
+  "say": "88 cộng 11 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "99",
+   "95",
+   "97",
+   "96"
+  ],
+  "answer": "99",
+  "explain": "88 + 11 = 99."
+ },
+ {
+  "id": "toan-166",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "83 trừ 62 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "83 - 62 = ___",
+  "answer": "21",
+  "accept": [
+   "21"
+  ],
+  "options": [],
+  "explain": "83 - 62 = 21."
+ },
+ {
+  "id": "toan-167",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "11 + 56 = ?",
+  "say": "11 cộng 56 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "70",
+   "69",
+   "67",
+   "65"
+  ],
+  "answer": "67",
+  "explain": "11 + 56 = 67."
+ },
+ {
+  "id": "toan-168",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "63 trừ 30 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "63 - 30 = ___",
+  "answer": "33",
+  "accept": [
+   "33"
+  ],
+  "options": [],
+  "explain": "63 - 30 = 33."
+ },
+ {
+  "id": "toan-169",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "87 + 2 = ?",
+  "say": "87 cộng 2 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "93",
+   "90",
+   "92",
+   "89"
+  ],
+  "answer": "89",
+  "explain": "87 + 2 = 89."
+ },
+ {
+  "id": "toan-170",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "66 trừ 23 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "66 - 23 = ___",
+  "answer": "43",
+  "accept": [
+   "43"
+  ],
+  "options": [],
+  "explain": "66 - 23 = 43."
+ },
+ {
+  "id": "toan-171",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "48 + 51 = ?",
+  "say": "48 cộng 51 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "95",
+   "96",
+   "100",
+   "99"
+  ],
+  "answer": "99",
+  "explain": "48 + 51 = 99."
+ },
+ {
+  "id": "toan-172",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "33 trừ 2 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "33 - 2 = ___",
+  "answer": "31",
+  "accept": [
+   "31"
+  ],
+  "options": [],
+  "explain": "33 - 2 = 31."
+ },
+ {
+  "id": "toan-173",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "89 + 10 = ?",
+  "say": "89 cộng 10 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "95",
+   "96",
+   "99",
+   "100"
+  ],
+  "answer": "99",
+  "explain": "89 + 10 = 99."
+ },
+ {
+  "id": "toan-174",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "40 trừ 0 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "40 - 0 = ___",
+  "answer": "40",
+  "accept": [
+   "40"
+  ],
+  "options": [],
+  "explain": "40 - 0 = 40."
+ },
+ {
+  "id": "toan-175",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "23 + 14 = ?",
+  "say": "23 cộng 14 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "40",
+   "37",
+   "33",
+   "34"
+  ],
+  "answer": "37",
+  "explain": "23 + 14 = 37."
+ },
+ {
+  "id": "toan-176",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "47 trừ 35 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "47 - 35 = ___",
+  "answer": "12",
+  "accept": [
+   "12"
+  ],
+  "options": [],
+  "explain": "47 - 35 = 12."
+ },
+ {
+  "id": "toan-177",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "81 + 13 = ?",
+  "say": "81 cộng 13 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "93",
+   "94",
+   "92",
+   "90"
+  ],
+  "answer": "94",
+  "explain": "81 + 13 = 94."
+ },
+ {
+  "id": "toan-178",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "88 trừ 60 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "88 - 60 = ___",
+  "answer": "28",
+  "accept": [
+   "28"
+  ],
+  "options": [],
+  "explain": "88 - 60 = 28."
+ },
+ {
+  "id": "toan-179",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "choice",
+  "prompt": "18 + 71 = ?",
+  "say": "18 cộng 71 bằng bao nhiêu?",
+  "lang": "vi",
+  "options": [
+   "88",
+   "91",
+   "89",
+   "93"
+  ],
+  "answer": "89",
+  "explain": "18 + 71 = 89."
+ },
+ {
+  "id": "toan-180",
+  "subject": "toan",
+  "topic": "Cộng, trừ trong phạm vi 100",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tính:",
+  "say": "23 trừ 3 bằng bao nhiêu?",
+  "lang": "vi",
+  "text": "23 - 3 = ___",
+  "answer": "20",
+  "accept": [
+   "20"
+  ],
+  "options": [],
+  "explain": "23 - 3 = 20."
+ },
+ {
+  "id": "toan-181",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Số gồm 3 chục và 5 đơn vị là:",
+  "say": "Số gồm 3 chục và 5 đơn vị là:",
+  "lang": "vi",
+  "text": "___",
+  "answer": "35",
+  "accept": [
+   "35"
+  ],
+  "options": [
+   "37",
+   "34",
+   "35",
+   "36"
+  ],
+  "explain": "3 chục và 5 đơn vị là số 35."
+ },
+ {
+  "id": "toan-182",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền sau của 31 là số nào?",
+  "say": "Số liền sau của 31 là số nào?",
+  "lang": "vi",
+  "options": [
+   "32",
+   "28",
+   "35",
+   "33"
+  ],
+  "answer": "32",
+  "explain": "Số liền sau của 31 là 32 (thêm 1)."
+ },
+ {
+  "id": "toan-183",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền trước của 20 là số nào?",
+  "say": "Số liền trước của 20 là số nào?",
+  "lang": "vi",
+  "options": [
+   "18",
+   "15",
+   "21",
+   "19"
+  ],
+  "answer": "19",
+  "explain": "Số liền trước của 20 là 19 (bớt 1)."
+ },
+ {
+  "id": "toan-184",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các số theo thứ tự từ bé đến lớn:",
+  "say": "Sắp xếp các số từ bé đến lớn",
+  "lang": "vi",
+  "items": [
+   "3",
+   "5",
+   "8",
+   "9"
+  ],
+  "joiner": ", ",
+  "explain": "Từ bé đến lớn: 3, 5, 8, 9."
+ },
+ {
+  "id": "toan-185",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Số gồm 4 chục và 3 đơn vị là:",
+  "say": "Số gồm 4 chục và 3 đơn vị là:",
+  "lang": "vi",
+  "text": "___",
+  "answer": "43",
+  "accept": [
+   "43"
+  ],
+  "options": [
+   "40",
+   "44",
+   "41",
+   "43"
+  ],
+  "explain": "4 chục và 3 đơn vị là số 43."
+ },
+ {
+  "id": "toan-186",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền sau của 39 là số nào?",
+  "say": "Số liền sau của 39 là số nào?",
+  "lang": "vi",
+  "options": [
+   "38",
+   "41",
+   "40",
+   "44"
+  ],
+  "answer": "40",
+  "explain": "Số liền sau của 39 là 40 (thêm 1)."
+ },
+ {
+  "id": "toan-187",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền trước của 35 là số nào?",
+  "say": "Số liền trước của 35 là số nào?",
+  "lang": "vi",
+  "options": [
+   "34",
+   "36",
+   "35",
+   "30"
+  ],
+  "answer": "34",
+  "explain": "Số liền trước của 35 là 34 (bớt 1)."
+ },
+ {
+  "id": "toan-188",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các số theo thứ tự từ bé đến lớn:",
+  "say": "Sắp xếp các số từ bé đến lớn",
+  "lang": "vi",
+  "items": [
+   "2",
+   "3",
+   "5",
+   "10"
+  ],
+  "joiner": ", ",
+  "explain": "Từ bé đến lớn: 2, 3, 5, 10."
+ },
+ {
+  "id": "toan-189",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Số gồm 7 chục và 1 đơn vị là:",
+  "say": "Số gồm 7 chục và 1 đơn vị là:",
+  "lang": "vi",
+  "text": "___",
+  "answer": "71",
+  "accept": [
+   "71"
+  ],
+  "options": [
+   "71",
+   "72",
+   "73",
+   "68"
+  ],
+  "explain": "7 chục và 1 đơn vị là số 71."
+ },
+ {
+  "id": "toan-190",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền sau của 79 là số nào?",
+  "say": "Số liền sau của 79 là số nào?",
+  "lang": "vi",
+  "options": [
+   "80",
+   "78",
+   "81",
+   "76"
+  ],
+  "answer": "80",
+  "explain": "Số liền sau của 79 là 80 (thêm 1)."
+ },
+ {
+  "id": "toan-191",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền trước của 71 là số nào?",
+  "say": "Số liền trước của 71 là số nào?",
+  "lang": "vi",
+  "options": [
+   "70",
+   "67",
+   "66",
+   "68"
+  ],
+  "answer": "70",
+  "explain": "Số liền trước của 71 là 70 (bớt 1)."
+ },
+ {
+  "id": "toan-192",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các số theo thứ tự từ bé đến lớn:",
+  "say": "Sắp xếp các số từ bé đến lớn",
+  "lang": "vi",
+  "items": [
+   "1",
+   "3",
+   "4",
+   "9"
+  ],
+  "joiner": ", ",
+  "explain": "Từ bé đến lớn: 1, 3, 4, 9."
+ },
+ {
+  "id": "toan-193",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Số gồm 9 chục và 7 đơn vị là:",
+  "say": "Số gồm 9 chục và 7 đơn vị là:",
+  "lang": "vi",
+  "text": "___",
+  "answer": "97",
+  "accept": [
+   "97"
+  ],
+  "options": [
+   "97",
+   "99",
+   "96",
+   "93"
+  ],
+  "explain": "9 chục và 7 đơn vị là số 97."
+ },
+ {
+  "id": "toan-194",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền sau của 27 là số nào?",
+  "say": "Số liền sau của 27 là số nào?",
+  "lang": "vi",
+  "options": [
+   "24",
+   "32",
+   "28",
+   "26"
+  ],
+  "answer": "28",
+  "explain": "Số liền sau của 27 là 28 (thêm 1)."
+ },
+ {
+  "id": "toan-195",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền trước của 94 là số nào?",
+  "say": "Số liền trước của 94 là số nào?",
+  "lang": "vi",
+  "options": [
+   "94",
+   "89",
+   "92",
+   "93"
+  ],
+  "answer": "93",
+  "explain": "Số liền trước của 94 là 93 (bớt 1)."
+ },
+ {
+  "id": "toan-196",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các số theo thứ tự từ bé đến lớn:",
+  "say": "Sắp xếp các số từ bé đến lớn",
+  "lang": "vi",
+  "items": [
+   "1",
+   "4",
+   "5",
+   "10"
+  ],
+  "joiner": ", ",
+  "explain": "Từ bé đến lớn: 1, 4, 5, 10."
+ },
+ {
+  "id": "toan-197",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Số gồm 7 chục và 4 đơn vị là:",
+  "say": "Số gồm 7 chục và 4 đơn vị là:",
+  "lang": "vi",
+  "text": "___",
+  "answer": "74",
+  "accept": [
+   "74"
+  ],
+  "options": [
+   "76",
+   "72",
+   "74",
+   "77"
+  ],
+  "explain": "7 chục và 4 đơn vị là số 74."
+ },
+ {
+  "id": "toan-198",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền sau của 97 là số nào?",
+  "say": "Số liền sau của 97 là số nào?",
+  "lang": "vi",
+  "options": [
+   "98",
+   "99",
+   "97",
+   "96"
+  ],
+  "answer": "98",
+  "explain": "Số liền sau của 97 là 98 (thêm 1)."
+ },
+ {
+  "id": "toan-199",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền trước của 18 là số nào?",
+  "say": "Số liền trước của 18 là số nào?",
+  "lang": "vi",
+  "options": [
+   "17",
+   "15",
+   "20",
+   "19"
+  ],
+  "answer": "17",
+  "explain": "Số liền trước của 18 là 17 (bớt 1)."
+ },
+ {
+  "id": "toan-200",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các số theo thứ tự từ bé đến lớn:",
+  "say": "Sắp xếp các số từ bé đến lớn",
+  "lang": "vi",
+  "items": [
+   "5",
+   "6",
+   "8",
+   "10"
+  ],
+  "joiner": ", ",
+  "explain": "Từ bé đến lớn: 5, 6, 8, 10."
+ },
+ {
+  "id": "toan-201",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Số gồm 7 chục và 9 đơn vị là:",
+  "say": "Số gồm 7 chục và 9 đơn vị là:",
+  "lang": "vi",
+  "text": "___",
+  "answer": "79",
+  "accept": [
+   "79"
+  ],
+  "options": [
+   "82",
+   "81",
+   "76",
+   "79"
+  ],
+  "explain": "7 chục và 9 đơn vị là số 79."
+ },
+ {
+  "id": "toan-202",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền sau của 98 là số nào?",
+  "say": "Số liền sau của 98 là số nào?",
+  "lang": "vi",
+  "options": [
+   "97",
+   "95",
+   "99",
+   "98"
+  ],
+  "answer": "99",
+  "explain": "Số liền sau của 98 là 99 (thêm 1)."
+ },
+ {
+  "id": "toan-203",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền trước của 62 là số nào?",
+  "say": "Số liền trước của 62 là số nào?",
+  "lang": "vi",
+  "options": [
+   "64",
+   "58",
+   "61",
+   "63"
+  ],
+  "answer": "61",
+  "explain": "Số liền trước của 62 là 61 (bớt 1)."
+ },
+ {
+  "id": "toan-204",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các số theo thứ tự từ bé đến lớn:",
+  "say": "Sắp xếp các số từ bé đến lớn",
+  "lang": "vi",
+  "items": [
+   "28",
+   "31",
+   "54",
+   "82"
+  ],
+  "joiner": ", ",
+  "explain": "Từ bé đến lớn: 28, 31, 54, 82."
+ },
+ {
+  "id": "toan-205",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Số gồm 3 chục và 7 đơn vị là:",
+  "say": "Số gồm 3 chục và 7 đơn vị là:",
+  "lang": "vi",
+  "text": "___",
+  "answer": "37",
+  "accept": [
+   "37"
+  ],
+  "options": [
+   "38",
+   "34",
+   "36",
+   "37"
+  ],
+  "explain": "3 chục và 7 đơn vị là số 37."
+ },
+ {
+  "id": "toan-206",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền sau của 78 là số nào?",
+  "say": "Số liền sau của 78 là số nào?",
+  "lang": "vi",
+  "options": [
+   "83",
+   "79",
+   "77",
+   "76"
+  ],
+  "answer": "79",
+  "explain": "Số liền sau của 78 là 79 (thêm 1)."
+ },
+ {
+  "id": "toan-207",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền trước của 36 là số nào?",
+  "say": "Số liền trước của 36 là số nào?",
+  "lang": "vi",
+  "options": [
+   "35",
+   "32",
+   "36",
+   "33"
+  ],
+  "answer": "35",
+  "explain": "Số liền trước của 36 là 35 (bớt 1)."
+ },
+ {
+  "id": "toan-208",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các số theo thứ tự từ bé đến lớn:",
+  "say": "Sắp xếp các số từ bé đến lớn",
+  "lang": "vi",
+  "items": [
+   "11",
+   "25",
+   "55",
+   "71"
+  ],
+  "joiner": ", ",
+  "explain": "Từ bé đến lớn: 11, 25, 55, 71."
+ },
+ {
+  "id": "toan-209",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Số gồm 6 chục và 1 đơn vị là:",
+  "say": "Số gồm 6 chục và 1 đơn vị là:",
+  "lang": "vi",
+  "text": "___",
+  "answer": "61",
+  "accept": [
+   "61"
+  ],
+  "options": [
+   "61",
+   "59",
+   "65",
+   "64"
+  ],
+  "explain": "6 chục và 1 đơn vị là số 61."
+ },
+ {
+  "id": "toan-210",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền sau của 44 là số nào?",
+  "say": "Số liền sau của 44 là số nào?",
+  "lang": "vi",
+  "options": [
+   "47",
+   "45",
+   "42",
+   "49"
+  ],
+  "answer": "45",
+  "explain": "Số liền sau của 44 là 45 (thêm 1)."
+ },
+ {
+  "id": "toan-211",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các số theo thứ tự từ bé đến lớn:",
+  "say": "Sắp xếp các số từ bé đến lớn",
+  "lang": "vi",
+  "items": [
+   "39",
+   "52",
+   "59",
+   "79"
+  ],
+  "joiner": ", ",
+  "explain": "Từ bé đến lớn: 39, 52, 59, 79."
+ },
+ {
+  "id": "toan-212",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Số gồm 6 chục và 9 đơn vị là:",
+  "say": "Số gồm 6 chục và 9 đơn vị là:",
+  "lang": "vi",
+  "text": "___",
+  "answer": "69",
+  "accept": [
+   "69"
+  ],
+  "options": [
+   "65",
+   "69",
+   "71",
+   "67"
+  ],
+  "explain": "6 chục và 9 đơn vị là số 69."
+ },
+ {
+  "id": "toan-213",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền sau của 91 là số nào?",
+  "say": "Số liền sau của 91 là số nào?",
+  "lang": "vi",
+  "options": [
+   "88",
+   "92",
+   "91",
+   "90"
+  ],
+  "answer": "92",
+  "explain": "Số liền sau của 91 là 92 (thêm 1)."
+ },
+ {
+  "id": "toan-214",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền trước của 60 là số nào?",
+  "say": "Số liền trước của 60 là số nào?",
+  "lang": "vi",
+  "options": [
+   "62",
+   "61",
+   "59",
+   "57"
+  ],
+  "answer": "59",
+  "explain": "Số liền trước của 60 là 59 (bớt 1)."
+ },
+ {
+  "id": "toan-215",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các số theo thứ tự từ bé đến lớn:",
+  "say": "Sắp xếp các số từ bé đến lớn",
+  "lang": "vi",
+  "items": [
+   "7",
+   "15",
+   "35",
+   "90"
+  ],
+  "joiner": ", ",
+  "explain": "Từ bé đến lớn: 7, 15, 35, 90."
+ },
+ {
+  "id": "toan-216",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Số gồm 7 chục và 7 đơn vị là:",
+  "say": "Số gồm 7 chục và 7 đơn vị là:",
+  "lang": "vi",
+  "text": "___",
+  "answer": "77",
+  "accept": [
+   "77"
+  ],
+  "options": [
+   "81",
+   "75",
+   "77",
+   "74"
+  ],
+  "explain": "7 chục và 7 đơn vị là số 77."
+ },
+ {
+  "id": "toan-217",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền sau của 89 là số nào?",
+  "say": "Số liền sau của 89 là số nào?",
+  "lang": "vi",
+  "options": [
+   "92",
+   "91",
+   "90",
+   "86"
+  ],
+  "answer": "90",
+  "explain": "Số liền sau của 89 là 90 (thêm 1)."
+ },
+ {
+  "id": "toan-218",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền trước của 72 là số nào?",
+  "say": "Số liền trước của 72 là số nào?",
+  "lang": "vi",
+  "options": [
+   "72",
+   "75",
+   "70",
+   "71"
+  ],
+  "answer": "71",
+  "explain": "Số liền trước của 72 là 71 (bớt 1)."
+ },
+ {
+  "id": "toan-219",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các số theo thứ tự từ bé đến lớn:",
+  "say": "Sắp xếp các số từ bé đến lớn",
+  "lang": "vi",
+  "items": [
+   "1",
+   "22",
+   "34",
+   "50"
+  ],
+  "joiner": ", ",
+  "explain": "Từ bé đến lớn: 1, 22, 34, 50."
+ },
+ {
+  "id": "toan-220",
+  "subject": "toan",
+  "topic": "Các số đến 100",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Số liền sau của 82 là số nào?",
+  "say": "Số liền sau của 82 là số nào?",
+  "lang": "vi",
+  "options": [
+   "79",
+   "86",
+   "87",
+   "83"
+  ],
+  "answer": "83",
+  "explain": "Số liền sau của 82 là 83 (thêm 1)."
+ },
+ {
+  "id": "toan-221",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Đây là hình gì?",
+  "say": "Đây là hình gì?",
+  "lang": "vi",
+  "image": "🔺",
+  "options": [
+   "hình vuông",
+   "hình tam giác",
+   "hình chữ nhật",
+   "hình tròn"
+  ],
+  "answer": "hình tam giác",
+  "explain": "Đây là hình tam giác."
+ },
+ {
+  "id": "toan-222",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Đây là hình gì?",
+  "say": "Đây là hình gì?",
+  "lang": "vi",
+  "image": "🟦",
+  "options": [
+   "hình tròn",
+   "hình vuông",
+   "hình chữ nhật",
+   "hình tam giác"
+  ],
+  "answer": "hình vuông",
+  "explain": "Đây là hình vuông."
+ },
+ {
+  "id": "toan-223",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Đây là hình gì?",
+  "say": "Đây là hình gì?",
+  "lang": "vi",
+  "image": "🔵",
+  "options": [
+   "hình vuông",
+   "hình tròn",
+   "hình chữ nhật",
+   "hình tam giác"
+  ],
+  "answer": "hình tròn",
+  "explain": "Đây là hình tròn."
+ },
+ {
+  "id": "toan-224",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Đây là hình gì?",
+  "say": "Đây là hình gì?",
+  "lang": "vi",
+  "image": "▬",
+  "options": [
+   "hình vuông",
+   "hình tròn",
+   "hình tam giác",
+   "hình chữ nhật"
+  ],
+  "answer": "hình chữ nhật",
+  "explain": "Đây là hình chữ nhật."
+ },
+ {
+  "id": "toan-225",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình chữ nhật?",
+  "say": "Có bao nhiêu hình chữ nhật?",
+  "lang": "vi",
+  "image": "▬▬▬▬▬▬🔵🟦",
+  "options": [
+   "4",
+   "2",
+   "8",
+   "6"
+  ],
+  "answer": "6",
+  "explain": "Đếm các hình chữ nhật (▬): có 6 hình."
+ },
+ {
+  "id": "toan-226",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình vuông?",
+  "say": "Có bao nhiêu hình vuông?",
+  "lang": "vi",
+  "image": "🟦🟦🔺🟦🟦🔺🔵🟦🟦",
+  "options": [
+   "5",
+   "6",
+   "9",
+   "2"
+  ],
+  "answer": "6",
+  "explain": "Đếm các hình vuông (🟦): có 6 hình."
+ },
+ {
+  "id": "toan-227",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình tròn?",
+  "say": "Có bao nhiêu hình tròn?",
+  "lang": "vi",
+  "image": "🔺🔵🔺▬🔵🔵🔵",
+  "options": [
+   "2",
+   "4",
+   "8",
+   "6"
+  ],
+  "answer": "4",
+  "explain": "Đếm các hình tròn (🔵): có 4 hình."
+ },
+ {
+  "id": "toan-228",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình tròn?",
+  "say": "Có bao nhiêu hình tròn?",
+  "lang": "vi",
+  "image": "▬🔵▬🔵▬🔵🔵🔵",
+  "options": [
+   "9",
+   "5",
+   "1",
+   "4"
+  ],
+  "answer": "5",
+  "explain": "Đếm các hình tròn (🔵): có 5 hình."
+ },
+ {
+  "id": "toan-229",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình chữ nhật?",
+  "say": "Có bao nhiêu hình chữ nhật?",
+  "lang": "vi",
+  "image": "🔺🔵▬▬🔵🔺",
+  "options": [
+   "2",
+   "3",
+   "1",
+   "5"
+  ],
+  "answer": "2",
+  "explain": "Đếm các hình chữ nhật (▬): có 2 hình."
+ },
+ {
+  "id": "toan-230",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình tròn?",
+  "say": "Có bao nhiêu hình tròn?",
+  "lang": "vi",
+  "image": "🔵🟦🔺🔵🟦🟦🔺",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "2"
+  ],
+  "answer": "2",
+  "explain": "Đếm các hình tròn (🔵): có 2 hình."
+ },
+ {
+  "id": "toan-231",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình tam giác?",
+  "say": "Có bao nhiêu hình tam giác?",
+  "lang": "vi",
+  "image": "🟦🔺🔺🔵🔺🔺🔺🔵",
+  "options": [
+   "5",
+   "6",
+   "1",
+   "3"
+  ],
+  "answer": "5",
+  "explain": "Đếm các hình tam giác (🔺): có 5 hình."
+ },
+ {
+  "id": "toan-232",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình vuông?",
+  "say": "Có bao nhiêu hình vuông?",
+  "lang": "vi",
+  "image": "🔵🟦🟦▬🟦",
+  "options": [
+   "1",
+   "4",
+   "5",
+   "3"
+  ],
+  "answer": "3",
+  "explain": "Đếm các hình vuông (🟦): có 3 hình."
+ },
+ {
+  "id": "toan-233",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình tam giác?",
+  "say": "Có bao nhiêu hình tam giác?",
+  "lang": "vi",
+  "image": "🔺🔺🔵🔺🔺🟦🟦🔺🔺🟦🔵",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "7"
+  ],
+  "answer": "6",
+  "explain": "Đếm các hình tam giác (🔺): có 6 hình."
+ },
+ {
+  "id": "toan-234",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình vuông?",
+  "say": "Có bao nhiêu hình vuông?",
+  "lang": "vi",
+  "image": "🟦▬🟦🟦▬🟦▬🔺🔺🟦",
+  "options": [
+   "8",
+   "1",
+   "5",
+   "9"
+  ],
+  "answer": "5",
+  "explain": "Đếm các hình vuông (🟦): có 5 hình."
+ },
+ {
+  "id": "toan-235",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình chữ nhật?",
+  "say": "Có bao nhiêu hình chữ nhật?",
+  "lang": "vi",
+  "image": "▬🔺▬▬▬🔺🟦🔵▬🟦▬",
+  "options": [
+   "9",
+   "8",
+   "4",
+   "6"
+  ],
+  "answer": "6",
+  "explain": "Đếm các hình chữ nhật (▬): có 6 hình."
+ },
+ {
+  "id": "toan-236",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình chữ nhật?",
+  "say": "Có bao nhiêu hình chữ nhật?",
+  "lang": "vi",
+  "image": "▬🔺🔵🔵🟦▬🔺▬",
+  "options": [
+   "4",
+   "1",
+   "3",
+   "5"
+  ],
+  "answer": "3",
+  "explain": "Đếm các hình chữ nhật (▬): có 3 hình."
+ },
+ {
+  "id": "toan-237",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình tam giác?",
+  "say": "Có bao nhiêu hình tam giác?",
+  "lang": "vi",
+  "image": "🟦🟦🔵🔺🔵🔺",
+  "options": [
+   "3",
+   "6",
+   "5",
+   "2"
+  ],
+  "answer": "2",
+  "explain": "Đếm các hình tam giác (🔺): có 2 hình."
+ },
+ {
+  "id": "toan-238",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình tròn?",
+  "say": "Có bao nhiêu hình tròn?",
+  "lang": "vi",
+  "image": "🔵🟦🔵▬🔵",
+  "options": [
+   "4",
+   "3",
+   "1",
+   "6"
+  ],
+  "answer": "3",
+  "explain": "Đếm các hình tròn (🔵): có 3 hình."
+ },
+ {
+  "id": "toan-239",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình tam giác?",
+  "say": "Có bao nhiêu hình tam giác?",
+  "lang": "vi",
+  "image": "▬🟦🔺🔺🔺🔵🔺🔺🔺",
+  "options": [
+   "8",
+   "3",
+   "6",
+   "7"
+  ],
+  "answer": "6",
+  "explain": "Đếm các hình tam giác (🔺): có 6 hình."
+ },
+ {
+  "id": "toan-240",
+  "subject": "toan",
+  "topic": "Nhận biết hình",
+  "level": 2,
+  "type": "count",
+  "prompt": "Có bao nhiêu hình chữ nhật?",
+  "say": "Có bao nhiêu hình chữ nhật?",
+  "lang": "vi",
+  "image": "🔺▬▬🔺🔵▬🟦🟦▬▬",
+  "options": [
+   "2",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": "5",
+  "explain": "Đếm các hình chữ nhật (▬): có 5 hình."
+ },
+ {
+  "id": "toan-241",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Quyển vở dài 24 cm, thước kẻ dài 30 cm. Vật nào dài hơn?",
+  "say": "Quyển vở dài 24 cm, thước kẻ dài 30 cm. Vật nào dài hơn?",
+  "lang": "vi",
+  "image": "📒 📏",
+  "options": [
+   "quyển vở",
+   "thước kẻ"
+  ],
+  "answer": "thước kẻ",
+  "explain": "30 cm dài hơn 24 cm."
+ },
+ {
+  "id": "toan-242",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Quyển vở dài 14 cm, cái thìa dài 13 cm. Cả hai dài bao nhiêu xăng-ti-mét?",
+  "say": "Quyển vở dài 14 cm, cái thìa dài 13 cm. Cả hai dài bao nhiêu xăng-ti-mét?",
+  "lang": "vi",
+  "text": "___ cm",
+  "answer": "27",
+  "accept": [
+   "27"
+  ],
+  "options": [],
+  "explain": "14 + 13 = 27 (cm)."
+ },
+ {
+  "id": "toan-243",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Sợi dây dài 17 cm, cắt đi 6 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?",
+  "say": "Sợi dây dài 17 cm, cắt đi 6 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?",
+  "lang": "vi",
+  "image": "🧵✂️",
+  "text": "___ cm",
+  "answer": "11",
+  "accept": [
+   "11"
+  ],
+  "options": [],
+  "explain": "17 - 6 = 11 (cm)."
+ },
+ {
+  "id": "toan-244",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Bút sáp dài 7 cm, cái thìa dài 12 cm. Vật nào dài hơn?",
+  "say": "Bút sáp dài 7 cm, cái thìa dài 12 cm. Vật nào dài hơn?",
+  "lang": "vi",
+  "image": "🖍️ 🥄",
+  "options": [
+   "bút sáp",
+   "cái thìa"
+  ],
+  "answer": "cái thìa",
+  "explain": "12 cm dài hơn 7 cm."
+ },
+ {
+  "id": "toan-245",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chiếc chìa khoá dài 17 cm, thước kẻ dài 28 cm. Cả hai dài bao nhiêu xăng-ti-mét?",
+  "say": "Chiếc chìa khoá dài 17 cm, thước kẻ dài 28 cm. Cả hai dài bao nhiêu xăng-ti-mét?",
+  "lang": "vi",
+  "text": "___ cm",
+  "answer": "45",
+  "accept": [
+   "45"
+  ],
+  "options": [],
+  "explain": "17 + 28 = 45 (cm)."
+ },
+ {
+  "id": "toan-246",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Sợi dây dài 15 cm, cắt đi 5 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?",
+  "say": "Sợi dây dài 15 cm, cắt đi 5 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?",
+  "lang": "vi",
+  "image": "🧵✂️",
+  "text": "___ cm",
+  "answer": "10",
+  "accept": [
+   "10"
+  ],
+  "options": [],
+  "explain": "15 - 5 = 10 (cm)."
+ },
+ {
+  "id": "toan-247",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Bút sáp dài 17 cm, chiếc chìa khoá dài 16 cm. Vật nào dài hơn?",
+  "say": "Bút sáp dài 17 cm, chiếc chìa khoá dài 16 cm. Vật nào dài hơn?",
+  "lang": "vi",
+  "image": "🖍️ 🔑",
+  "options": [
+   "bút sáp",
+   "chiếc chìa khoá"
+  ],
+  "answer": "bút sáp",
+  "explain": "17 cm dài hơn 16 cm."
+ },
+ {
+  "id": "toan-248",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Cái thìa dài 23 cm, bút chì dài 18 cm. Cả hai dài bao nhiêu xăng-ti-mét?",
+  "say": "Cái thìa dài 23 cm, bút chì dài 18 cm. Cả hai dài bao nhiêu xăng-ti-mét?",
+  "lang": "vi",
+  "text": "___ cm",
+  "answer": "41",
+  "accept": [
+   "41"
+  ],
+  "options": [],
+  "explain": "23 + 18 = 41 (cm)."
+ },
+ {
+  "id": "toan-249",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Sợi dây dài 18 cm, cắt đi 13 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?",
+  "say": "Sợi dây dài 18 cm, cắt đi 13 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?",
+  "lang": "vi",
+  "image": "🧵✂️",
+  "text": "___ cm",
+  "answer": "5",
+  "accept": [
+   "5"
+  ],
+  "options": [],
+  "explain": "18 - 13 = 5 (cm)."
+ },
+ {
+  "id": "toan-250",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Quyển vở dài 12 cm, thước kẻ dài 11 cm. Vật nào dài hơn?",
+  "say": "Quyển vở dài 12 cm, thước kẻ dài 11 cm. Vật nào dài hơn?",
+  "lang": "vi",
+  "image": "📒 📏",
+  "options": [
+   "quyển vở",
+   "thước kẻ"
+  ],
+  "answer": "quyển vở",
+  "explain": "12 cm dài hơn 11 cm."
+ },
+ {
+  "id": "toan-251",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chiếc chìa khoá dài 30 cm, cái thìa dài 26 cm. Cả hai dài bao nhiêu xăng-ti-mét?",
+  "say": "Chiếc chìa khoá dài 30 cm, cái thìa dài 26 cm. Cả hai dài bao nhiêu xăng-ti-mét?",
+  "lang": "vi",
+  "text": "___ cm",
+  "answer": "56",
+  "accept": [
+   "56"
+  ],
+  "options": [],
+  "explain": "30 + 26 = 56 (cm)."
+ },
+ {
+  "id": "toan-252",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Sợi dây dài 22 cm, cắt đi 17 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?",
+  "say": "Sợi dây dài 22 cm, cắt đi 17 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?",
+  "lang": "vi",
+  "image": "🧵✂️",
+  "text": "___ cm",
+  "answer": "5",
+  "accept": [
+   "5"
+  ],
+  "options": [],
+  "explain": "22 - 17 = 5 (cm)."
+ },
+ {
+  "id": "toan-253",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Cái thìa dài 8 cm, quyển vở dài 5 cm. Vật nào dài hơn?",
+  "say": "Cái thìa dài 8 cm, quyển vở dài 5 cm. Vật nào dài hơn?",
+  "lang": "vi",
+  "image": "🥄 📒",
+  "options": [
+   "cái thìa",
+   "quyển vở"
+  ],
+  "answer": "cái thìa",
+  "explain": "8 cm dài hơn 5 cm."
+ },
+ {
+  "id": "toan-254",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chiếc chìa khoá dài 17 cm, quyển vở dài 14 cm. Cả hai dài bao nhiêu xăng-ti-mét?",
+  "say": "Chiếc chìa khoá dài 17 cm, quyển vở dài 14 cm. Cả hai dài bao nhiêu xăng-ti-mét?",
+  "lang": "vi",
+  "text": "___ cm",
+  "answer": "31",
+  "accept": [
+   "31"
+  ],
+  "options": [],
+  "explain": "17 + 14 = 31 (cm)."
+ },
+ {
+  "id": "toan-255",
+  "subject": "toan",
+  "topic": "Đo độ dài",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Sợi dây dài 24 cm, cắt đi 17 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?",
+  "say": "Sợi dây dài 24 cm, cắt đi 17 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?",
+  "lang": "vi",
+  "image": "🧵✂️",
+  "text": "___ cm",
+  "answer": "7",
+  "accept": [
+   "7"
+  ],
+  "options": [],
+  "explain": "24 - 17 = 7 (cm)."
+ },
+ {
+  "id": "toan-256",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕔",
+  "options": [
+   "4 giờ",
+   "9 giờ",
+   "5 giờ",
+   "1 giờ"
+  ],
+  "answer": "5 giờ",
+  "explain": "Kim ngắn chỉ số 5, kim dài chỉ số 12: 5 giờ đúng."
+ },
+ {
+  "id": "toan-257",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕖",
+  "options": [
+   "4 giờ",
+   "7 giờ",
+   "10 giờ",
+   "3 giờ"
+  ],
+  "answer": "7 giờ",
+  "explain": "Kim ngắn chỉ số 7, kim dài chỉ số 12: 7 giờ đúng."
+ },
+ {
+  "id": "toan-258",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕗",
+  "options": [
+   "7 giờ",
+   "8 giờ",
+   "6 giờ",
+   "10 giờ"
+  ],
+  "answer": "8 giờ",
+  "explain": "Kim ngắn chỉ số 8, kim dài chỉ số 12: 8 giờ đúng."
+ },
+ {
+  "id": "toan-259",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕐",
+  "options": [
+   "8 giờ",
+   "5 giờ",
+   "1 giờ",
+   "12 giờ"
+  ],
+  "answer": "1 giờ",
+  "explain": "Kim ngắn chỉ số 1, kim dài chỉ số 12: 1 giờ đúng."
+ },
+ {
+  "id": "toan-260",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕙",
+  "options": [
+   "10 giờ",
+   "12 giờ",
+   "9 giờ",
+   "8 giờ"
+  ],
+  "answer": "10 giờ",
+  "explain": "Kim ngắn chỉ số 10, kim dài chỉ số 12: 10 giờ đúng."
+ },
+ {
+  "id": "toan-261",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕓",
+  "options": [
+   "11 giờ",
+   "9 giờ",
+   "2 giờ",
+   "4 giờ"
+  ],
+  "answer": "4 giờ",
+  "explain": "Kim ngắn chỉ số 4, kim dài chỉ số 12: 4 giờ đúng."
+ },
+ {
+  "id": "toan-262",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕑",
+  "options": [
+   "8 giờ",
+   "2 giờ",
+   "9 giờ",
+   "11 giờ"
+  ],
+  "answer": "2 giờ",
+  "explain": "Kim ngắn chỉ số 2, kim dài chỉ số 12: 2 giờ đúng."
+ },
+ {
+  "id": "toan-263",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕒",
+  "options": [
+   "1 giờ",
+   "10 giờ",
+   "3 giờ",
+   "2 giờ"
+  ],
+  "answer": "3 giờ",
+  "explain": "Kim ngắn chỉ số 3, kim dài chỉ số 12: 3 giờ đúng."
+ },
+ {
+  "id": "toan-264",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕚",
+  "options": [
+   "6 giờ",
+   "11 giờ",
+   "10 giờ",
+   "3 giờ"
+  ],
+  "answer": "11 giờ",
+  "explain": "Kim ngắn chỉ số 11, kim dài chỉ số 12: 11 giờ đúng."
+ },
+ {
+  "id": "toan-265",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕛",
+  "options": [
+   "5 giờ",
+   "7 giờ",
+   "12 giờ",
+   "4 giờ"
+  ],
+  "answer": "12 giờ",
+  "explain": "Kim ngắn chỉ số 12, kim dài chỉ số 12: 12 giờ đúng."
+ },
+ {
+  "id": "toan-266",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕕",
+  "options": [
+   "12 giờ",
+   "6 giờ",
+   "5 giờ",
+   "10 giờ"
+  ],
+  "answer": "6 giờ",
+  "explain": "Kim ngắn chỉ số 6, kim dài chỉ số 12: 6 giờ đúng."
+ },
+ {
+  "id": "toan-267",
+  "subject": "toan",
+  "topic": "Xem giờ",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Đồng hồ chỉ mấy giờ?",
+  "say": "Đồng hồ chỉ mấy giờ?",
+  "lang": "vi",
+  "image": "🕘",
+  "options": [
+   "12 giờ",
+   "1 giờ",
+   "9 giờ",
+   "2 giờ"
+  ],
+  "answer": "9 giờ",
+  "explain": "Kim ngắn chỉ số 9, kim dài chỉ số 12: 9 giờ đúng."
+ },
+ {
+  "id": "toan-268",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là Chủ nhật. Hôm qua là thứ mấy?",
+  "say": "Hôm nay là Chủ nhật. Hôm qua là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Tư",
+   "thứ Bảy",
+   "thứ Hai",
+   "thứ Năm"
+  ],
+  "answer": "thứ Bảy",
+  "explain": "Trước Chủ nhật là thứ Bảy."
+ },
+ {
+  "id": "toan-269",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là thứ Sáu. Ngày mai là thứ mấy?",
+  "say": "Hôm nay là thứ Sáu. Ngày mai là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Năm",
+   "Chủ nhật",
+   "thứ Ba",
+   "thứ Bảy"
+  ],
+  "answer": "thứ Bảy",
+  "explain": "Sau thứ Sáu là thứ Bảy."
+ },
+ {
+  "id": "toan-270",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là thứ Hai. Ngày mai là thứ mấy?",
+  "say": "Hôm nay là thứ Hai. Ngày mai là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Ba",
+   "thứ Năm",
+   "thứ Hai",
+   "thứ Bảy"
+  ],
+  "answer": "thứ Ba",
+  "explain": "Sau thứ Hai là thứ Ba."
+ },
+ {
+  "id": "toan-271",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là thứ Năm. Hôm qua là thứ mấy?",
+  "say": "Hôm nay là thứ Năm. Hôm qua là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Tư",
+   "Chủ nhật",
+   "thứ Hai",
+   "thứ Năm"
+  ],
+  "answer": "thứ Tư",
+  "explain": "Trước thứ Năm là thứ Tư."
+ },
+ {
+  "id": "toan-272",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là thứ Bảy. Ngày mai là thứ mấy?",
+  "say": "Hôm nay là thứ Bảy. Ngày mai là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Bảy",
+   "thứ Ba",
+   "thứ Sáu",
+   "Chủ nhật"
+  ],
+  "answer": "Chủ nhật",
+  "explain": "Sau thứ Bảy là Chủ nhật."
+ },
+ {
+  "id": "toan-273",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là thứ Tư. Hôm qua là thứ mấy?",
+  "say": "Hôm nay là thứ Tư. Hôm qua là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Hai",
+   "thứ Ba",
+   "thứ Bảy",
+   "thứ Năm"
+  ],
+  "answer": "thứ Ba",
+  "explain": "Trước thứ Tư là thứ Ba."
+ },
+ {
+  "id": "toan-274",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là thứ Ba. Hôm qua là thứ mấy?",
+  "say": "Hôm nay là thứ Ba. Hôm qua là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Năm",
+   "thứ Hai",
+   "thứ Tư",
+   "thứ Ba"
+  ],
+  "answer": "thứ Hai",
+  "explain": "Trước thứ Ba là thứ Hai."
+ },
+ {
+  "id": "toan-275",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là thứ Ba. Ngày mai là thứ mấy?",
+  "say": "Hôm nay là thứ Ba. Ngày mai là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Bảy",
+   "Chủ nhật",
+   "thứ Tư",
+   "thứ Sáu"
+  ],
+  "answer": "thứ Tư",
+  "explain": "Sau thứ Ba là thứ Tư."
+ },
+ {
+  "id": "toan-276",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là thứ Sáu. Hôm qua là thứ mấy?",
+  "say": "Hôm nay là thứ Sáu. Hôm qua là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Năm",
+   "thứ Ba",
+   "thứ Tư",
+   "Chủ nhật"
+  ],
+  "answer": "thứ Năm",
+  "explain": "Trước thứ Sáu là thứ Năm."
+ },
+ {
+  "id": "toan-277",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là thứ Tư. Ngày mai là thứ mấy?",
+  "say": "Hôm nay là thứ Tư. Ngày mai là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Năm",
+   "Chủ nhật",
+   "thứ Hai",
+   "thứ Bảy"
+  ],
+  "answer": "thứ Năm",
+  "explain": "Sau thứ Tư là thứ Năm."
+ },
+ {
+  "id": "toan-278",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là thứ Năm. Ngày mai là thứ mấy?",
+  "say": "Hôm nay là thứ Năm. Ngày mai là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Sáu",
+   "thứ Tư",
+   "thứ Ba",
+   "Chủ nhật"
+  ],
+  "answer": "thứ Sáu",
+  "explain": "Sau thứ Năm là thứ Sáu."
+ },
+ {
+  "id": "toan-279",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là thứ Bảy. Hôm qua là thứ mấy?",
+  "say": "Hôm nay là thứ Bảy. Hôm qua là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Bảy",
+   "thứ Năm",
+   "Chủ nhật",
+   "thứ Sáu"
+  ],
+  "answer": "thứ Sáu",
+  "explain": "Trước thứ Bảy là thứ Sáu."
+ },
+ {
+  "id": "toan-280",
+  "subject": "toan",
+  "topic": "Ngày trong tuần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là Chủ nhật. Ngày mai là thứ mấy?",
+  "say": "Hôm nay là Chủ nhật. Ngày mai là thứ mấy?",
+  "lang": "vi",
+  "options": [
+   "thứ Sáu",
+   "thứ Bảy",
+   "thứ Năm",
+   "thứ Hai"
+  ],
+  "answer": "thứ Hai",
+  "explain": "Sau Chủ nhật là thứ Hai."
+ },
+ {
+  "id": "toan-281",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Mai có 6 quả bóng bay, Bình cho Mai thêm 2 quả. Hỏi Mai có tất cả bao nhiêu quả bóng bay?",
+  "say": "Mai có 6 quả bóng bay, Bình cho Mai thêm 2 quả. Hỏi Mai có tất cả bao nhiêu quả bóng bay?",
+  "lang": "vi",
+  "image": "🎈",
+  "text": "___ quả bóng bay",
+  "answer": "8",
+  "accept": [
+   "8"
+  ],
+  "options": [
+   "11",
+   "6",
+   "5",
+   "8"
+  ],
+  "explain": "6 + 2 = 8 (quả bóng bay)."
+ },
+ {
+  "id": "toan-282",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tú có 15 con cá, Tú cho An 6 con. Hỏi Tú còn lại bao nhiêu con cá?",
+  "say": "Tú có 15 con cá, Tú cho An 6 con. Hỏi Tú còn lại bao nhiêu con cá?",
+  "lang": "vi",
+  "image": "🐟",
+  "text": "___ con cá",
+  "answer": "9",
+  "accept": [
+   "9"
+  ],
+  "options": [
+   "9",
+   "5",
+   "6",
+   "12"
+  ],
+  "explain": "15 - 6 = 9 (con cá)."
+ },
+ {
+  "id": "toan-283",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Hà có 3 con vịt, Linh cho Hà thêm 8 con. Hỏi Hà có tất cả bao nhiêu con vịt?",
+  "say": "Hà có 3 con vịt, Linh cho Hà thêm 8 con. Hỏi Hà có tất cả bao nhiêu con vịt?",
+  "lang": "vi",
+  "image": "🦆",
+  "text": "___ con vịt",
+  "answer": "11",
+  "accept": [
+   "11"
+  ],
+  "options": [
+   "11",
+   "14",
+   "12",
+   "15"
+  ],
+  "explain": "3 + 8 = 11 (con vịt)."
+ },
+ {
+  "id": "toan-284",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Hà có 6 chiếc ô tô, Hà cho Bình 4 chiếc. Hỏi Hà còn lại bao nhiêu chiếc ô tô?",
+  "say": "Hà có 6 chiếc ô tô, Hà cho Bình 4 chiếc. Hỏi Hà còn lại bao nhiêu chiếc ô tô?",
+  "lang": "vi",
+  "image": "🚗",
+  "text": "___ chiếc ô tô",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "options": [
+   "2",
+   "3",
+   "5",
+   "4"
+  ],
+  "explain": "6 - 4 = 2 (chiếc ô tô)."
+ },
+ {
+  "id": "toan-285",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Bình có 7 quả táo, Hà cho Bình thêm 6 quả. Hỏi Bình có tất cả bao nhiêu quả táo?",
+  "say": "Bình có 7 quả táo, Hà cho Bình thêm 6 quả. Hỏi Bình có tất cả bao nhiêu quả táo?",
+  "lang": "vi",
+  "image": "🍎",
+  "text": "___ quả táo",
+  "answer": "13",
+  "accept": [
+   "13"
+  ],
+  "options": [
+   "13",
+   "17",
+   "15",
+   "14"
+  ],
+  "explain": "7 + 6 = 13 (quả táo)."
+ },
+ {
+  "id": "toan-286",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Linh có 13 con vịt, Linh cho Lan 12 con. Hỏi Linh còn lại bao nhiêu con vịt?",
+  "say": "Linh có 13 con vịt, Linh cho Lan 12 con. Hỏi Linh còn lại bao nhiêu con vịt?",
+  "lang": "vi",
+  "image": "🦆",
+  "text": "___ con vịt",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "3",
+   "0",
+   "4",
+   "1"
+  ],
+  "explain": "13 - 12 = 1 (con vịt)."
+ },
+ {
+  "id": "toan-287",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Mai có 9 con vịt, Hà cho Mai thêm 2 con. Hỏi Mai có tất cả bao nhiêu con vịt?",
+  "say": "Mai có 9 con vịt, Hà cho Mai thêm 2 con. Hỏi Mai có tất cả bao nhiêu con vịt?",
+  "lang": "vi",
+  "image": "🦆",
+  "text": "___ con vịt",
+  "answer": "11",
+  "accept": [
+   "11"
+  ],
+  "options": [
+   "11",
+   "10",
+   "9",
+   "15"
+  ],
+  "explain": "9 + 2 = 11 (con vịt)."
+ },
+ {
+  "id": "toan-288",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Lan có 5 con cá, Lan cho Nam 1 con. Hỏi Lan còn lại bao nhiêu con cá?",
+  "say": "Lan có 5 con cá, Lan cho Nam 1 con. Hỏi Lan còn lại bao nhiêu con cá?",
+  "lang": "vi",
+  "image": "🐟",
+  "text": "___ con cá",
+  "answer": "4",
+  "accept": [
+   "4"
+  ],
+  "options": [
+   "8",
+   "4",
+   "3",
+   "1"
+  ],
+  "explain": "5 - 1 = 4 (con cá)."
+ },
+ {
+  "id": "toan-289",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Nam có 7 con chó, An cho Nam thêm 1 con. Hỏi Nam có tất cả bao nhiêu con chó?",
+  "say": "Nam có 7 con chó, An cho Nam thêm 1 con. Hỏi Nam có tất cả bao nhiêu con chó?",
+  "lang": "vi",
+  "image": "🐶",
+  "text": "___ con chó",
+  "answer": "8",
+  "accept": [
+   "8"
+  ],
+  "options": [
+   "8",
+   "9",
+   "10",
+   "4"
+  ],
+  "explain": "7 + 1 = 8 (con chó)."
+ },
+ {
+  "id": "toan-290",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Tú có 9 cái bút chì, Tú cho An 6 cái. Hỏi Tú còn lại bao nhiêu cái bút chì?",
+  "say": "Tú có 9 cái bút chì, Tú cho An 6 cái. Hỏi Tú còn lại bao nhiêu cái bút chì?",
+  "lang": "vi",
+  "image": "✏️",
+  "text": "___ cái bút chì",
+  "answer": "3",
+  "accept": [
+   "3"
+  ],
+  "options": [
+   "5",
+   "4",
+   "0",
+   "3"
+  ],
+  "explain": "9 - 6 = 3 (cái bút chì)."
+ },
+ {
+  "id": "toan-291",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Hà có 5 quả chuối, Hoa cho Hà thêm 9 quả. Hỏi Hà có tất cả bao nhiêu quả chuối?",
+  "say": "Hà có 5 quả chuối, Hoa cho Hà thêm 9 quả. Hỏi Hà có tất cả bao nhiêu quả chuối?",
+  "lang": "vi",
+  "image": "🍌",
+  "text": "___ quả chuối",
+  "answer": "14",
+  "accept": [
+   "14"
+  ],
+  "options": [
+   "18",
+   "11",
+   "13",
+   "14"
+  ],
+  "explain": "5 + 9 = 14 (quả chuối)."
+ },
+ {
+  "id": "toan-292",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "An có 9 cái bút chì, An cho Minh 4 cái. Hỏi An còn lại bao nhiêu cái bút chì?",
+  "say": "An có 9 cái bút chì, An cho Minh 4 cái. Hỏi An còn lại bao nhiêu cái bút chì?",
+  "lang": "vi",
+  "image": "✏️",
+  "text": "___ cái bút chì",
+  "answer": "5",
+  "accept": [
+   "5"
+  ],
+  "options": [
+   "8",
+   "1",
+   "7",
+   "5"
+  ],
+  "explain": "9 - 4 = 5 (cái bút chì)."
+ },
+ {
+  "id": "toan-293",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Linh có 5 con chó, Tú cho Linh thêm 7 con. Hỏi Linh có tất cả bao nhiêu con chó?",
+  "say": "Linh có 5 con chó, Tú cho Linh thêm 7 con. Hỏi Linh có tất cả bao nhiêu con chó?",
+  "lang": "vi",
+  "image": "🐶",
+  "text": "___ con chó",
+  "answer": "12",
+  "accept": [
+   "12"
+  ],
+  "options": [
+   "14",
+   "12",
+   "15",
+   "11"
+  ],
+  "explain": "5 + 7 = 12 (con chó)."
+ },
+ {
+  "id": "toan-294",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Mai có 7 con gà, Mai cho Linh 2 con. Hỏi Mai còn lại bao nhiêu con gà?",
+  "say": "Mai có 7 con gà, Mai cho Linh 2 con. Hỏi Mai còn lại bao nhiêu con gà?",
+  "lang": "vi",
+  "image": "🐔",
+  "text": "___ con gà",
+  "answer": "5",
+  "accept": [
+   "5"
+  ],
+  "options": [
+   "3",
+   "2",
+   "5",
+   "9"
+  ],
+  "explain": "7 - 2 = 5 (con gà)."
+ },
+ {
+  "id": "toan-295",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Linh có 4 con gà, Minh cho Linh thêm 8 con. Hỏi Linh có tất cả bao nhiêu con gà?",
+  "say": "Linh có 4 con gà, Minh cho Linh thêm 8 con. Hỏi Linh có tất cả bao nhiêu con gà?",
+  "lang": "vi",
+  "image": "🐔",
+  "text": "___ con gà",
+  "answer": "12",
+  "accept": [
+   "12"
+  ],
+  "options": [
+   "13",
+   "8",
+   "12",
+   "10"
+  ],
+  "explain": "4 + 8 = 12 (con gà)."
+ },
+ {
+  "id": "toan-296",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Hà có 7 bông hoa, Hà cho Bình 5 bông. Hỏi Hà còn lại bao nhiêu bông hoa?",
+  "say": "Hà có 7 bông hoa, Hà cho Bình 5 bông. Hỏi Hà còn lại bao nhiêu bông hoa?",
+  "lang": "vi",
+  "image": "🌸",
+  "text": "___ bông hoa",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "options": [
+   "3",
+   "6",
+   "1",
+   "2"
+  ],
+  "explain": "7 - 5 = 2 (bông hoa)."
+ },
+ {
+  "id": "toan-297",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Nam có 3 quả chuối, An cho Nam thêm 9 quả. Hỏi Nam có tất cả bao nhiêu quả chuối?",
+  "say": "Nam có 3 quả chuối, An cho Nam thêm 9 quả. Hỏi Nam có tất cả bao nhiêu quả chuối?",
+  "lang": "vi",
+  "image": "🍌",
+  "text": "___ quả chuối",
+  "answer": "12",
+  "accept": [
+   "12"
+  ],
+  "options": [
+   "12",
+   "11",
+   "8",
+   "13"
+  ],
+  "explain": "3 + 9 = 12 (quả chuối)."
+ },
+ {
+  "id": "toan-298",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Linh có 6 bông hoa, Linh cho Mai 3 bông. Hỏi Linh còn lại bao nhiêu bông hoa?",
+  "say": "Linh có 6 bông hoa, Linh cho Mai 3 bông. Hỏi Linh còn lại bao nhiêu bông hoa?",
+  "lang": "vi",
+  "image": "🌸",
+  "text": "___ bông hoa",
+  "answer": "3",
+  "accept": [
+   "3"
+  ],
+  "options": [
+   "3",
+   "6",
+   "4",
+   "5"
+  ],
+  "explain": "6 - 3 = 3 (bông hoa)."
+ },
+ {
+  "id": "toan-299",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Minh có 4 ngôi sao, Hoa cho Minh thêm 1 ngôi. Hỏi Minh có tất cả bao nhiêu ngôi sao?",
+  "say": "Minh có 4 ngôi sao, Hoa cho Minh thêm 1 ngôi. Hỏi Minh có tất cả bao nhiêu ngôi sao?",
+  "lang": "vi",
+  "image": "⭐",
+  "text": "___ ngôi sao",
+  "answer": "5",
+  "accept": [
+   "5"
+  ],
+  "options": [
+   "7",
+   "5",
+   "6",
+   "2"
+  ],
+  "explain": "4 + 1 = 5 (ngôi sao)."
+ },
+ {
+  "id": "toan-300",
+  "subject": "toan",
+  "topic": "Toán có lời văn",
+  "level": 3,
+  "type": "fill",
+  "prompt": "Minh có 11 con cá, Minh cho Bình 10 con. Hỏi Minh còn lại bao nhiêu con cá?",
+  "say": "Minh có 11 con cá, Minh cho Bình 10 con. Hỏi Minh còn lại bao nhiêu con cá?",
+  "lang": "vi",
+  "image": "🐟",
+  "text": "___ con cá",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "options": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "explain": "11 - 10 = 1 (con cá)."
+ }
+]

@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Nhiệm vụ lái xe</title>
+  <link rel="stylesheet" href="static/animations.css">
+  <link rel="stylesheet" href="static/vehicles.css">
+  <link rel="stylesheet" href="static/style.css">
+  <link rel="stylesheet" href="static/ui.css">
+  
+  <script type="importmap">{"imports": {"three": "./static/vendor/three/build/three.module.min.js", "three/addons/": "./static/vendor/three/examples/jsm/", "static/": "./static/"}}</script>
+<script>window.XE_OFFLINE = true;</script>
+  <link rel="stylesheet" href="static/town.css">
+  <link rel="stylesheet" href="static/xe/quiz.css">
+  <link rel="stylesheet" href="static/xe/missions.css">
+  <link rel="stylesheet" href="static/xe/missions_ui.css">   
+  <script src="static/xe/speech.js" defer></script>
+  <script src="static/taskbar.js" defer></script>
+  <script type="module" src="static/xe/missions_menu.js"></script>   
+
+<meta name="theme-color" content="#0b0f17"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><script>if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js"));</script>
+</head>
+<body class="town missions ms-menu-open">
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute">
+  <defs>
+    
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".35"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f9fa"/>
+      <stop offset=".5" stop-color="#ced4da"/>
+      <stop offset="1" stop-color="#868e96"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0fbfc"/>
+      <stop offset="1" stop-color="#90e0ef"/>
+    </linearGradient>
+    <radialGradient id="rim" cx=".4" cy=".35" r=".7">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".6" stop-color="#ced4da"/>
+      <stop offset="1" stop-color="#868e96"/>
+    </radialGradient>
+  </defs>
+</svg>
+  
+<div id="stage"></div>
+<script id="vehicles-data" type="application/json">[{"desc": "Xe th\u1ec3 thao d\u00e1ng th\u1ea5p, \u0111\u1ed9ng c\u01a1 c\u1ef1c m\u1ea1nh, ch\u1ea1y nhanh h\u01a1n 400 km/h.", "en": "Supercar", "key": "supercar", "vi": "Si\u00eau xe th\u1ec3 thao", "zone": "hall"}, {"desc": "Xe m\u00e1y nh\u1ecf g\u1ecdn, c\u00f3 s\u00e0n \u0111\u1ec3 ch\u00e2n v\u00e0 c\u1ed1p d\u01b0\u1edbi y\u00ean, \u0111i l\u1ea1i trong ph\u1ed1 r\u1ea5t ti\u1ec7n.", "en": "Scooter", "key": "scooter", "vi": "Xe m\u00e1y tay ga", "zone": "hall"}, {"desc": "Ch\u1ea1y b\u1eb1ng pin, kh\u00f4ng c\u00f3 \u1ed1ng x\u1ea3 n\u00ean kh\u00f4ng nh\u1ea3 kh\u00f3i. C\u1eafm s\u1ea1c nh\u01b0 \u0111i\u1ec7n tho\u1ea1i, m\u00e1i k\u00ednh nh\u00ecn \u0111\u01b0\u1ee3c b\u1ea7u tr\u1eddi.", "en": "Electric car", "key": "ev", "vi": "Xe \u0111i\u1ec7n", "zone": "hall"}, {"desc": "Xe h\u1ea1ng sang d\u00e0i v\u00e0 \u00eam, gh\u1ebf da, \u1ed1p g\u1ed7, tr\u1ea7n xe c\u00f3 \u0111\u00e8n nh\u01b0 b\u1ea7u tr\u1eddi sao. C\u1eeda sau m\u1edf ng\u01b0\u1ee3c \u0111\u1ec3 kh\u00e1ch b\u01b0\u1edbc ra d\u1ec5 d\u00e0ng.", "en": "Luxury car", "key": "luxury", "vi": "Xe sang", "zone": "hall"}, {"desc": "Xe \u0111i\u1ec7n mini m\u00e0u \u0111\u1ecf, nh\u1ecf g\u1ecdn m\u00e0 g\u1ea7m cao, b\u00e1nh to. Mui \u0111en, d\u1ea3i \u0111\u00e8n LED ch\u1ea1y ngang m\u0169i xe, ch\u1edf \u0111\u01b0\u1ee3c 4 ng\u01b0\u1eddi.", "en": "VF 3 mini electric SUV", "key": "vf3", "vi": "Xe \u0111i\u1ec7n VF 3", "zone": "hall"}, {"desc": "Ch\u1edf h\u00e0ng ho\u00e1 trong th\u00e0nh ph\u1ed1 v\u00e0 gi\u1eefa c\u00e1c t\u1ec9nh, th\u00f9ng k\u00edn gi\u00fap h\u00e0ng kh\u00f4ng b\u1ecb \u01b0\u1edbt.", "en": "Box truck", "key": "box", "vi": "Xe t\u1ea3i th\u00f9ng", "zone": "yard"}, {"desc": "K\u00e9o nh\u1eefng th\u00f9ng container kh\u1ed5ng l\u1ed3 t\u1eeb c\u1ea3ng bi\u1ec3n \u0111i kh\u1eafp n\u01a1i.", "en": "Container truck", "key": "container", "vi": "Xe container", "zone": "yard"}, {"desc": "\u0110\u1ea7u k\u00e9o container cabin n\u00f3c cao, c\u00f3 thanh \u0111\u00e8n tr\u00ean n\u00f3c. Ph\u00eda sau c\u00f3 m\u00e2m k\u00e9o \u0111\u1ec3 m\u00f3c r\u01a1 mo\u00f3c ch\u1edf container.", "en": "MAN tractor unit", "key": "tractor", "vi": "\u0110\u1ea7u k\u00e9o MAN", "zone": "yard"}, {"desc": "Ch\u1edf c\u00e1t, \u0111\u00e1, \u0111\u1ea5t \u1edf c\u00f4ng tr\u01b0\u1eddng. Th\u00f9ng xe n\u00e2ng l\u00ean \u0111\u1ec3 \u0111\u1ed5 v\u1eadt li\u1ec7u.", "en": "Dump truck", "key": "dump", "vi": "Xe ben", "zone": "yard"}, {"desc": "\u0110\u00e0o \u0111\u1ea5t, x\u00fac v\u1eadt li\u1ec7u n\u1eb7ng. Ch\u1ea1y b\u1eb1ng b\u00e1nh x\u00edch n\u00ean \u0111i \u0111\u01b0\u1ee3c tr\u00ean n\u1ec1n \u0111\u1ea5t y\u1ebfu.", "en": "Excavator", "key": "excavator", "vi": "M\u00e1y x\u00fac", "zone": "yard"}, {"desc": "B\u1ed3n xe quay li\u00ean t\u1ee5c \u0111\u1ec3 b\u00ea t\u00f4ng kh\u00f4ng b\u1ecb \u0111\u00f4ng c\u1ee9ng tr\u00ean \u0111\u01b0\u1eddng t\u1edbi c\u00f4ng tr\u00ecnh.", "en": "Concrete mixer truck", "key": "mixer", "vi": "Xe tr\u1ed9n b\u00ea t\u00f4ng", "zone": "yard"}, {"desc": "N\u00e2ng v\u00e0 di chuy\u1ec3n v\u1eadt n\u1eb7ng nh\u01b0 d\u1ea7m th\u00e9p, c\u1ea5u ki\u1ec7n b\u00ea t\u00f4ng l\u00ean cao.", "en": "Crane truck", "key": "crane", "vi": "Xe c\u1ea9u", "zone": "yard"}, {"desc": "Ch\u1edf nhi\u1ec1u h\u00e0nh kh\u00e1ch c\u00f9ng l\u00fac tr\u00ean c\u00e1c tuy\u1ebfn \u0111\u01b0\u1eddng c\u1ed1 \u0111\u1ecbnh trong th\u00e0nh ph\u1ed1.", "en": "Bus", "key": "bus", "vi": "Xe bu\u00fdt", "zone": "yard"}, {"desc": "Hai toa n\u1ed1i v\u1edbi nhau b\u1eb1ng kh\u1edbp xoay gi\u1ed1ng \u0111\u00e0n x\u1ebfp, n\u00ean xe r\u1ea5t d\u00e0i m\u00e0 v\u1eabn qu\u1eb9o cua \u0111\u01b0\u1ee3c. Ch\u1edf g\u1ea7n g\u1ea5p \u0111\u00f4i xe bu\u00fdt th\u01b0\u1eddng.", "en": "Articulated bus", "key": "artbus", "vi": "Xe bu\u00fdt kh\u1edbp n\u1ed1i", "zone": "yard"}, {"desc": "K\u00e9o b\u1ed3n tr\u00f2n d\u00e0i ch\u1edf x\u0103ng d\u1ea7u t\u1edbi c\u00e2y x\u0103ng. B\u1ed3n chia nhi\u1ec1u ng\u0103n, m\u1ed7i ng\u0103n c\u00f3 n\u1eafp ri\u00eang tr\u00ean n\u00f3c.", "en": "Tanker truck", "key": "tanker", "vi": "Xe b\u1ed3n", "zone": "yard"}, {"desc": "K\u00e9o xe b\u1ecb h\u1ecfng ho\u1eb7c h\u1ebft x\u0103ng v\u1ec1 tr\u1ea1m s\u1eeda xe. C\u00f3 c\u1ea7n k\u00e9o, t\u1eddi c\u00e1p, m\u00f3c v\u00e0 c\u00e0ng n\u00e2ng b\u00e1nh ph\u00eda sau, \u0111\u00e8n v\u00e0ng nh\u1ea5p nh\u00e1y khi l\u00e0m vi\u1ec7c.", "en": "Tow truck", "key": "tow", "vi": "Xe c\u1ee9u h\u1ed9", "zone": "yard"}, {"desc": "Ch\u1edf n\u01b0\u1edbc, v\u00f2i v\u00e0 thang d\u00e0i \u0111\u1ec3 d\u1eadp l\u1eeda, c\u1ee9u ng\u01b0\u1eddi \u1edf nh\u00e0 cao t\u1ea7ng.", "en": "Fire truck", "key": "fire", "vi": "Xe c\u1ee9u h\u1ecfa", "zone": "yard"}, {"desc": "Ch\u1edf ng\u01b0\u1eddi b\u1ec7nh t\u1edbi b\u1ec7nh vi\u1ec7n th\u1eadt nhanh, b\u00ean trong c\u00f3 c\u00e1ng v\u00e0 \u0111\u1ed3 s\u01a1 c\u1ee9u.", "en": "Ambulance", "key": "ambulance", "vi": "Xe c\u1ee9u th\u01b0\u01a1ng", "zone": "yard"}, {"desc": "\u0110i tu\u1ea7n tra gi\u1eef an to\u00e0n cho m\u1ecdi ng\u01b0\u1eddi, c\u00f3 \u0111\u00e8n v\u00e0 c\u00f2i \u01b0u ti\u00ean.", "en": "Police car", "key": "police", "vi": "Xe c\u1ea3nh s\u00e1t", "zone": "yard"}, {"desc": "Xe b\u00e1n t\u1ea3i gia c\u1ed1 khung th\u00e9p, c\u1ea3n tr\u01b0\u1edbc h\u00fac qu\u00e1i, th\u00f9ng sau ch\u1edf \u0111\u1ed3 ti\u1ebfp t\u1ebf.", "en": "Zombie pickup", "img": "models/cars/zombie_pickup.png", "key": "zombie", "player": true, "vi": "B\u00e1n t\u1ea3i t\u1eadn th\u1ebf", "zone": "player"}, {"desc": "Xe th\u1ec3 thao 2 c\u1eeda \u0111\u00e8n pha b\u1eadt l\u00ean, \u0111\u1ed9ng c\u01a1 xoay \u00eam v\u00e0 b\u1ed1c.", "en": "Mazda RX-7", "img": "models/cars/rx7.png", "key": "rx7", "player": true, "vi": "Mazda RX-7", "zone": "player"}]</script>
+
+<p class="town-hint" id="ms-hint">Đang dựng bản đồ...</p>
+<section class="ms-hud">   
+  <div class="ms-topbar">
+    <div class="ms-road" id="ms-trip">🏁 Còn 20 km</div>
+    <div class="ms-road" id="ms-goal" hidden>🎯</div>
+    <div class="ms-road" id="ms-passed">❓ Trạm câu hỏi: 0 / 0</div>
+    <div class="ms-road" id="ms-clock">🕖 07:12</div>
+  </div>
+  <div class="ms-side">
+    <div class="ms-coins" id="ms-coins">🟡 <b>…</b></div>
+    <div class="ms-road" id="ms-damage">🟢 Xe: Nguyên vẹn</div>
+    <div class="ms-road" id="ms-zone">📍</div>
+    <div class="ms-road" id="ms-road">🛣️ Trên đường</div>
+    <div class="ms-road" id="ms-pax" hidden>🚌</div>
+  </div>
+  <div class="ms-gauge" style="--sp:0"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="50"/><circle class="val" cx="60" cy="60" r="50"/></svg><b id="ms-speed">0</b><span>km/h</span>
+    <div class="ms-fuel" id="ms-fuel"><span>⛽</span><i><b></b></i><small></small></div></div>
+  <div class="ms-tools">
+    <label class="ms-pick">Xe <select id="ms-car"></select></label>
+    <button type="button" class="ms-btn" id="ms-view" title="Đổi góc nhìn: sau xe / trong xe có gương chiếu hậu (phím C)">🎥 Trong xe</button>
+    <button type="button" class="ms-btn" id="ms-reset" title="Đưa xe về giữa đường">🔄 Về giữa đường</button>
+    <button type="button" class="ms-btn" id="ms-sound" title="Bật / tắt âm thanh">🔊</button>
+    <button type="button" class="ms-btn" id="ms-exit" hidden title="Lưu hành trình rồi thoát - lần sau chọn lại xe này để đi tiếp">🚪 Thoát (lưu hành trình)</button>
+    
+  </div>
+</section>
+<canvas class="ms-mini" id="ms-mini" width="200" height="200"></canvas>
+<div class="ms-nav" id="ms-nav" hidden><span class="ms-nav-arrow" id="ms-nav-arrow">⬆️</span><span><b id="ms-nav-text"></b><small id="ms-nav-dist"></small></span><span class="ms-light" id="ms-light"></span></div>
+<div class="ms-toast" id="ms-toast" hidden></div>
+<div class="ms-qwarn" id="ms-qwarn" hidden></div>
+<button type="button" class="ms-phone" id="ms-phone" title="Gọi cứu hộ (3 tiền vàng)">📞</button>
+<div class="ms-fade" id="ms-fade"></div>
+<div class="ms-arms"><button type="button" class="ms-arm" id="ms-blast" hidden title="Chiêu nổ (phím Q)">💥</button><button type="button" class="ms-arm" id="ms-fire" hidden title="Giữ để bắn (phím F)">🔫</button></div>
+<div class="ms-actions"><button type="button" class="ms-btn big" id="ms-refuel" hidden>⛽ Đổ xăng</button><button type="button" class="ms-btn big" id="ms-repair" hidden>🔧 Sửa xe</button><button type="button" class="ms-btn big" id="ms-garage" hidden>🛠️ Gara nâng cấp</button></div>
+<div class="ms-quiz" id="ms-quiz" hidden>
+  <div class="ms-quiz-card">
+    <h2 class="ms-quiz-title" id="ms-quiz-title"></h2>
+    <p class="ms-quiz-sub">Trả lời đúng 5 câu để dọn đường và đi tiếp nhé!</p>
+    <div class="ms-quiz-dots" id="ms-quiz-dots"></div>
+    <div id="ms-quiz-box"></div>
+    <div class="ms-quiz-actions">
+      <button type="button" class="ms-btn" id="ms-quiz-next" hidden>🔄 Câu khác</button>
+      <button type="button" class="ms-btn go" id="ms-quiz-go" hidden>🚚 Đi tiếp</button>
+    </div>
+  </div>
+</div>
+<!-- Màn chọn nhiệm vụ (05/12 giao diện mới): nền tự vẽ, cột trái = xe đang chọn + nút Bắt đầu (luôn thấy), cột phải = các lựa chọn -->
+<div class="ms-start" id="ms-start">
+  <div class="ms-bg" aria-hidden="true">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="msSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="sk0"/><stop offset=".55" class="sk1"/><stop offset="1" class="sk2"/></linearGradient>
+        <radialGradient id="msSun" cx=".5" cy=".5" r=".5"><stop offset="0" class="sun0"/><stop offset="1" class="sun1"/></radialGradient>
+        <linearGradient id="msRoad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f3a"/><stop offset="1" stop-color="#11141b"/></linearGradient>
+      </defs>
+      <rect width="1600" height="900" fill="url(#msSky)"/>
+      <circle cx="800" cy="470" r="210" fill="url(#msSun)"/>
+      <path class="hill3" d="M0 520 L140 450 L300 500 L470 410 L640 480 L800 430 L980 490 L1150 400 L1330 470 L1480 420 L1600 460 V900 H0Z"/>
+      <path class="hill2" d="M0 560 Q200 500 420 545 T860 540 T1280 530 T1600 545 V900 H0Z"/>
+      <path class="hill1" d="M0 610 Q300 570 620 600 T1240 600 T1600 590 V900 H0Z"/>
+      <path d="M760 560 L840 560 L1500 900 L100 900Z" fill="url(#msRoad)"/>
+      <path d="M760 560 L775 560 L330 900 L250 900Z M825 560 L840 560 L1350 900 L1270 900Z" fill="#e9eef5" opacity=".55"/>
+      <g class="ms-dash" fill="#ffc43d"><path d="M797 575 h6 l3 30 h-12Z"/><path d="M795 640 h10 l5 55 h-20Z"/><path d="M792 750 h16 l8 90 h-32Z"/></g>
+      <g class="ms-streaks" stroke="#fff" stroke-linecap="round" opacity=".18"><path d="M120 300 h220"/><path d="M1260 260 h260"/><path d="M60 380 h140"/><path d="M1380 350 h160"/></g>
+    </svg>
+  </div>
+  <div class="ms-start-card">
+    <header class="ms-head">
+      <div class="ms-logo"><span class="ms-logo-ic">🚦</span><div><b>NHIỆM VỤ LÁI XE</b><small>Chọn xe · chặng đường · môn học</small></div></div>
+      <a class="ms-credits" href="credits.html" target="_blank" title="Tác giả mô hình 3D, âm thanh (CC-BY)">© Ghi công</a><div class="ms-wallet" id="ms-menu-coins" title="Tiền vàng">🟡 <b>…</b></div>
+    </header>
+    <div class="ms-lay">
+      <aside class="ms-hero">
+        <div class="ms-hero-stage"><div class="ms-hero-car" id="ms-hero-car"></div><div class="ms-hero-floor"></div></div>
+        <div class="ms-hero-name" id="ms-hero-name"></div>
+        <div class="ms-hero-meta"><span class="ms-chip" id="ms-hero-tag"></span><span class="ms-chip gold" id="ms-hero-best"></span></div>
+        <p class="ms-start-sum" id="ms-start-sum"></p>
+        <div class="ms-hero-btns">
+          <button type="button" class="ms-btn go big" id="ms-start-resume" hidden>▶ Tiếp tục hành trình</button>
+          <button type="button" class="ms-btn go big" id="ms-start-go">🚦 Bắt đầu</button>
+          <button type="button" class="ms-btn big ghost" id="ms-start-gara">🛠️ Gara nâng cấp</button>
+        </div>
+      </aside>
+      <div class="ms-col">
+        <h3>Chế độ</h3>
+        <div class="ms-opts ms-mode seg" id="ms-mode">
+          <button type="button" data-v="normal">🚚 Chở hàng / chở khách</button><button type="button" data-v="apoc">☢️ Tận thế</button>
+        </div>
+        <h3>Chọn xe</h3>
+        <div class="ms-cars" id="ms-cars">
+          
+          <button type="button" class="ms-car-btn" data-key="supercar" data-vi="Siêu xe thể thao"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="110" ry="4" fill="#000" opacity=".18"/>
+<path d="M18 112 L20 92 L64 84 L110 66 L170 64 L214 88 L246 96 L248 112 Z" fill="#1f4fbf"/>
+<path d="M18 112 L20 92 L64 84 L110 66 L170 64 L214 88 L246 96 L248 112 Z" fill="url(#shade)"/>
+<path d="M112 70 L168 68 L204 88 L92 88 Z" fill="#1b2a3a" opacity=".85"/>
+<path d="M120 72 h18 l-14 14 h-16z" fill="#fff" opacity=".25"/>
+<path d="M150 92 a14 14 0 1 0 -6 26" fill="none" stroke="url(#chrome)" stroke-width="3"/>
+<rect x="236" y="96" width="10" height="4" rx="2" fill="#fff3b0"/>
+<rect x="18" y="94" width="8" height="4" rx="2" fill="#e63946"/>
+<rect x="60" y="112" width="140" height="4" fill="#0f172a"/>
+<g transform="translate(66 120)"><g class="wheel">
+  <circle r="16" fill="#212529"/>
+  <circle r="14.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="9.3" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(0)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(72)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(144)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(216)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.6" fill="#6c757d"/>
+</g></g><g transform="translate(204 120)"><g class="wheel">
+  <circle r="16" fill="#212529"/>
+  <circle r="14.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="9.3" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(0)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(72)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(144)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(216)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.6" fill="#6c757d"/>
+</g></g>
+</svg><b>Siêu xe thể thao</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="scooter" data-vi="Xe máy tay ga"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="75" ry="4" fill="#000" opacity=".18"/>
+<path d="M70 96 h70 l6 -10 h-82z" fill="#495057"/>
+<path d="M60 70 q0 -16 30 -16 h50 v40 h-70 q-10 0 -10 -24z" fill="#d62828"/>
+<path d="M60 70 q0 -16 30 -16 h50 v40 h-70 q-10 0 -10 -24z" fill="url(#shade)"/>
+<rect x="62" y="48" width="74" height="10" rx="5" fill="#212529"/>
+<path d="M150 98 L170 40 L184 44 L166 100z" fill="#d62828"/>
+<path d="M172 44 L196 64" stroke="url(#chrome)" stroke-width="4"/>
+<rect x="176" y="32" width="24" height="12" rx="4" fill="#d62828"/>
+<rect x="196" y="35" width="6" height="7" rx="2" fill="#fff3b0"/>
+<path d="M164 38 h22" stroke="#212529" stroke-width="5" stroke-linecap="round"/>
+<path d="M196 64 L200 110" stroke="url(#chrome)" stroke-width="4"/>
+<rect x="56" y="64" width="6" height="6" rx="2" fill="#e63946"/>
+<g transform="translate(84 116)"><g class="wheel">
+  <circle r="20" fill="#212529"/>
+  <circle r="18.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="11.6" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-7.2" r="1.6" fill="#495057" transform="rotate(0)"/><circle cy="-7.2" r="1.6" fill="#495057" transform="rotate(72)"/><circle cy="-7.2" r="1.6" fill="#495057" transform="rotate(144)"/><circle cy="-7.2" r="1.6" fill="#495057" transform="rotate(216)"/><circle cy="-7.2" r="1.6" fill="#495057" transform="rotate(288)"/>
+  <circle r="3.2" fill="#6c757d"/>
+</g></g><g transform="translate(200 116)"><g class="wheel">
+  <circle r="20" fill="#212529"/>
+  <circle r="18.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="11.6" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-7.2" r="1.6" fill="#495057" transform="rotate(0)"/><circle cy="-7.2" r="1.6" fill="#495057" transform="rotate(72)"/><circle cy="-7.2" r="1.6" fill="#495057" transform="rotate(144)"/><circle cy="-7.2" r="1.6" fill="#495057" transform="rotate(216)"/><circle cy="-7.2" r="1.6" fill="#495057" transform="rotate(288)"/>
+  <circle r="3.2" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe máy tay ga</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="ev" data-vi="Xe điện"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="110" ry="4" fill="#000" opacity=".18"/>
+<path d="M16 112 L18 90 L40 84 L96 56 L160 54 L214 82 L244 92 L248 112 Z" fill="#e9ecef"/>
+<path d="M16 112 L18 90 L40 84 L96 56 L160 54 L214 82 L244 92 L248 112 Z" fill="url(#shade)"/>
+<path d="M50 84 L98 60 L160 58 L206 84 Z" fill="#1b2a3a" opacity=".85"/>
+<path d="M110 62 h20 l-16 20 h-18z" fill="#fff" opacity=".2"/>
+<path d="M120 86 v24 M170 86 v24" stroke="#000" stroke-opacity=".25" stroke-width="1.5"/>
+<rect x="232" y="90" width="14" height="3" rx="1.5" fill="#fff3b0"/>
+<rect x="16" y="88" width="12" height="4" rx="2" fill="#e63946"/>
+<g transform="translate(66 120)"><g class="wheel">
+  <circle r="16" fill="#212529"/>
+  <circle r="14.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="9.3" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(0)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(72)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(144)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(216)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.6" fill="#6c757d"/>
+</g></g><g transform="translate(204 120)"><g class="wheel">
+  <circle r="16" fill="#212529"/>
+  <circle r="14.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="9.3" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(0)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(72)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(144)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(216)"/><circle cy="-5.8" r="1.3" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.6" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe điện</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="luxury" data-vi="Xe sang"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="122" ry="4" fill="#000" opacity=".18"/>
+<path d="M8 114 L8 84 L36 80 L72 80 L96 52 L176 52 L196 80 L248 82 L252 114 Z" fill="#1b1f3b"/>
+<path d="M8 114 L8 84 L36 80 L72 80 L96 52 L176 52 L196 80 L248 82 L252 114 Z" fill="url(#shade)"/>
+<path d="M100 56 h74 v2 h-74z" fill="#c9ccd1"/>
+<path d="M88 78 L100 58 h28 v20z M134 58 h38 l18 20 h-56z" fill="#1b2a3a" opacity=".8"/>
+<path d="M10 82 H248" stroke="url(#chrome)" stroke-width="2"/>
+<rect x="246" y="84" width="8" height="24" rx="1" fill="url(#chrome)"/>
+<path d="M243 82 l3 -9 l3 9" fill="url(#chrome)"/>
+<path d="M131 82 v28 M182 82 v28" stroke="#000" stroke-opacity=".35" stroke-width="1.5"/>
+<rect x="8" y="86" width="5" height="12" rx="1" fill="#e63946"/>
+<g transform="translate(60 120)"><g class="wheel">
+  <circle r="17" fill="#212529"/>
+  <circle r="15.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="9.9" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(0)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(72)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(144)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(216)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.7" fill="#6c757d"/>
+</g></g><g transform="translate(206 120)"><g class="wheel">
+  <circle r="17" fill="#212529"/>
+  <circle r="15.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="9.9" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(0)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(72)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(144)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(216)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.7" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe sang</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="vf3" data-vi="Xe điện VF 3"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="92" ry="4" fill="#000" opacity=".18"/>
+<path d="M46 112 L46 72 L56 68 L152 68 L182 76 L210 84 L216 96 L216 112 Z" fill="#c8102e"/>
+<path d="M46 112 L46 72 L56 68 L152 68 L182 76 L210 84 L216 96 L216 112 Z" fill="url(#shade)"/>
+<path d="M58 70 L62 42 L148 40 L178 72 Z" fill="#111"/>
+<path d="M68 68 L71 48 h30 v20z M107 48 h38 l24 20 h-62z" fill="#1b2a3a" opacity=".85"/>
+<path d="M118 50 h12 l-10 16 h-10z" fill="#fff" opacity=".2"/>
+<path d="M104 72 v30 M160 78 v24" stroke="#000" stroke-opacity=".25" stroke-width="1.5"/>
+<rect x="194" y="85" width="22" height="3" rx="1.5" fill="#fff"/>
+<rect x="202" y="93" width="11" height="5" rx="2" fill="#fff3b0"/>
+<rect x="46" y="80" width="7" height="4" rx="1" fill="#e63946"/>
+<text x="56" y="96" font-size="10" font-weight="700" fill="#fff">VF 3</text>
+<path d="M46 104 H216 V112 H46Z" fill="#1b1b1b"/>
+<circle cx="84" cy="117" r="21" fill="#1b1b1b"/><circle cx="180" cy="117" r="21" fill="#1b1b1b"/>
+<g transform="translate(84 118)"><g class="wheel">
+  <circle r="17" fill="#212529"/>
+  <circle r="15.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="9.9" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(0)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(72)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(144)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(216)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.7" fill="#6c757d"/>
+</g></g><g transform="translate(180 118)"><g class="wheel">
+  <circle r="17" fill="#212529"/>
+  <circle r="15.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="9.9" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(0)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(72)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(144)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(216)"/><circle cy="-6.1" r="1.4" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.7" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe điện VF 3</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="box" data-vi="Xe tải thùng"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="118" ry="4" fill="#000" opacity=".18"/>
+<rect x="18" y="34" width="150" height="81" rx="6" fill="#f4a261"/>
+<rect x="18" y="34" width="150" height="81" rx="6" fill="url(#shade)"/>
+<rect x="24" y="35" width="138" height="2" fill="#fff" opacity=".35"/>
+<path d="M93 38 v73" stroke="#000" stroke-opacity=".12" stroke-width="2"/>
+<path d="M24 40 v68" stroke="#000" stroke-opacity=".15" stroke-width="2"/>
+<rect x="18" y="94" width="150" height="8" fill="#e76f51"/>
+<rect x="174" y="34" width="6" height="26" rx="2" fill="url(#chrome)"/>
+<rect x="173" y="32" width="8" height="4" rx="1" fill="#495057"/>
+<g class="smoke" transform="translate(177 30)"><circle r="5"/><circle r="6"/><circle r="4"/></g>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="#e76f51"/>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="url(#shade)"/>
+<path d="M180 64 h30 l18 22 h-48z" fill="url(#glass)"/>
+<path d="M186 64 h7 l-7 22 h-7z" fill="#fff" opacity=".45"/>
+<path d="M176 89 v24 M218 89 v24" stroke="#000" stroke-opacity=".22" stroke-width="1.5"/>
+<rect x="204" y="93" width="9" height="3" rx="1.5" fill="#212529" opacity=".55"/>
+<rect x="227" y="68" width="5" height="13" rx="2" fill="#343a40"/>
+<circle cx="237" cy="99" r="7" fill="#ffd166" opacity=".35"/>
+<rect x="232" y="95" width="8" height="8" rx="2" fill="#fff3b0"/>
+<rect x="226" y="107" width="16" height="8" rx="2" fill="url(#chrome)"/><rect x="14" y="112" width="228" height="8" rx="3" fill="#343a40"/>
+<g transform="translate(55 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(95 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(210 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe tải thùng</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="container" data-vi="Xe container"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="118" ry="4" fill="#000" opacity=".18"/>
+<rect x="8" y="30" width="162" height="82" rx="3" fill="#2a9d8f"/>
+<rect x="8" y="30" width="162" height="82" rx="3" fill="url(#shade)"/>
+<rect x="11" y="31" width="156" height="2" fill="#fff" opacity=".35"/>
+<line x1="20" y1="36" x2="20" y2="106" stroke="#1d7a6f" stroke-width="3" stroke-linecap="round"/><line x1="35" y1="36" x2="35" y2="106" stroke="#1d7a6f" stroke-width="3" stroke-linecap="round"/><line x1="50" y1="36" x2="50" y2="106" stroke="#1d7a6f" stroke-width="3" stroke-linecap="round"/><line x1="65" y1="36" x2="65" y2="106" stroke="#1d7a6f" stroke-width="3" stroke-linecap="round"/><line x1="80" y1="36" x2="80" y2="106" stroke="#1d7a6f" stroke-width="3" stroke-linecap="round"/><line x1="95" y1="36" x2="95" y2="106" stroke="#1d7a6f" stroke-width="3" stroke-linecap="round"/><line x1="110" y1="36" x2="110" y2="106" stroke="#1d7a6f" stroke-width="3" stroke-linecap="round"/><line x1="125" y1="36" x2="125" y2="106" stroke="#1d7a6f" stroke-width="3" stroke-linecap="round"/><line x1="140" y1="36" x2="140" y2="106" stroke="#1d7a6f" stroke-width="3" stroke-linecap="round"/><line x1="155" y1="36" x2="155" y2="106" stroke="#1d7a6f" stroke-width="3" stroke-linecap="round"/>
+<path d="M12 40 v62 M16 40 v62" stroke="url(#chrome)" stroke-width="2"/>
+<rect x="174" y="34" width="6" height="26" rx="2" fill="url(#chrome)"/>
+<rect x="173" y="32" width="8" height="4" rx="1" fill="#495057"/>
+<g class="smoke" transform="translate(177 30)"><circle r="5"/><circle r="6"/><circle r="4"/></g>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="#264653"/>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="url(#shade)"/>
+<path d="M180 64 h30 l18 22 h-48z" fill="url(#glass)"/>
+<path d="M186 64 h7 l-7 22 h-7z" fill="#fff" opacity=".45"/>
+<path d="M176 89 v24 M218 89 v24" stroke="#000" stroke-opacity=".22" stroke-width="1.5"/>
+<rect x="204" y="93" width="9" height="3" rx="1.5" fill="#212529" opacity=".55"/>
+<rect x="227" y="68" width="5" height="13" rx="2" fill="#343a40"/>
+<circle cx="237" cy="99" r="7" fill="#ffd166" opacity=".35"/>
+<rect x="232" y="95" width="8" height="8" rx="2" fill="#fff3b0"/>
+<rect x="226" y="107" width="16" height="8" rx="2" fill="url(#chrome)"/><rect x="14" y="112" width="228" height="8" rx="3" fill="#343a40"/>
+<g transform="translate(35 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(65 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(140 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(210 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe container</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="tractor" data-vi="Đầu kéo MAN"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="150" cy="137" rx="100" ry="4" fill="#000" opacity=".18"/>
+<rect x="60" y="108" width="182" height="8" rx="3" fill="#343a40"/>
+<rect x="68" y="98" width="70" height="7" rx="2" fill="#495057"/>
+<ellipse cx="104" cy="98" rx="24" ry="5" fill="#212529"/>
+<rect x="60" y="100" width="6" height="22" rx="1" fill="#212529"/>
+<path d="M150 64 v40" stroke="url(#chrome)" stroke-width="2.5"/>
+<path d="M172 70 q-10 6 -22 2 M172 76 q-10 6 -22 2" stroke="#d62828" stroke-width="2" fill="none"/>
+<path d="M172 73 q-10 6 -22 2" stroke="#1d4ed8" stroke-width="2" fill="none"/>
+<rect x="172" y="38" width="46" height="22" rx="7" fill="#9aa0a6"/>
+<rect x="172" y="38" width="46" height="22" rx="7" fill="url(#shade)"/>
+<path d="M196 34 h22" stroke="url(#chrome)" stroke-width="2"/>
+<circle cx="199" cy="32" r="2.6" fill="#fff3b0" stroke="#adb5bd"/><circle cx="205" cy="32" r="2.6" fill="#fff3b0" stroke="#adb5bd"/><circle cx="211" cy="32" r="2.6" fill="#fff3b0" stroke="#adb5bd"/><circle cx="217" cy="32" r="2.6" fill="#fff3b0" stroke="#adb5bd"/>
+<rect x="176" y="33" width="5" height="5" rx="1.5" fill="#ffb703"/>
+<rect x="174" y="34" width="6" height="26" rx="2" fill="url(#chrome)"/>
+<rect x="173" y="32" width="8" height="4" rx="1" fill="#495057"/>
+<g class="smoke" transform="translate(177 30)"><circle r="5"/><circle r="6"/><circle r="4"/></g>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="#9aa0a6"/>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="url(#shade)"/>
+<path d="M180 64 h30 l18 22 h-48z" fill="url(#glass)"/>
+<path d="M186 64 h7 l-7 22 h-7z" fill="#fff" opacity=".45"/>
+<path d="M176 89 v24 M218 89 v24" stroke="#000" stroke-opacity=".22" stroke-width="1.5"/>
+<rect x="204" y="93" width="9" height="3" rx="1.5" fill="#212529" opacity=".55"/>
+<rect x="227" y="68" width="5" height="13" rx="2" fill="#343a40"/>
+<circle cx="237" cy="99" r="7" fill="#ffd166" opacity=".35"/>
+<rect x="232" y="95" width="8" height="8" rx="2" fill="#fff3b0"/>
+<rect x="226" y="107" width="16" height="8" rx="2" fill="url(#chrome)"/>
+<rect x="236" y="88" width="4" height="18" fill="#d62828"/>
+<g transform="translate(96 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(128 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(210 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g>
+</svg><b>Đầu kéo MAN</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="dump" data-vi="Xe ben"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="118" ry="4" fill="#000" opacity=".18"/>
+<g class="tip">
+  <path d="M20 50 L168 50 L160 112 L30 112Z" fill="#e9c46a"/>
+  <path d="M20 50 L168 50 L160 112 L30 112Z" fill="url(#shade)"/>
+  <path d="M60 54 L56 108 M100 54 L98 108 M140 54 L138 108" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+  <rect x="18" y="46" width="152" height="8" rx="2" fill="#d4a017"/>
+</g>
+<rect x="174" y="34" width="6" height="26" rx="2" fill="url(#chrome)"/>
+<rect x="173" y="32" width="8" height="4" rx="1" fill="#495057"/>
+<g class="smoke" transform="translate(177 30)"><circle r="5"/><circle r="6"/><circle r="4"/></g>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="#e63946"/>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="url(#shade)"/>
+<path d="M180 64 h30 l18 22 h-48z" fill="url(#glass)"/>
+<path d="M186 64 h7 l-7 22 h-7z" fill="#fff" opacity=".45"/>
+<path d="M176 89 v24 M218 89 v24" stroke="#000" stroke-opacity=".22" stroke-width="1.5"/>
+<rect x="204" y="93" width="9" height="3" rx="1.5" fill="#212529" opacity=".55"/>
+<rect x="227" y="68" width="5" height="13" rx="2" fill="#343a40"/>
+<circle cx="237" cy="99" r="7" fill="#ffd166" opacity=".35"/>
+<rect x="232" y="95" width="8" height="8" rx="2" fill="#fff3b0"/>
+<rect x="226" y="107" width="16" height="8" rx="2" fill="url(#chrome)"/><rect x="14" y="112" width="228" height="8" rx="3" fill="#343a40"/>
+<g transform="translate(60 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(100 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(210 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe ben</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="excavator" data-vi="Máy xúc"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="90" ry="4" fill="#000" opacity=".18"/>
+<rect x="50" y="104" width="160" height="30" rx="15" fill="#212529"/>
+<rect x="54" y="108" width="152" height="22" rx="11" fill="none" stroke="#495057" stroke-width="3" stroke-dasharray="4 3"/>
+<g transform="translate(66 119)"><g class="wheel">
+  <circle r="9" fill="#212529"/>
+  <circle r="7.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="5.2" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(0)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(72)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(144)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(216)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(288)"/>
+  <circle r="1.4" fill="#6c757d"/>
+</g></g><g transform="translate(98 119)"><g class="wheel">
+  <circle r="9" fill="#212529"/>
+  <circle r="7.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="5.2" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(0)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(72)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(144)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(216)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(288)"/>
+  <circle r="1.4" fill="#6c757d"/>
+</g></g><g transform="translate(130 119)"><g class="wheel">
+  <circle r="9" fill="#212529"/>
+  <circle r="7.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="5.2" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(0)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(72)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(144)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(216)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(288)"/>
+  <circle r="1.4" fill="#6c757d"/>
+</g></g><g transform="translate(162 119)"><g class="wheel">
+  <circle r="9" fill="#212529"/>
+  <circle r="7.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="5.2" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(0)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(72)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(144)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(216)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(288)"/>
+  <circle r="1.4" fill="#6c757d"/>
+</g></g><g transform="translate(194 119)"><g class="wheel">
+  <circle r="9" fill="#212529"/>
+  <circle r="7.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="5.2" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(0)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(72)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(144)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(216)"/><circle cy="-3.2" r="0.7" fill="#495057" transform="rotate(288)"/>
+  <circle r="1.4" fill="#6c757d"/>
+</g></g>
+<rect x="80" y="74" width="125" height="32" rx="4" fill="#f9c74f"/>
+<rect x="80" y="74" width="125" height="32" rx="4" fill="url(#shade)"/>
+<rect x="84" y="75" width="117" height="2" fill="#fff" opacity=".35"/>
+<rect x="110" y="52" width="6" height="22" rx="2" fill="url(#chrome)"/>
+<g class="smoke" transform="translate(113 50)"><circle r="5"/><circle r="6"/><circle r="4"/></g>
+<rect x="150" y="36" width="50" height="40" rx="4" fill="#f9c74f"/>
+<rect x="150" y="36" width="50" height="40" rx="4" fill="url(#shade)"/>
+<rect x="154" y="37" width="42" height="2" fill="#fff" opacity=".35"/>
+<rect x="158" y="42" width="34" height="24" rx="2" fill="url(#glass)"/>
+<path d="M164 42 h6 l-6 24 h-6z" fill="#fff" opacity=".45"/>
+<g class="arm">
+  <path d="M140 78 L95 28 L45 72" stroke="#f8961e" stroke-width="12" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M140 78 L95 28 L45 72" stroke="#fbbf6a" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -3)"/>
+  <path d="M128 70 L104 42" stroke="url(#chrome)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M30 66 L60 66 L54 92 L36 92Z" fill="#6c757d"/>
+  <path d="M30 66 L60 66 L54 92 L36 92Z" fill="url(#shade)"/>
+  <path d="M38 92 v5 M45 92 v5 M52 92 v5" stroke="#495057" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg><b>Máy xúc</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="mixer" data-vi="Xe trộn bê tông"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="118" ry="4" fill="#000" opacity=".18"/>
+<defs><clipPath id="drumclip-ms11"><ellipse cx="92" cy="70" rx="72" ry="36"/></clipPath></defs>
+<rect x="40" y="96" width="10" height="18" fill="#6c757d"/>
+<rect x="140" y="96" width="10" height="18" fill="#6c757d"/>
+<ellipse cx="92" cy="70" rx="72" ry="36" fill="#ced4da"/>
+<g clip-path="url(#drumclip-ms11)"><g class="stripes">
+  <path d="M-120 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M-90 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M-60 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M-30 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M0 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M30 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M60 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M90 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M120 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M150 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M180 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M210 30 l40 80" stroke="#f77f00" stroke-width="10"/><path d="M240 30 l40 80" stroke="#f77f00" stroke-width="10"/>
+</g></g>
+<ellipse cx="92" cy="70" rx="72" ry="36" fill="url(#shade)"/>
+<ellipse cx="92" cy="70" rx="72" ry="36" fill="none" stroke="#868e96" stroke-width="3"/>
+<path d="M18 62 l-8 -10 h14z" fill="#868e96"/>
+<rect x="174" y="34" width="6" height="26" rx="2" fill="url(#chrome)"/>
+<rect x="173" y="32" width="8" height="4" rx="1" fill="#495057"/>
+<g class="smoke" transform="translate(177 30)"><circle r="5"/><circle r="6"/><circle r="4"/></g>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="#f77f00"/>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="url(#shade)"/>
+<path d="M180 64 h30 l18 22 h-48z" fill="url(#glass)"/>
+<path d="M186 64 h7 l-7 22 h-7z" fill="#fff" opacity=".45"/>
+<path d="M176 89 v24 M218 89 v24" stroke="#000" stroke-opacity=".22" stroke-width="1.5"/>
+<rect x="204" y="93" width="9" height="3" rx="1.5" fill="#212529" opacity=".55"/>
+<rect x="227" y="68" width="5" height="13" rx="2" fill="#343a40"/>
+<circle cx="237" cy="99" r="7" fill="#ffd166" opacity=".35"/>
+<rect x="232" y="95" width="8" height="8" rx="2" fill="#fff3b0"/>
+<rect x="226" y="107" width="16" height="8" rx="2" fill="url(#chrome)"/><rect x="14" y="112" width="228" height="8" rx="3" fill="#343a40"/>
+<g transform="translate(50 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(90 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(210 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe trộn bê tông</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="crane" data-vi="Xe cẩu"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="118" ry="4" fill="#000" opacity=".18"/>
+<rect x="18" y="80" width="152" height="35" rx="4" fill="#ffb703"/>
+<rect x="18" y="80" width="152" height="35" rx="4" fill="url(#shade)"/>
+<rect x="22" y="81" width="144" height="2" fill="#fff" opacity=".35"/>
+<path d="M30 115 v10 h-8 M150 115 v10 h8" stroke="#495057" stroke-width="4" fill="none"/>
+<g class="boom">
+  <rect x="10" y="64" width="145" height="14" rx="3" fill="#fb8500"/>
+<rect x="10" y="64" width="145" height="14" rx="3" fill="url(#shade)"/>
+<rect x="13" y="65" width="139" height="2" fill="#fff" opacity=".35"/>
+  <path d="M18 66 l8 10 l8 -10" stroke="#ffb703" stroke-width="2" fill="none"/><path d="M35 66 l8 10 l8 -10" stroke="#ffb703" stroke-width="2" fill="none"/><path d="M52 66 l8 10 l8 -10" stroke="#ffb703" stroke-width="2" fill="none"/><path d="M69 66 l8 10 l8 -10" stroke="#ffb703" stroke-width="2" fill="none"/><path d="M86 66 l8 10 l8 -10" stroke="#ffb703" stroke-width="2" fill="none"/><path d="M103 66 l8 10 l8 -10" stroke="#ffb703" stroke-width="2" fill="none"/><path d="M120 66 l8 10 l8 -10" stroke="#ffb703" stroke-width="2" fill="none"/><path d="M137 66 l8 10 l8 -10" stroke="#ffb703" stroke-width="2" fill="none"/>
+  <line x1="16" y1="78" x2="16" y2="108" stroke="#343a40" stroke-width="2"/>
+  <path d="M12 108 h8 v6 a4 4 0 1 1 -8 0" stroke="#343a40" stroke-width="2" fill="none"/>
+</g>
+<rect x="135" y="62" width="32" height="22" rx="3" fill="#023047"/>
+<rect x="135" y="62" width="32" height="22" rx="3" fill="url(#shade)"/>
+<rect x="138" y="63" width="26" height="2" fill="#fff" opacity=".35"/>
+<rect x="174" y="34" width="6" height="26" rx="2" fill="url(#chrome)"/>
+<rect x="173" y="32" width="8" height="4" rx="1" fill="#495057"/>
+<g class="smoke" transform="translate(177 30)"><circle r="5"/><circle r="6"/><circle r="4"/></g>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="#fb8500"/>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="url(#shade)"/>
+<path d="M180 64 h30 l18 22 h-48z" fill="url(#glass)"/>
+<path d="M186 64 h7 l-7 22 h-7z" fill="#fff" opacity=".45"/>
+<path d="M176 89 v24 M218 89 v24" stroke="#000" stroke-opacity=".22" stroke-width="1.5"/>
+<rect x="204" y="93" width="9" height="3" rx="1.5" fill="#212529" opacity=".55"/>
+<rect x="227" y="68" width="5" height="13" rx="2" fill="#343a40"/>
+<circle cx="237" cy="99" r="7" fill="#ffd166" opacity=".35"/>
+<rect x="232" y="95" width="8" height="8" rx="2" fill="#fff3b0"/>
+<rect x="226" y="107" width="16" height="8" rx="2" fill="url(#chrome)"/><rect x="14" y="112" width="228" height="8" rx="3" fill="#343a40"/>
+<g transform="translate(50 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(90 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(210 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe cẩu</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="bus" data-vi="Xe buýt"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="118" ry="4" fill="#000" opacity=".18"/>
+<rect x="44" y="20" width="110" height="10" rx="3" fill="url(#chrome)"/>
+<rect x="12" y="28" width="236" height="86" rx="12" fill="#ffbe0b"/>
+<rect x="12" y="28" width="236" height="86" rx="12" fill="url(#shade)"/>
+<rect x="24" y="29" width="212" height="2" fill="#fff" opacity=".35"/>
+<rect x="12" y="88" width="236" height="8" fill="#fb5607"/>
+
+<rect x="24" y="40" width="28" height="32" rx="3" fill="url(#glass)"/>
+<path d="M28 40 h6 l-6 32 h-6z" fill="#fff" opacity=".4"/>
+
+<rect x="58" y="40" width="28" height="32" rx="3" fill="url(#glass)"/>
+<path d="M62 40 h6 l-6 32 h-6z" fill="#fff" opacity=".4"/>
+
+<rect x="92" y="40" width="28" height="32" rx="3" fill="url(#glass)"/>
+<path d="M96 40 h6 l-6 32 h-6z" fill="#fff" opacity=".4"/>
+
+<rect x="126" y="40" width="28" height="32" rx="3" fill="url(#glass)"/>
+<path d="M130 40 h6 l-6 32 h-6z" fill="#fff" opacity=".4"/>
+
+<rect x="160" y="40" width="28" height="32" rx="3" fill="url(#glass)"/>
+<path d="M164 40 h6 l-6 32 h-6z" fill="#fff" opacity=".4"/>
+
+<rect x="196" y="40" width="26" height="70" rx="3" fill="url(#glass)"/>
+<path d="M209 40 v70" stroke="#495057" stroke-width="2"/>
+<rect x="228" y="36" width="16" height="46" rx="4" fill="url(#glass)"/>
+<circle cx="241" cy="100" r="7" fill="#ffd166" opacity=".35"/>
+<rect x="236" y="96" width="9" height="8" rx="2" fill="#fff3b0"/>
+<rect x="226" y="108" width="24" height="8" rx="3" fill="url(#chrome)"/>
+<circle cx="60" cy="122" r="18" fill="#343a40"/><circle cx="196" cy="122" r="18" fill="#343a40"/>
+<g transform="translate(60 124)"><g class="wheel">
+  <circle r="15" fill="#212529"/>
+  <circle r="13.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.7" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(0)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(72)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(144)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(216)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.4" fill="#6c757d"/>
+</g></g><g transform="translate(196 124)"><g class="wheel">
+  <circle r="15" fill="#212529"/>
+  <circle r="13.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.7" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(0)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(72)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(144)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(216)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.4" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe buýt</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="artbus" data-vi="Xe buýt khớp nối"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="125" ry="4" fill="#000" opacity=".18"/>
+<rect x="4" y="34" width="92" height="80" rx="10" fill="#2a9d8f"/>
+<rect x="4" y="34" width="92" height="80" rx="10" fill="url(#shade)"/>
+<rect x="14" y="35" width="72" height="2" fill="#fff" opacity=".35"/>
+<rect x="108" y="34" width="148" height="80" rx="10" fill="#2a9d8f"/>
+<rect x="108" y="34" width="148" height="80" rx="10" fill="url(#shade)"/>
+<rect x="118" y="35" width="128" height="2" fill="#fff" opacity=".35"/>
+<rect x="94" y="38" width="16" height="74" fill="#495057"/>
+<path d="M96 40 v70" stroke="#212529" stroke-width="1.5"/><path d="M99 40 v70" stroke="#212529" stroke-width="1.5"/><path d="M102 40 v70" stroke="#212529" stroke-width="1.5"/><path d="M105 40 v70" stroke="#212529" stroke-width="1.5"/><path d="M108 40 v70" stroke="#212529" stroke-width="1.5"/>
+<rect x="4" y="90" width="92" height="6" fill="#e9c46a"/><rect x="108" y="90" width="148" height="6" fill="#e9c46a"/>
+<rect x="12" y="44" width="22" height="30" rx="3" fill="url(#glass)"/><rect x="38" y="44" width="22" height="30" rx="3" fill="url(#glass)"/><rect x="64" y="44" width="22" height="30" rx="3" fill="url(#glass)"/>
+<rect x="116" y="44" width="22" height="30" rx="3" fill="url(#glass)"/><rect x="142" y="44" width="22" height="30" rx="3" fill="url(#glass)"/><rect x="168" y="44" width="22" height="30" rx="3" fill="url(#glass)"/><rect x="194" y="44" width="22" height="30" rx="3" fill="url(#glass)"/>
+<rect x="222" y="40" width="20" height="66" rx="3" fill="url(#glass)"/>
+<rect x="244" y="38" width="10" height="44" rx="3" fill="url(#glass)"/>
+<rect x="150" y="26" width="50" height="9" rx="3" fill="#343a40"/>
+<rect x="249" y="96" width="7" height="7" rx="2" fill="#fff3b0"/>
+<circle cx="30" cy="122" r="16" fill="#343a40"/><circle cx="140" cy="122" r="16" fill="#343a40"/><circle cx="226" cy="122" r="16" fill="#343a40"/>
+<g transform="translate(30 124)"><g class="wheel">
+  <circle r="13" fill="#212529"/>
+  <circle r="11.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="7.5" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(0)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(72)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(144)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(216)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.1" fill="#6c757d"/>
+</g></g><g transform="translate(140 124)"><g class="wheel">
+  <circle r="13" fill="#212529"/>
+  <circle r="11.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="7.5" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(0)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(72)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(144)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(216)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.1" fill="#6c757d"/>
+</g></g><g transform="translate(226 124)"><g class="wheel">
+  <circle r="13" fill="#212529"/>
+  <circle r="11.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="7.5" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(0)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(72)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(144)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(216)"/><circle cy="-4.7" r="1.0" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.1" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe buýt khớp nối</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="tanker" data-vi="Xe bồn"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="118" ry="4" fill="#000" opacity=".18"/>
+<rect x="10" y="40" width="160" height="66" rx="33" fill="#ced4da"/>
+<rect x="10" y="40" width="160" height="66" rx="33" fill="url(#shade)"/>
+<rect x="18" y="80" width="144" height="6" fill="#c1121f"/>
+<path d="M42 41 v64" stroke="#868e96" stroke-width="2.5"/><rect x="34" y="34" width="14" height="6" rx="2" fill="url(#chrome)"/><path d="M74 41 v64" stroke="#868e96" stroke-width="2.5"/><rect x="66" y="34" width="14" height="6" rx="2" fill="url(#chrome)"/><path d="M106 41 v64" stroke="#868e96" stroke-width="2.5"/><rect x="98" y="34" width="14" height="6" rx="2" fill="url(#chrome)"/><path d="M138 41 v64" stroke="#868e96" stroke-width="2.5"/><rect x="130" y="34" width="14" height="6" rx="2" fill="url(#chrome)"/>
+<path d="M24 28 H160" stroke="url(#chrome)" stroke-width="2"/>
+<rect x="60" y="56" width="62" height="12" rx="3" fill="#fff" opacity=".85"/>
+<text x="91" y="65.5" font-size="9" font-weight="700" text-anchor="middle" fill="#c1121f">XĂNG DẦU</text>
+<rect x="174" y="34" width="6" height="26" rx="2" fill="url(#chrome)"/>
+<rect x="173" y="32" width="8" height="4" rx="1" fill="#495057"/>
+<g class="smoke" transform="translate(177 30)"><circle r="5"/><circle r="6"/><circle r="4"/></g>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="#c1121f"/>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="url(#shade)"/>
+<path d="M180 64 h30 l18 22 h-48z" fill="url(#glass)"/>
+<path d="M186 64 h7 l-7 22 h-7z" fill="#fff" opacity=".45"/>
+<path d="M176 89 v24 M218 89 v24" stroke="#000" stroke-opacity=".22" stroke-width="1.5"/>
+<rect x="204" y="93" width="9" height="3" rx="1.5" fill="#212529" opacity=".55"/>
+<rect x="227" y="68" width="5" height="13" rx="2" fill="#343a40"/>
+<circle cx="237" cy="99" r="7" fill="#ffd166" opacity=".35"/>
+<rect x="232" y="95" width="8" height="8" rx="2" fill="#fff3b0"/>
+<rect x="226" y="107" width="16" height="8" rx="2" fill="url(#chrome)"/><rect x="14" y="112" width="228" height="8" rx="3" fill="#343a40"/>
+<g transform="translate(30 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(60 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(140 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(210 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe bồn</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="tow" data-vi="Xe cứu hộ"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="118" ry="4" fill="#000" opacity=".18"/>
+<rect x="40" y="76" width="130" height="30" rx="4" fill="#495057"/>
+<rect x="56" y="62" width="104" height="24" rx="4" fill="#f77f00"/>
+<rect x="56" y="78" width="104" height="4" fill="#ffd60a"/>
+<text x="108" y="75" font-size="9" font-weight="700" text-anchor="middle" fill="#111">CỨU HỘ</text>
+<path d="M150 62 L118 30 L22 52" stroke="#f77f00" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M22 52 V84" stroke="#212529" stroke-width="2.5"/>
+<path d="M22 84 a5 5 0 1 0 6 4" stroke="#343a40" stroke-width="3" fill="none"/>
+<rect x="6" y="98" width="40" height="6" rx="2" fill="#ffd60a"/>
+<rect x="180" y="28" width="16" height="6" rx="2" fill="#ffb703"/>
+<rect x="174" y="34" width="6" height="26" rx="2" fill="url(#chrome)"/>
+<rect x="173" y="32" width="8" height="4" rx="1" fill="#495057"/>
+<g class="smoke" transform="translate(177 30)"><circle r="5"/><circle r="6"/><circle r="4"/></g>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="#f77f00"/>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="url(#shade)"/>
+<path d="M180 64 h30 l18 22 h-48z" fill="url(#glass)"/>
+<path d="M186 64 h7 l-7 22 h-7z" fill="#fff" opacity=".45"/>
+<path d="M176 89 v24 M218 89 v24" stroke="#000" stroke-opacity=".22" stroke-width="1.5"/>
+<rect x="204" y="93" width="9" height="3" rx="1.5" fill="#212529" opacity=".55"/>
+<rect x="227" y="68" width="5" height="13" rx="2" fill="#343a40"/>
+<circle cx="237" cy="99" r="7" fill="#ffd166" opacity=".35"/>
+<rect x="232" y="95" width="8" height="8" rx="2" fill="#fff3b0"/>
+<rect x="226" y="107" width="16" height="8" rx="2" fill="url(#chrome)"/><rect x="14" y="112" width="228" height="8" rx="3" fill="#343a40"/>
+<g transform="translate(66 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(206 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe cứu hộ</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="fire" data-vi="Xe cứu hỏa"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="118" ry="4" fill="#000" opacity=".18"/>
+<rect x="14" y="50" width="156" height="65" rx="4" fill="#d62828"/>
+<rect x="14" y="50" width="156" height="65" rx="4" fill="url(#shade)"/>
+<rect x="18" y="51" width="148" height="2" fill="#fff" opacity=".35"/>
+
+<rect x="22" y="58" width="42" height="34" rx="3" fill="#000" opacity=".12"/>
+<rect x="36" y="74" width="14" height="3" rx="1.5" fill="url(#chrome)"/>
+
+<rect x="70" y="58" width="42" height="34" rx="3" fill="#000" opacity=".12"/>
+<rect x="84" y="74" width="14" height="3" rx="1.5" fill="url(#chrome)"/>
+
+<rect x="118" y="58" width="42" height="34" rx="3" fill="#000" opacity=".12"/>
+<rect x="132" y="74" width="14" height="3" rx="1.5" fill="url(#chrome)"/>
+
+<rect x="14" y="98" width="156" height="5" fill="#fff"/>
+<circle cx="40" cy="44" r="8" fill="url(#chrome)"/><circle cx="40" cy="44" r="3" fill="#495057"/>
+<g class="ladder">
+  <path d="M24 36 H162 M24 46 H162" stroke="url(#chrome)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M28 36 v10" stroke="#adb5bd" stroke-width="2"/><path d="M40 36 v10" stroke="#adb5bd" stroke-width="2"/><path d="M52 36 v10" stroke="#adb5bd" stroke-width="2"/><path d="M64 36 v10" stroke="#adb5bd" stroke-width="2"/><path d="M76 36 v10" stroke="#adb5bd" stroke-width="2"/><path d="M88 36 v10" stroke="#adb5bd" stroke-width="2"/><path d="M100 36 v10" stroke="#adb5bd" stroke-width="2"/><path d="M112 36 v10" stroke="#adb5bd" stroke-width="2"/><path d="M124 36 v10" stroke="#adb5bd" stroke-width="2"/><path d="M136 36 v10" stroke="#adb5bd" stroke-width="2"/><path d="M148 36 v10" stroke="#adb5bd" stroke-width="2"/><path d="M160 36 v10" stroke="#adb5bd" stroke-width="2"/>
+</g>
+<rect x="150" y="44" width="16" height="8" rx="2" fill="#495057"/>
+<rect x="174" y="34" width="6" height="26" rx="2" fill="url(#chrome)"/>
+<rect x="173" y="32" width="8" height="4" rx="1" fill="#495057"/>
+<g class="smoke" transform="translate(177 30)"><circle r="5"/><circle r="6"/><circle r="4"/></g>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="#d62828"/>
+<path d="M172 58 h42 l26 30 v27 h-68z" fill="url(#shade)"/>
+<path d="M180 64 h30 l18 22 h-48z" fill="url(#glass)"/>
+<path d="M186 64 h7 l-7 22 h-7z" fill="#fff" opacity=".45"/>
+<path d="M176 89 v24 M218 89 v24" stroke="#000" stroke-opacity=".22" stroke-width="1.5"/>
+<rect x="204" y="93" width="9" height="3" rx="1.5" fill="#212529" opacity=".55"/>
+<rect x="227" y="68" width="5" height="13" rx="2" fill="#343a40"/>
+<circle cx="237" cy="99" r="7" fill="#ffd166" opacity=".35"/>
+<rect x="232" y="95" width="8" height="8" rx="2" fill="#fff3b0"/>
+<rect x="226" y="107" width="16" height="8" rx="2" fill="url(#chrome)"/>
+<rect x="184" y="52" width="12" height="6" rx="2" fill="#e63946" class="anim-blink"/>
+<rect x="196" y="52" width="12" height="6" rx="2" fill="#4361ee" class="anim-blink" style="--delay: -.3s"/>
+<rect x="14" y="112" width="228" height="8" rx="3" fill="#343a40"/>
+<g transform="translate(50 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(90 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(210 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe cứu hỏa</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="ambulance" data-vi="Xe cứu thương"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="118" ry="4" fill="#000" opacity=".18"/>
+<rect x="14" y="38" width="160" height="77" rx="10" fill="#f8f9fa"/>
+<rect x="14" y="38" width="160" height="77" rx="10" fill="url(#shade)"/>
+<rect x="24" y="39" width="140" height="2" fill="#fff" opacity=".35"/>
+<path d="M174 62 h34 l30 26 v27 h-64z" fill="#f8f9fa"/>
+<path d="M174 62 h34 l30 26 v27 h-64z" fill="url(#shade)"/>
+<path d="M180 68 h26 l22 20 h-48z" fill="url(#glass)"/>
+<rect x="14" y="94" width="224" height="8" fill="#d62828"/>
+<path d="M84 50 h12 v12 h12 v12 h-12 v12 h-12 v-12 h-12 v-12 h12z" fill="#d62828"/>
+<rect x="150" y="28" width="12" height="8" rx="2" fill="#e63946" class="anim-blink"/>
+<rect x="162" y="28" width="12" height="8" rx="2" fill="#4361ee" class="anim-blink" style="--delay: -.3s"/>
+<circle cx="232" cy="99" r="6" fill="#ffd166" opacity=".35"/>
+<rect x="228" y="96" width="8" height="7" rx="2" fill="#fff3b0"/>
+<rect x="224" y="108" width="18" height="8" rx="2" fill="url(#chrome)"/>
+<g transform="translate(55 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g><g transform="translate(205 124)"><g class="wheel">
+  <circle r="14" fill="#212529"/>
+  <circle r="12.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.1" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(0)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(72)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(144)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(216)"/><circle cy="-5.0" r="1.1" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.2" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe cứu thương</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="police" data-vi="Xe cảnh sát"><svg class="ms-car-svg" viewBox="0 0 260 140"><ellipse cx="130" cy="137" rx="105" ry="4" fill="#000" opacity=".18"/>
+<path d="M70 70 h90 l26 26 h-142z" fill="#f8f9fa"/>
+<path d="M78 74 h36 v22 h-48z M120 74 h38 l22 22 h-60z" fill="url(#glass)"/>
+<rect x="104" y="58" width="14" height="10" rx="2" fill="#e63946" class="anim-blink"/>
+<rect x="118" y="58" width="14" height="10" rx="2" fill="#4361ee" class="anim-blink" style="--delay: -.3s"/>
+<rect x="100" y="66" width="36" height="5" rx="2" fill="#343a40"/>
+<rect x="20" y="94" width="220" height="30" rx="12" fill="#f8f9fa"/>
+<rect x="20" y="94" width="220" height="30" rx="12" fill="url(#shade)"/>
+<rect x="32" y="95" width="196" height="2" fill="#fff" opacity=".35"/>
+<rect x="60" y="102" width="130" height="10" fill="#1d4ed8"/>
+<path d="M118 96 v26" stroke="#000" stroke-opacity=".25" stroke-width="1.5"/>
+<rect x="228" y="100" width="12" height="7" rx="2" fill="#fff3b0"/>
+<rect x="20" y="100" width="8" height="7" rx="2" fill="#e63946"/>
+<g transform="translate(68 124)"><g class="wheel">
+  <circle r="15" fill="#212529"/>
+  <circle r="13.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.7" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(0)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(72)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(144)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(216)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.4" fill="#6c757d"/>
+</g></g><g transform="translate(192 124)"><g class="wheel">
+  <circle r="15" fill="#212529"/>
+  <circle r="13.5" fill="none" stroke="#495057" stroke-width="2.5" stroke-dasharray="2.5 2.5"/>
+  <circle r="8.7" fill="url(#rim)" stroke="#6c757d" stroke-width="1"/>
+  <circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(0)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(72)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(144)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(216)"/><circle cy="-5.4" r="1.2" fill="#495057" transform="rotate(288)"/>
+  <circle r="2.4" fill="#6c757d"/>
+</g></g>
+</svg><b>Xe cảnh sát</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="zombie" data-vi="Bán tải tận thế"><img class="ms-car-svg ms-car-img" src="static/models/cars/zombie_pickup.png" alt=""><b>Bán tải tận thế</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+          <button type="button" class="ms-car-btn" data-key="rx7" data-vi="Mazda RX-7"><img class="ms-car-svg ms-car-img" src="static/models/cars/rx7.png" alt=""><b>Mazda RX-7</b><small class="ms-tag"></small><small class="ms-best"></small></button>
+          
+        </div>
+        <h3 id="ms-map-h">Map</h3>
+        <div class="ms-opts" id="ms-map"></div>
+        <h3>Quãng đường</h3>
+        <div class="ms-opts" id="ms-dist">
+          <button type="button" data-v="10">10 km</button><button type="button" data-v="20">20 km</button><button type="button" data-v="50">50 km</button>
+        </div>
+        <h3>Môn học</h3>
+        <div class="ms-opts" id="ms-subj">
+          <button type="button" data-v="toan">➕ Toán</button><button type="button" data-v="tieng-viet">📖 Tiếng Việt</button><button type="button" data-v="tieng-anh">🔤 Tiếng Anh</button><button type="button" data-v="mix">🎲 Trộn cả 3</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Màn tải (05/12): hiện từ lúc bấm Bắt đầu tới khi dựng xong bản đồ; % do missions.js báo qua window.__msLoad -->
+<div class="ms-load" id="ms-load" hidden>
+  <div class="ms-load-in">
+    <div class="ms-load-map" id="ms-load-map"></div>
+    <div class="ms-load-car" id="ms-load-car"></div>
+    <div class="ms-load-bar"><i id="ms-load-fill"></i></div>
+    <div class="ms-load-row"><span id="ms-load-step">Chuẩn bị...</span><b id="ms-load-pct">0%</b></div>
+    <p class="ms-load-tip" id="ms-load-tip"></p>
+  </div>
+</div>
+<!-- Bảng tổng kết khi về đích: tối đa 3 sao -->
+<div class="ms-start ms-end" id="ms-end" hidden>
+  <div class="ms-start-card">
+    <h2>🏆 Về đích rồi!</h2>
+    <div class="ms-stars" id="ms-stars"></div>
+    <ul class="ms-end-list" id="ms-end-list"></ul>
+    <p class="ms-end-stats" id="ms-end-stats"></p>
+    <p class="ms-end-record" id="ms-end-record" hidden></p>
+    <div class="ms-quiz-actions">
+      <button type="button" class="ms-btn go big" id="ms-again">🔁 Chơi lại</button>
+      <button type="button" class="ms-btn big" id="ms-change">🎯 Đổi nhiệm vụ</button>
+    </div>
+  </div>
+</div>
+
+
+
+</body>
+</html>

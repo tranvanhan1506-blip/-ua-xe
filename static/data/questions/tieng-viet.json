@@ -1,0 +1,6049 @@
+[
+ {
+  "id": "tv-001",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"mèo\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"mèo\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🐱",
+  "options": [
+   "m",
+   "n",
+   "c",
+   "ch"
+  ],
+  "answer": "m",
+  "explain": "\"mèo\" = m + èo: âm đầu là \"m\"."
+ },
+ {
+  "id": "tv-002",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng chó",
+  "lang": "vi",
+  "image": "🐶",
+  "text": "___ó",
+  "answer": "ch",
+  "accept": [
+   "ch"
+  ],
+  "options": [
+   "tr",
+   "n",
+   "ch",
+   "l"
+  ],
+  "explain": "Tiếng \"chó\" có âm đầu \"ch\"."
+ },
+ {
+  "id": "tv-003",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"gà\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"gà\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🐔",
+  "options": [
+   "x",
+   "ch",
+   "g",
+   "n"
+  ],
+  "answer": "g",
+  "explain": "\"gà\" = g + à: âm đầu là \"g\"."
+ },
+ {
+  "id": "tv-004",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng vịt",
+  "lang": "vi",
+  "image": "🦆",
+  "text": "___ịt",
+  "answer": "v",
+  "accept": [
+   "v"
+  ],
+  "options": [
+   "nh",
+   "c",
+   "x",
+   "v"
+  ],
+  "explain": "Tiếng \"vịt\" có âm đầu \"v\"."
+ },
+ {
+  "id": "tv-005",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cá\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"cá\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🐟",
+  "options": [
+   "r",
+   "c",
+   "n",
+   "m"
+  ],
+  "answer": "c",
+  "explain": "\"cá\" = c + á: âm đầu là \"c\"."
+ },
+ {
+  "id": "tv-006",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng bò",
+  "lang": "vi",
+  "image": "🐄",
+  "text": "___ò",
+  "answer": "b",
+  "accept": [
+   "b"
+  ],
+  "options": [
+   "t",
+   "kh",
+   "b",
+   "h"
+  ],
+  "explain": "Tiếng \"bò\" có âm đầu \"b\"."
+ },
+ {
+  "id": "tv-007",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"heo\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"heo\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🐷",
+  "options": [
+   "g",
+   "h",
+   "m",
+   "ng"
+  ],
+  "answer": "h",
+  "explain": "\"heo\" = h + eo: âm đầu là \"h\"."
+ },
+ {
+  "id": "tv-008",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng ngựa",
+  "lang": "vi",
+  "image": "🐴",
+  "text": "___ựa",
+  "answer": "ng",
+  "accept": [
+   "ng"
+  ],
+  "options": [
+   "tr",
+   "gh",
+   "ng",
+   "t"
+  ],
+  "explain": "Tiếng \"ngựa\" có âm đầu \"ng\"."
+ },
+ {
+  "id": "tv-009",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"voi\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"voi\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🐘",
+  "options": [
+   "l",
+   "gi",
+   "b",
+   "v"
+  ],
+  "answer": "v",
+  "explain": "\"voi\" = v + oi: âm đầu là \"v\"."
+ },
+ {
+  "id": "tv-010",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng khỉ",
+  "lang": "vi",
+  "image": "🐒",
+  "text": "___ỉ",
+  "answer": "kh",
+  "accept": [
+   "kh"
+  ],
+  "options": [
+   "kh",
+   "v",
+   "g",
+   "d"
+  ],
+  "explain": "Tiếng \"khỉ\" có âm đầu \"kh\"."
+ },
+ {
+  "id": "tv-011",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"hổ\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"hổ\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🐯",
+  "options": [
+   "h",
+   "k",
+   "l",
+   "m"
+  ],
+  "answer": "h",
+  "explain": "\"hổ\" = h + ổ: âm đầu là \"h\"."
+ },
+ {
+  "id": "tv-012",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng gấu",
+  "lang": "vi",
+  "image": "🐻",
+  "text": "___ấu",
+  "answer": "g",
+  "accept": [
+   "g"
+  ],
+  "options": [
+   "l",
+   "s",
+   "g",
+   "kh"
+  ],
+  "explain": "Tiếng \"gấu\" có âm đầu \"g\"."
+ },
+ {
+  "id": "tv-013",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"thỏ\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"thỏ\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🐰",
+  "options": [
+   "x",
+   "th",
+   "v",
+   "m"
+  ],
+  "answer": "th",
+  "explain": "\"thỏ\" = th + ỏ: âm đầu là \"th\"."
+ },
+ {
+  "id": "tv-014",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng chuột",
+  "lang": "vi",
+  "image": "🐭",
+  "text": "___uột",
+  "answer": "ch",
+  "accept": [
+   "ch"
+  ],
+  "options": [
+   "v",
+   "th",
+   "ch",
+   "d"
+  ],
+  "explain": "Tiếng \"chuột\" có âm đầu \"ch\"."
+ },
+ {
+  "id": "tv-015",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"rắn\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"rắn\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🐍",
+  "options": [
+   "r",
+   "x",
+   "ch",
+   "ng"
+  ],
+  "answer": "r",
+  "explain": "\"rắn\" = r + ắn: âm đầu là \"r\"."
+ },
+ {
+  "id": "tv-016",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng bướm",
+  "lang": "vi",
+  "image": "🦋",
+  "text": "___ướm",
+  "answer": "b",
+  "accept": [
+   "b"
+  ],
+  "options": [
+   "b",
+   "c",
+   "x",
+   "h"
+  ],
+  "explain": "Tiếng \"bướm\" có âm đầu \"b\"."
+ },
+ {
+  "id": "tv-017",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cua\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"cua\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🦀",
+  "options": [
+   "t",
+   "nh",
+   "gh",
+   "c"
+  ],
+  "answer": "c",
+  "explain": "\"cua\" = c + ua: âm đầu là \"c\"."
+ },
+ {
+  "id": "tv-018",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng tôm",
+  "lang": "vi",
+  "image": "🦐",
+  "text": "___ôm",
+  "answer": "t",
+  "accept": [
+   "t"
+  ],
+  "options": [
+   "s",
+   "t",
+   "c",
+   "ng"
+  ],
+  "explain": "Tiếng \"tôm\" có âm đầu \"t\"."
+ },
+ {
+  "id": "tv-019",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"chim\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"chim\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🐦",
+  "options": [
+   "ch",
+   "th",
+   "x",
+   "đ"
+  ],
+  "answer": "ch",
+  "explain": "\"chim\" = ch + im: âm đầu là \"ch\"."
+ },
+ {
+  "id": "tv-020",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng rùa",
+  "lang": "vi",
+  "image": "🐢",
+  "text": "___ùa",
+  "answer": "r",
+  "accept": [
+   "r"
+  ],
+  "options": [
+   "n",
+   "g",
+   "r",
+   "d"
+  ],
+  "explain": "Tiếng \"rùa\" có âm đầu \"r\"."
+ },
+ {
+  "id": "tv-021",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"nai\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"nai\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🦌",
+  "options": [
+   "s",
+   "l",
+   "n",
+   "h"
+  ],
+  "answer": "n",
+  "explain": "\"nai\" = n + ai: âm đầu là \"n\"."
+ },
+ {
+  "id": "tv-022",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng dê",
+  "lang": "vi",
+  "image": "🐐",
+  "text": "___ê",
+  "answer": "d",
+  "accept": [
+   "d"
+  ],
+  "options": [
+   "h",
+   "t",
+   "b",
+   "d"
+  ],
+  "explain": "Tiếng \"dê\" có âm đầu \"d\"."
+ },
+ {
+  "id": "tv-023",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cừu\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"cừu\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🐑",
+  "options": [
+   "ng",
+   "c",
+   "th",
+   "gi"
+  ],
+  "answer": "c",
+  "explain": "\"cừu\" = c + ừu: âm đầu là \"c\"."
+ },
+ {
+  "id": "tv-024",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng táo",
+  "lang": "vi",
+  "image": "🍎",
+  "text": "___áo",
+  "answer": "t",
+  "accept": [
+   "t"
+  ],
+  "options": [
+   "k",
+   "t",
+   "g",
+   "ng"
+  ],
+  "explain": "Tiếng \"táo\" có âm đầu \"t\"."
+ },
+ {
+  "id": "tv-025",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cam\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"cam\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🍊",
+  "options": [
+   "s",
+   "c",
+   "l",
+   "k"
+  ],
+  "answer": "c",
+  "explain": "\"cam\" = c + am: âm đầu là \"c\"."
+ },
+ {
+  "id": "tv-026",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng chuối",
+  "lang": "vi",
+  "image": "🍌",
+  "text": "___uối",
+  "answer": "ch",
+  "accept": [
+   "ch"
+  ],
+  "options": [
+   "h",
+   "g",
+   "kh",
+   "ch"
+  ],
+  "explain": "Tiếng \"chuối\" có âm đầu \"ch\"."
+ },
+ {
+  "id": "tv-027",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"nho\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"nho\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🍇",
+  "options": [
+   "gh",
+   "n",
+   "s",
+   "nh"
+  ],
+  "answer": "nh",
+  "explain": "\"nho\" = nh + o: âm đầu là \"nh\"."
+ },
+ {
+  "id": "tv-028",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng dưa",
+  "lang": "vi",
+  "image": "🍉",
+  "text": "___ưa",
+  "answer": "d",
+  "accept": [
+   "d"
+  ],
+  "options": [
+   "gi",
+   "g",
+   "d",
+   "m"
+  ],
+  "explain": "Tiếng \"dưa\" có âm đầu \"d\"."
+ },
+ {
+  "id": "tv-029",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"dứa\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"dứa\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🍍",
+  "options": [
+   "d",
+   "x",
+   "ng",
+   "m"
+  ],
+  "answer": "d",
+  "explain": "\"dứa\" = d + ứa: âm đầu là \"d\"."
+ },
+ {
+  "id": "tv-030",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng lê",
+  "lang": "vi",
+  "image": "🍐",
+  "text": "___ê",
+  "answer": "l",
+  "accept": [
+   "l"
+  ],
+  "options": [
+   "đ",
+   "n",
+   "l",
+   "g"
+  ],
+  "explain": "Tiếng \"lê\" có âm đầu \"l\"."
+ },
+ {
+  "id": "tv-031",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"dâu\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"dâu\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🍓",
+  "options": [
+   "th",
+   "d",
+   "ch",
+   "đ"
+  ],
+  "answer": "d",
+  "explain": "\"dâu\" = d + âu: âm đầu là \"d\"."
+ },
+ {
+  "id": "tv-032",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng ngô",
+  "lang": "vi",
+  "image": "🌽",
+  "text": "___ô",
+  "answer": "ng",
+  "accept": [
+   "ng"
+  ],
+  "options": [
+   "gh",
+   "h",
+   "t",
+   "ng"
+  ],
+  "explain": "Tiếng \"ngô\" có âm đầu \"ng\"."
+ },
+ {
+  "id": "tv-033",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"nấm\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"nấm\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🍄",
+  "options": [
+   "v",
+   "d",
+   "n",
+   "c"
+  ],
+  "answer": "n",
+  "explain": "\"nấm\" = n + ấm: âm đầu là \"n\"."
+ },
+ {
+  "id": "tv-034",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng bánh",
+  "lang": "vi",
+  "image": "🍞",
+  "text": "___ánh",
+  "answer": "b",
+  "accept": [
+   "b"
+  ],
+  "options": [
+   "m",
+   "s",
+   "b",
+   "c"
+  ],
+  "explain": "Tiếng \"bánh\" có âm đầu \"b\"."
+ },
+ {
+  "id": "tv-035",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"kẹo\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"kẹo\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🍬",
+  "options": [
+   "k",
+   "v",
+   "ng",
+   "s"
+  ],
+  "answer": "k",
+  "explain": "\"kẹo\" = k + ẹo: âm đầu là \"k\"."
+ },
+ {
+  "id": "tv-036",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng kem",
+  "lang": "vi",
+  "image": "🍦",
+  "text": "___em",
+  "answer": "k",
+  "accept": [
+   "k"
+  ],
+  "options": [
+   "k",
+   "v",
+   "t",
+   "r"
+  ],
+  "explain": "Tiếng \"kem\" có âm đầu \"k\"."
+ },
+ {
+  "id": "tv-037",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"sữa\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"sữa\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🥛",
+  "options": [
+   "đ",
+   "tr",
+   "t",
+   "s"
+  ],
+  "answer": "s",
+  "explain": "\"sữa\" = s + ữa: âm đầu là \"s\"."
+ },
+ {
+  "id": "tv-038",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng trứng",
+  "lang": "vi",
+  "image": "🥚",
+  "text": "___ứng",
+  "answer": "tr",
+  "accept": [
+   "tr"
+  ],
+  "options": [
+   "ng",
+   "gi",
+   "tr",
+   "c"
+  ],
+  "explain": "Tiếng \"trứng\" có âm đầu \"tr\"."
+ },
+ {
+  "id": "tv-039",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cơm\" bắt đầu bằng âm gì?",
+  "say": "Tiếng \"cơm\" bắt đầu bằng âm gì?",
+  "lang": "vi",
+  "image": "🍚",
+  "options": [
+   "c",
+   "ng",
+   "m",
+   "tr"
+  ],
+  "answer": "c",
+  "explain": "\"cơm\" = c + ơm: âm đầu là \"c\"."
+ },
+ {
+  "id": "tv-040",
+  "subject": "tieng-viet",
+  "topic": "Âm đầu",
+  "level": 1,
+  "type": "fill",
+  "prompt": "Điền âm đầu còn thiếu:",
+  "say": "Điền âm đầu còn thiếu của tiếng bút",
+  "lang": "vi",
+  "image": "✏️",
+  "text": "___út",
+  "answer": "b",
+  "accept": [
+   "b"
+  ],
+  "options": [
+   "b",
+   "gi",
+   "nh",
+   "ch"
+  ],
+  "explain": "Tiếng \"bút\" có âm đầu \"b\"."
+ },
+ {
+  "id": "tv-041",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"mèo\" có vần gì?",
+  "say": "Tiếng \"mèo\" có vần gì?",
+  "lang": "vi",
+  "image": "🐱",
+  "options": [
+   "âm",
+   "o",
+   "eo",
+   "ưu"
+  ],
+  "answer": "eo",
+  "explain": "\"mèo\" = m + vần \"eo\" + dấu huyền."
+ },
+ {
+  "id": "tv-042",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng chó",
+  "lang": "vi",
+  "image": "🐶",
+  "text": "ch___",
+  "answer": "ó",
+  "accept": [
+   "ó"
+  ],
+  "options": [
+   "àn",
+   "ũ",
+   "ó",
+   "ữa"
+  ],
+  "explain": "Tiếng đúng là \"chó\"."
+ },
+ {
+  "id": "tv-043",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"gà\" có vần gì?",
+  "say": "Tiếng \"gà\" có vần gì?",
+  "lang": "vi",
+  "image": "🐔",
+  "options": [
+   "a",
+   "oa",
+   "ươc",
+   "âm"
+  ],
+  "answer": "a",
+  "explain": "\"gà\" = g + vần \"a\" + dấu huyền."
+ },
+ {
+  "id": "tv-044",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng vịt",
+  "lang": "vi",
+  "image": "🦆",
+  "text": "v___",
+  "answer": "ịt",
+  "accept": [
+   "ịt"
+  ],
+  "options": [
+   "út",
+   "ịt",
+   "áo",
+   "ó"
+  ],
+  "explain": "Tiếng đúng là \"vịt\"."
+ },
+ {
+  "id": "tv-045",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cá\" có vần gì?",
+  "say": "Tiếng \"cá\" có vần gì?",
+  "lang": "vi",
+  "image": "🐟",
+  "options": [
+   "ay",
+   "ao",
+   "a",
+   "êch"
+  ],
+  "answer": "a",
+  "explain": "\"cá\" = c + vần \"a\" + dấu sắc."
+ },
+ {
+  "id": "tv-046",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng bò",
+  "lang": "vi",
+  "image": "🐄",
+  "text": "b___",
+  "answer": "ò",
+  "accept": [
+   "ò"
+  ],
+  "options": [
+   "ừu",
+   "ay",
+   "àn",
+   "ò"
+  ],
+  "explain": "Tiếng đúng là \"bò\"."
+ },
+ {
+  "id": "tv-047",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"heo\" có vần gì?",
+  "say": "Tiếng \"heo\" có vần gì?",
+  "lang": "vi",
+  "image": "🐷",
+  "options": [
+   "a",
+   "eo",
+   "ưu",
+   "ăt"
+  ],
+  "answer": "eo",
+  "explain": "\"heo\" = h + vần \"eo\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-048",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng ngựa",
+  "lang": "vi",
+  "image": "🐴",
+  "text": "ng___",
+  "answer": "ựa",
+  "accept": [
+   "ựa"
+  ],
+  "options": [
+   "ừu",
+   "o",
+   "e",
+   "ựa"
+  ],
+  "explain": "Tiếng đúng là \"ngựa\"."
+ },
+ {
+  "id": "tv-049",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"voi\" có vần gì?",
+  "say": "Tiếng \"voi\" có vần gì?",
+  "lang": "vi",
+  "image": "🐘",
+  "options": [
+   "âu",
+   "oi",
+   "ach",
+   "âm"
+  ],
+  "answer": "oi",
+  "explain": "\"voi\" = v + vần \"oi\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-050",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng khỉ",
+  "lang": "vi",
+  "image": "🐒",
+  "text": "kh___",
+  "answer": "ỉ",
+  "accept": [
+   "ỉ"
+  ],
+  "options": [
+   "ỉ",
+   "uông",
+   "ấu",
+   "ứa"
+  ],
+  "explain": "Tiếng đúng là \"khỉ\"."
+ },
+ {
+  "id": "tv-051",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"hổ\" có vần gì?",
+  "say": "Tiếng \"hổ\" có vần gì?",
+  "lang": "vi",
+  "image": "🐯",
+  "options": [
+   "anh",
+   "ô",
+   "en",
+   "ươc"
+  ],
+  "answer": "ô",
+  "explain": "\"hổ\" = h + vần \"ô\" + dấu hỏi."
+ },
+ {
+  "id": "tv-052",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng gấu",
+  "lang": "vi",
+  "image": "🐻",
+  "text": "g___",
+  "answer": "ấu",
+  "accept": [
+   "ấu"
+  ],
+  "options": [
+   "éo",
+   "ấu",
+   "e",
+   "ở"
+  ],
+  "explain": "Tiếng đúng là \"gấu\"."
+ },
+ {
+  "id": "tv-053",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"thỏ\" có vần gì?",
+  "say": "Tiếng \"thỏ\" có vần gì?",
+  "lang": "vi",
+  "image": "🐰",
+  "options": [
+   "oi",
+   "uôt",
+   "o",
+   "ươc"
+  ],
+  "answer": "o",
+  "explain": "\"thỏ\" = th + vần \"o\" + dấu hỏi."
+ },
+ {
+  "id": "tv-054",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng chuột",
+  "lang": "vi",
+  "image": "🐭",
+  "text": "ch___",
+  "answer": "uột",
+  "accept": [
+   "uột"
+  ],
+  "options": [
+   "ổ",
+   "eo",
+   "uột",
+   "ò"
+  ],
+  "explain": "Tiếng đúng là \"chuột\"."
+ },
+ {
+  "id": "tv-055",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"rắn\" có vần gì?",
+  "say": "Tiếng \"rắn\" có vần gì?",
+  "lang": "vi",
+  "image": "🐍",
+  "options": [
+   "en",
+   "ui",
+   "ăn",
+   "uông"
+  ],
+  "answer": "ăn",
+  "explain": "\"rắn\" = r + vần \"ăn\" + dấu sắc."
+ },
+ {
+  "id": "tv-056",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng ếch",
+  "lang": "vi",
+  "image": "🐸",
+  "text": "___",
+  "answer": "ếch",
+  "accept": [
+   "ếch"
+  ],
+  "options": [
+   "ếch",
+   "ửa",
+   "ắng",
+   "ây"
+  ],
+  "explain": "Tiếng đúng là \"ếch\"."
+ },
+ {
+  "id": "tv-057",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"ong\" có vần gì?",
+  "say": "Tiếng \"ong\" có vần gì?",
+  "lang": "vi",
+  "image": "🐝",
+  "options": [
+   "an",
+   "ut",
+   "ong",
+   "ôm"
+  ],
+  "answer": "ong",
+  "explain": "\"ong\" = (không có âm đầu) + vần \"ong\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-058",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng bướm",
+  "lang": "vi",
+  "image": "🦋",
+  "text": "b___",
+  "answer": "ướm",
+  "accept": [
+   "ướm"
+  ],
+  "options": [
+   "ân",
+   "ắng",
+   "ẹo",
+   "ướm"
+  ],
+  "explain": "Tiếng đúng là \"bướm\"."
+ },
+ {
+  "id": "tv-059",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cua\" có vần gì?",
+  "say": "Tiếng \"cua\" có vần gì?",
+  "lang": "vi",
+  "image": "🦀",
+  "options": [
+   "ua",
+   "ông",
+   "ăn",
+   "ach"
+  ],
+  "answer": "ua",
+  "explain": "\"cua\" = c + vần \"ua\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-060",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng tôm",
+  "lang": "vi",
+  "image": "🦐",
+  "text": "t___",
+  "answer": "ôm",
+  "accept": [
+   "ôm"
+  ],
+  "options": [
+   "ẹ",
+   "ống",
+   "ôm",
+   "ứng"
+  ],
+  "explain": "Tiếng đúng là \"tôm\"."
+ },
+ {
+  "id": "tv-061",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"chim\" có vần gì?",
+  "say": "Tiếng \"chim\" có vần gì?",
+  "lang": "vi",
+  "image": "🐦",
+  "options": [
+   "ua",
+   "oi",
+   "ưu",
+   "im"
+  ],
+  "answer": "im",
+  "explain": "\"chim\" = ch + vần \"im\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-062",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng rùa",
+  "lang": "vi",
+  "image": "🐢",
+  "text": "r___",
+  "answer": "ùa",
+  "accept": [
+   "ùa"
+  ],
+  "options": [
+   "ửa",
+   "ùa",
+   "é",
+   "ắn"
+  ],
+  "explain": "Tiếng đúng là \"rùa\"."
+ },
+ {
+  "id": "tv-063",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"nai\" có vần gì?",
+  "say": "Tiếng \"nai\" có vần gì?",
+  "lang": "vi",
+  "image": "🦌",
+  "options": [
+   "ai",
+   "ât",
+   "êch",
+   "en"
+  ],
+  "answer": "ai",
+  "explain": "\"nai\" = n + vần \"ai\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-064",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng dê",
+  "lang": "vi",
+  "image": "🐐",
+  "text": "d___",
+  "answer": "ê",
+  "accept": [
+   "ê"
+  ],
+  "options": [
+   "ê",
+   "ơm",
+   "á",
+   "ế"
+  ],
+  "explain": "Tiếng đúng là \"dê\"."
+ },
+ {
+  "id": "tv-065",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cừu\" có vần gì?",
+  "say": "Tiếng \"cừu\" có vần gì?",
+  "lang": "vi",
+  "image": "🐑",
+  "options": [
+   "oa",
+   "ưu",
+   "a",
+   "iên"
+  ],
+  "answer": "ưu",
+  "explain": "\"cừu\" = c + vần \"ưu\" + dấu huyền."
+ },
+ {
+  "id": "tv-066",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng táo",
+  "lang": "vi",
+  "image": "🍎",
+  "text": "t___",
+  "answer": "áo",
+  "accept": [
+   "áo"
+  ],
+  "options": [
+   "ắng",
+   "ẹ",
+   "ỏ",
+   "áo"
+  ],
+  "explain": "Tiếng đúng là \"táo\"."
+ },
+ {
+  "id": "tv-067",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cam\" có vần gì?",
+  "say": "Tiếng \"cam\" có vần gì?",
+  "lang": "vi",
+  "image": "🍊",
+  "options": [
+   "uông",
+   "iên",
+   "am",
+   "ê"
+  ],
+  "answer": "am",
+  "explain": "\"cam\" = c + vần \"am\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-068",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng chuối",
+  "lang": "vi",
+  "image": "🍌",
+  "text": "ch___",
+  "answer": "uối",
+  "accept": [
+   "uối"
+  ],
+  "options": [
+   "ò",
+   "ắn",
+   "uối",
+   "ứng"
+  ],
+  "explain": "Tiếng đúng là \"chuối\"."
+ },
+ {
+  "id": "tv-069",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"nho\" có vần gì?",
+  "say": "Tiếng \"nho\" có vần gì?",
+  "lang": "vi",
+  "image": "🍇",
+  "options": [
+   "o",
+   "anh",
+   "ưng",
+   "uôi"
+  ],
+  "answer": "o",
+  "explain": "\"nho\" = nh + vần \"o\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-070",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng dưa",
+  "lang": "vi",
+  "image": "🍉",
+  "text": "d___",
+  "answer": "ưa",
+  "accept": [
+   "ưa"
+  ],
+  "options": [
+   "ò",
+   "ưa",
+   "ấm",
+   "ố"
+  ],
+  "explain": "Tiếng đúng là \"dưa\"."
+ },
+ {
+  "id": "tv-071",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"dứa\" có vần gì?",
+  "say": "Tiếng \"dứa\" có vần gì?",
+  "lang": "vi",
+  "image": "🍍",
+  "options": [
+   "em",
+   "ưa",
+   "ăp",
+   "ut"
+  ],
+  "answer": "ưa",
+  "explain": "\"dứa\" = d + vần \"ưa\" + dấu sắc."
+ },
+ {
+  "id": "tv-072",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng lê",
+  "lang": "vi",
+  "image": "🍐",
+  "text": "l___",
+  "answer": "ê",
+  "accept": [
+   "ê"
+  ],
+  "options": [
+   "ừu",
+   "ữa",
+   "ẹ",
+   "ê"
+  ],
+  "explain": "Tiếng đúng là \"lê\"."
+ },
+ {
+  "id": "tv-073",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"dâu\" có vần gì?",
+  "say": "Tiếng \"dâu\" có vần gì?",
+  "lang": "vi",
+  "image": "🍓",
+  "options": [
+   "âu",
+   "ach",
+   "ăp",
+   "uông"
+  ],
+  "answer": "âu",
+  "explain": "\"dâu\" = d + vần \"âu\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-074",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng ngô",
+  "lang": "vi",
+  "image": "🌽",
+  "text": "ng___",
+  "answer": "ô",
+  "accept": [
+   "ô"
+  ],
+  "options": [
+   "ô",
+   "ánh",
+   "ong",
+   "ố"
+  ],
+  "explain": "Tiếng đúng là \"ngô\"."
+ },
+ {
+  "id": "tv-075",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"nấm\" có vần gì?",
+  "say": "Tiếng \"nấm\" có vần gì?",
+  "lang": "vi",
+  "image": "🍄",
+  "options": [
+   "ăp",
+   "ay",
+   "âm",
+   "em"
+  ],
+  "answer": "âm",
+  "explain": "\"nấm\" = n + vần \"âm\" + dấu sắc."
+ },
+ {
+  "id": "tv-076",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng bánh",
+  "lang": "vi",
+  "image": "🍞",
+  "text": "b___",
+  "answer": "ánh",
+  "accept": [
+   "ánh"
+  ],
+  "options": [
+   "ở",
+   "ánh",
+   "ưa",
+   "ổ"
+  ],
+  "explain": "Tiếng đúng là \"bánh\"."
+ },
+ {
+  "id": "tv-077",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"kẹo\" có vần gì?",
+  "say": "Tiếng \"kẹo\" có vần gì?",
+  "lang": "vi",
+  "image": "🍬",
+  "options": [
+   "oa",
+   "eo",
+   "i",
+   "o"
+  ],
+  "answer": "eo",
+  "explain": "\"kẹo\" = k + vần \"eo\" + dấu nặng."
+ },
+ {
+  "id": "tv-078",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng kem",
+  "lang": "vi",
+  "image": "🍦",
+  "text": "k___",
+  "answer": "em",
+  "accept": [
+   "em"
+  ],
+  "options": [
+   "iển",
+   "em",
+   "ôm",
+   "ổ"
+  ],
+  "explain": "Tiếng đúng là \"kem\"."
+ },
+ {
+  "id": "tv-079",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"sữa\" có vần gì?",
+  "say": "Tiếng \"sữa\" có vần gì?",
+  "lang": "vi",
+  "image": "🥛",
+  "options": [
+   "ôm",
+   "ưa",
+   "ông",
+   "ong"
+  ],
+  "answer": "ưa",
+  "explain": "\"sữa\" = s + vần \"ưa\" + dấu ngã."
+ },
+ {
+  "id": "tv-080",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng trứng",
+  "lang": "vi",
+  "image": "🥚",
+  "text": "tr___",
+  "answer": "ứng",
+  "accept": [
+   "ứng"
+  ],
+  "options": [
+   "ai",
+   "ỉ",
+   "úi",
+   "ứng"
+  ],
+  "explain": "Tiếng đúng là \"trứng\"."
+ },
+ {
+  "id": "tv-081",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cơm\" có vần gì?",
+  "say": "Tiếng \"cơm\" có vần gì?",
+  "lang": "vi",
+  "image": "🍚",
+  "options": [
+   "ơm",
+   "it",
+   "oi",
+   "am"
+  ],
+  "answer": "ơm",
+  "explain": "\"cơm\" = c + vần \"ơm\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-082",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng bút",
+  "lang": "vi",
+  "image": "✏️",
+  "text": "b___",
+  "answer": "út",
+  "accept": [
+   "út"
+  ],
+  "options": [
+   "èn",
+   "ửa",
+   "út",
+   "ất"
+  ],
+  "explain": "Tiếng đúng là \"bút\"."
+ },
+ {
+  "id": "tv-083",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"sách\" có vần gì?",
+  "say": "Tiếng \"sách\" có vần gì?",
+  "lang": "vi",
+  "image": "📖",
+  "options": [
+   "ach",
+   "ua",
+   "am",
+   "eo"
+  ],
+  "answer": "ach",
+  "explain": "\"sách\" = s + vần \"ach\" + dấu sắc."
+ },
+ {
+  "id": "tv-084",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng vở",
+  "lang": "vi",
+  "image": "📒",
+  "text": "v___",
+  "answer": "ở",
+  "accept": [
+   "ở"
+  ],
+  "options": [
+   "e",
+   "ở",
+   "ửa",
+   "ơm"
+  ],
+  "explain": "Tiếng đúng là \"vở\"."
+ },
+ {
+  "id": "tv-085",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cặp\" có vần gì?",
+  "say": "Tiếng \"cặp\" có vần gì?",
+  "lang": "vi",
+  "image": "🎒",
+  "options": [
+   "ai",
+   "an",
+   "ơm",
+   "ăp"
+  ],
+  "answer": "ăp",
+  "explain": "\"cặp\" = c + vần \"ăp\" + dấu nặng."
+ },
+ {
+  "id": "tv-086",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng thước",
+  "lang": "vi",
+  "image": "📏",
+  "text": "th___",
+  "answer": "ước",
+  "accept": [
+   "ước"
+  ],
+  "options": [
+   "áo",
+   "ướm",
+   "ước",
+   "ò"
+  ],
+  "explain": "Tiếng đúng là \"thước\"."
+ },
+ {
+  "id": "tv-087",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"kéo\" có vần gì?",
+  "say": "Tiếng \"kéo\" có vần gì?",
+  "lang": "vi",
+  "image": "✂️",
+  "options": [
+   "eo",
+   "ui",
+   "am",
+   "uông"
+  ],
+  "answer": "eo",
+  "explain": "\"kéo\" = k + vần \"eo\" + dấu sắc."
+ },
+ {
+  "id": "tv-088",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng ghế",
+  "lang": "vi",
+  "image": "🪑",
+  "text": "gh___",
+  "answer": "ế",
+  "accept": [
+   "ế"
+  ],
+  "options": [
+   "ong",
+   "ế",
+   "ổ",
+   "ứa"
+  ],
+  "explain": "Tiếng đúng là \"ghế\"."
+ },
+ {
+  "id": "tv-089",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"đèn\" có vần gì?",
+  "say": "Tiếng \"đèn\" có vần gì?",
+  "lang": "vi",
+  "image": "💡",
+  "options": [
+   "ưa",
+   "ât",
+   "en",
+   "ê"
+  ],
+  "answer": "en",
+  "explain": "\"đèn\" = đ + vần \"en\" + dấu huyền."
+ },
+ {
+  "id": "tv-090",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng nhà",
+  "lang": "vi",
+  "image": "🏠",
+  "text": "nh___",
+  "answer": "à",
+  "accept": [
+   "à"
+  ],
+  "options": [
+   "ô",
+   "am",
+   "éo",
+   "à"
+  ],
+  "explain": "Tiếng đúng là \"nhà\"."
+ },
+ {
+  "id": "tv-091",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"xe\" có vần gì?",
+  "say": "Tiếng \"xe\" có vần gì?",
+  "lang": "vi",
+  "image": "🚗",
+  "options": [
+   "ao",
+   "e",
+   "ây",
+   "êch"
+  ],
+  "answer": "e",
+  "explain": "\"xe\" = x + vần \"e\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-092",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng tàu",
+  "lang": "vi",
+  "image": "🚢",
+  "text": "t___",
+  "answer": "àu",
+  "accept": [
+   "àu"
+  ],
+  "options": [
+   "ừu",
+   "iển",
+   "ây",
+   "àu"
+  ],
+  "explain": "Tiếng đúng là \"tàu\"."
+ },
+ {
+  "id": "tv-093",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"thuyền\" có vần gì?",
+  "say": "Tiếng \"thuyền\" có vần gì?",
+  "lang": "vi",
+  "image": "⛵",
+  "options": [
+   "en",
+   "em",
+   "anh",
+   "uyên"
+  ],
+  "answer": "uyên",
+  "explain": "\"thuyền\" = th + vần \"uyên\" + dấu huyền."
+ },
+ {
+  "id": "tv-094",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng cây",
+  "lang": "vi",
+  "image": "🌳",
+  "text": "c___",
+  "answer": "ây",
+  "accept": [
+   "ây"
+  ],
+  "options": [
+   "ắng",
+   "ắn",
+   "ây",
+   "àu"
+  ],
+  "explain": "Tiếng đúng là \"cây\"."
+ },
+ {
+  "id": "tv-095",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"hoa\" có vần gì?",
+  "say": "Tiếng \"hoa\" có vần gì?",
+  "lang": "vi",
+  "image": "🌸",
+  "options": [
+   "ăng",
+   "oa",
+   "ô",
+   "u"
+  ],
+  "answer": "oa",
+  "explain": "\"hoa\" = h + vần \"oa\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-096",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng lá",
+  "lang": "vi",
+  "image": "🍃",
+  "text": "l___",
+  "answer": "á",
+  "accept": [
+   "á"
+  ],
+  "options": [
+   "ướm",
+   "ặp",
+   "é",
+   "á"
+  ],
+  "explain": "Tiếng đúng là \"lá\"."
+ },
+ {
+  "id": "tv-097",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"sao\" có vần gì?",
+  "say": "Tiếng \"sao\" có vần gì?",
+  "lang": "vi",
+  "image": "⭐",
+  "options": [
+   "ao",
+   "uôi",
+   "anh",
+   "iêu"
+  ],
+  "answer": "ao",
+  "explain": "\"sao\" = s + vần \"ao\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-098",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng trăng",
+  "lang": "vi",
+  "image": "🌙",
+  "text": "tr___",
+  "answer": "ăng",
+  "accept": [
+   "ăng"
+  ],
+  "options": [
+   "oi",
+   "ăng",
+   "ắng",
+   "ong"
+  ],
+  "explain": "Tiếng đúng là \"trăng\"."
+ },
+ {
+  "id": "tv-099",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"mây\" có vần gì?",
+  "say": "Tiếng \"mây\" có vần gì?",
+  "lang": "vi",
+  "image": "☁️",
+  "options": [
+   "anh",
+   "ây",
+   "ô",
+   "iên"
+  ],
+  "answer": "ây",
+  "explain": "\"mây\" = m + vần \"ây\" + thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-100",
+  "subject": "tieng-viet",
+  "topic": "Vần",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Điền vần còn thiếu:",
+  "say": "Điền vần còn thiếu của tiếng mưa",
+  "lang": "vi",
+  "image": "🌧️",
+  "text": "m___",
+  "answer": "ưa",
+  "accept": [
+   "ưa"
+  ],
+  "options": [
+   "uyền",
+   "ẹo",
+   "ưa",
+   "ếch"
+  ],
+  "explain": "Tiếng đúng là \"mưa\"."
+ },
+ {
+  "id": "tv-101",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"chim\" có thanh gì?",
+  "say": "Tiếng \"chim\" có thanh gì?",
+  "lang": "vi",
+  "image": "🐦",
+  "options": [
+   "dấu sắc",
+   "thanh ngang (không dấu)",
+   "dấu nặng",
+   "dấu hỏi"
+  ],
+  "answer": "thanh ngang (không dấu)",
+  "explain": "Tiếng \"chim\" mang thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-102",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"nhà\" có thanh gì?",
+  "say": "Tiếng \"nhà\" có thanh gì?",
+  "lang": "vi",
+  "image": "🏠",
+  "options": [
+   "dấu huyền",
+   "dấu hỏi",
+   "dấu nặng",
+   "dấu sắc"
+  ],
+  "answer": "dấu huyền",
+  "explain": "Tiếng \"nhà\" mang dấu huyền."
+ },
+ {
+  "id": "tv-103",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"rắn\" có thanh gì?",
+  "say": "Tiếng \"rắn\" có thanh gì?",
+  "lang": "vi",
+  "image": "🐍",
+  "options": [
+   "thanh ngang (không dấu)",
+   "dấu sắc",
+   "dấu ngã",
+   "dấu nặng"
+  ],
+  "answer": "dấu sắc",
+  "explain": "Tiếng \"rắn\" mang dấu sắc."
+ },
+ {
+  "id": "tv-104",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"thỏ\" có thanh gì?",
+  "say": "Tiếng \"thỏ\" có thanh gì?",
+  "lang": "vi",
+  "image": "🐰",
+  "options": [
+   "dấu sắc",
+   "thanh ngang (không dấu)",
+   "dấu hỏi",
+   "dấu huyền"
+  ],
+  "answer": "dấu hỏi",
+  "explain": "Tiếng \"thỏ\" mang dấu hỏi."
+ },
+ {
+  "id": "tv-105",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"sữa\" có thanh gì?",
+  "say": "Tiếng \"sữa\" có thanh gì?",
+  "lang": "vi",
+  "image": "🥛",
+  "options": [
+   "dấu sắc",
+   "dấu hỏi",
+   "dấu ngã",
+   "dấu nặng"
+  ],
+  "answer": "dấu ngã",
+  "explain": "Tiếng \"sữa\" mang dấu ngã."
+ },
+ {
+  "id": "tv-106",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"vịt\" có thanh gì?",
+  "say": "Tiếng \"vịt\" có thanh gì?",
+  "lang": "vi",
+  "image": "🦆",
+  "options": [
+   "dấu nặng",
+   "dấu sắc",
+   "dấu ngã",
+   "dấu huyền"
+  ],
+  "answer": "dấu nặng",
+  "explain": "Tiếng \"vịt\" mang dấu nặng."
+ },
+ {
+  "id": "tv-107",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"cua\" có thanh gì?",
+  "say": "Tiếng \"cua\" có thanh gì?",
+  "lang": "vi",
+  "image": "🦀",
+  "options": [
+   "dấu huyền",
+   "dấu nặng",
+   "dấu hỏi",
+   "thanh ngang (không dấu)"
+  ],
+  "answer": "thanh ngang (không dấu)",
+  "explain": "Tiếng \"cua\" mang thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-108",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"đèn\" có thanh gì?",
+  "say": "Tiếng \"đèn\" có thanh gì?",
+  "lang": "vi",
+  "image": "💡",
+  "options": [
+   "dấu sắc",
+   "thanh ngang (không dấu)",
+   "dấu hỏi",
+   "dấu huyền"
+  ],
+  "answer": "dấu huyền",
+  "explain": "Tiếng \"đèn\" mang dấu huyền."
+ },
+ {
+  "id": "tv-109",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"sách\" có thanh gì?",
+  "say": "Tiếng \"sách\" có thanh gì?",
+  "lang": "vi",
+  "image": "📖",
+  "options": [
+   "dấu sắc",
+   "dấu hỏi",
+   "dấu ngã",
+   "dấu nặng"
+  ],
+  "answer": "dấu sắc",
+  "explain": "Tiếng \"sách\" mang dấu sắc."
+ },
+ {
+  "id": "tv-110",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"mẹ\" có thanh gì?",
+  "say": "Tiếng \"mẹ\" có thanh gì?",
+  "lang": "vi",
+  "image": "👩",
+  "options": [
+   "dấu nặng",
+   "dấu sắc",
+   "thanh ngang (không dấu)",
+   "dấu hỏi"
+  ],
+  "answer": "dấu nặng",
+  "explain": "Tiếng \"mẹ\" mang dấu nặng."
+ },
+ {
+  "id": "tv-111",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"lê\" có thanh gì?",
+  "say": "Tiếng \"lê\" có thanh gì?",
+  "lang": "vi",
+  "image": "🍐",
+  "options": [
+   "dấu ngã",
+   "dấu nặng",
+   "dấu hỏi",
+   "thanh ngang (không dấu)"
+  ],
+  "answer": "thanh ngang (không dấu)",
+  "explain": "Tiếng \"lê\" mang thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-112",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"tàu\" có thanh gì?",
+  "say": "Tiếng \"tàu\" có thanh gì?",
+  "lang": "vi",
+  "image": "🚢",
+  "options": [
+   "thanh ngang (không dấu)",
+   "dấu ngã",
+   "dấu sắc",
+   "dấu huyền"
+  ],
+  "answer": "dấu huyền",
+  "explain": "Tiếng \"tàu\" mang dấu huyền."
+ },
+ {
+  "id": "tv-113",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"tất\" có thanh gì?",
+  "say": "Tiếng \"tất\" có thanh gì?",
+  "lang": "vi",
+  "image": "🧦",
+  "options": [
+   "dấu nặng",
+   "dấu sắc",
+   "thanh ngang (không dấu)",
+   "dấu hỏi"
+  ],
+  "answer": "dấu sắc",
+  "explain": "Tiếng \"tất\" mang dấu sắc."
+ },
+ {
+  "id": "tv-114",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"cỏ\" có thanh gì?",
+  "say": "Tiếng \"cỏ\" có thanh gì?",
+  "lang": "vi",
+  "image": "🌿",
+  "options": [
+   "dấu nặng",
+   "thanh ngang (không dấu)",
+   "dấu huyền",
+   "dấu hỏi"
+  ],
+  "answer": "dấu hỏi",
+  "explain": "Tiếng \"cỏ\" mang dấu hỏi."
+ },
+ {
+  "id": "tv-115",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"mũ\" có thanh gì?",
+  "say": "Tiếng \"mũ\" có thanh gì?",
+  "lang": "vi",
+  "image": "🧢",
+  "options": [
+   "dấu sắc",
+   "dấu hỏi",
+   "dấu ngã",
+   "dấu nặng"
+  ],
+  "answer": "dấu ngã",
+  "explain": "Tiếng \"mũ\" mang dấu ngã."
+ },
+ {
+  "id": "tv-116",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"dưa\" có thanh gì?",
+  "say": "Tiếng \"dưa\" có thanh gì?",
+  "lang": "vi",
+  "image": "🍉",
+  "options": [
+   "dấu hỏi",
+   "dấu huyền",
+   "dấu nặng",
+   "thanh ngang (không dấu)"
+  ],
+  "answer": "thanh ngang (không dấu)",
+  "explain": "Tiếng \"dưa\" mang thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-117",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"bút\" có thanh gì?",
+  "say": "Tiếng \"bút\" có thanh gì?",
+  "lang": "vi",
+  "image": "✏️",
+  "options": [
+   "dấu hỏi",
+   "dấu nặng",
+   "thanh ngang (không dấu)",
+   "dấu sắc"
+  ],
+  "answer": "dấu sắc",
+  "explain": "Tiếng \"bút\" mang dấu sắc."
+ },
+ {
+  "id": "tv-118",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"khỉ\" có thanh gì?",
+  "say": "Tiếng \"khỉ\" có thanh gì?",
+  "lang": "vi",
+  "image": "🐒",
+  "options": [
+   "dấu nặng",
+   "dấu huyền",
+   "dấu ngã",
+   "dấu hỏi"
+  ],
+  "answer": "dấu hỏi",
+  "explain": "Tiếng \"khỉ\" mang dấu hỏi."
+ },
+ {
+  "id": "tv-119",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"ngựa\" có thanh gì?",
+  "say": "Tiếng \"ngựa\" có thanh gì?",
+  "lang": "vi",
+  "image": "🐴",
+  "options": [
+   "dấu huyền",
+   "dấu nặng",
+   "dấu sắc",
+   "dấu hỏi"
+  ],
+  "answer": "dấu nặng",
+  "explain": "Tiếng \"ngựa\" mang dấu nặng."
+ },
+ {
+  "id": "tv-120",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"voi\" có thanh gì?",
+  "say": "Tiếng \"voi\" có thanh gì?",
+  "lang": "vi",
+  "image": "🐘",
+  "options": [
+   "dấu nặng",
+   "thanh ngang (không dấu)",
+   "dấu huyền",
+   "dấu ngã"
+  ],
+  "answer": "thanh ngang (không dấu)",
+  "explain": "Tiếng \"voi\" mang thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-121",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"mèo\" có thanh gì?",
+  "say": "Tiếng \"mèo\" có thanh gì?",
+  "lang": "vi",
+  "image": "🐱",
+  "options": [
+   "dấu ngã",
+   "dấu hỏi",
+   "thanh ngang (không dấu)",
+   "dấu huyền"
+  ],
+  "answer": "dấu huyền",
+  "explain": "Tiếng \"mèo\" mang dấu huyền."
+ },
+ {
+  "id": "tv-122",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"trứng\" có thanh gì?",
+  "say": "Tiếng \"trứng\" có thanh gì?",
+  "lang": "vi",
+  "image": "🥚",
+  "options": [
+   "dấu huyền",
+   "dấu ngã",
+   "dấu hỏi",
+   "dấu sắc"
+  ],
+  "answer": "dấu sắc",
+  "explain": "Tiếng \"trứng\" mang dấu sắc."
+ },
+ {
+  "id": "tv-123",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"vở\" có thanh gì?",
+  "say": "Tiếng \"vở\" có thanh gì?",
+  "lang": "vi",
+  "image": "📒",
+  "options": [
+   "dấu huyền",
+   "dấu ngã",
+   "dấu hỏi",
+   "thanh ngang (không dấu)"
+  ],
+  "answer": "dấu hỏi",
+  "explain": "Tiếng \"vở\" mang dấu hỏi."
+ },
+ {
+  "id": "tv-124",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"nai\" có thanh gì?",
+  "say": "Tiếng \"nai\" có thanh gì?",
+  "lang": "vi",
+  "image": "🦌",
+  "options": [
+   "thanh ngang (không dấu)",
+   "dấu huyền",
+   "dấu ngã",
+   "dấu nặng"
+  ],
+  "answer": "thanh ngang (không dấu)",
+  "explain": "Tiếng \"nai\" mang thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-125",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"giày\" có thanh gì?",
+  "say": "Tiếng \"giày\" có thanh gì?",
+  "lang": "vi",
+  "image": "👟",
+  "options": [
+   "dấu nặng",
+   "dấu hỏi",
+   "thanh ngang (không dấu)",
+   "dấu huyền"
+  ],
+  "answer": "dấu huyền",
+  "explain": "Tiếng \"giày\" mang dấu huyền."
+ },
+ {
+  "id": "tv-126",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"núi\" có thanh gì?",
+  "say": "Tiếng \"núi\" có thanh gì?",
+  "lang": "vi",
+  "image": "⛰️",
+  "options": [
+   "dấu ngã",
+   "dấu huyền",
+   "dấu hỏi",
+   "dấu sắc"
+  ],
+  "answer": "dấu sắc",
+  "explain": "Tiếng \"núi\" mang dấu sắc."
+ },
+ {
+  "id": "tv-127",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Tiếng \"mũi\" có thanh gì?",
+  "say": "Tiếng \"mũi\" có thanh gì?",
+  "lang": "vi",
+  "image": "👃",
+  "options": [
+   "dấu ngã",
+   "dấu sắc",
+   "dấu hỏi",
+   "dấu nặng"
+  ],
+  "answer": "dấu ngã",
+  "explain": "Tiếng \"mũi\" mang dấu ngã."
+ },
+ {
+  "id": "tv-128",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"dê\" có thanh gì?",
+  "say": "Tiếng \"dê\" có thanh gì?",
+  "lang": "vi",
+  "image": "🐐",
+  "options": [
+   "dấu hỏi",
+   "dấu huyền",
+   "dấu sắc",
+   "thanh ngang (không dấu)"
+  ],
+  "answer": "thanh ngang (không dấu)",
+  "explain": "Tiếng \"dê\" mang thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-129",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"bò\" có thanh gì?",
+  "say": "Tiếng \"bò\" có thanh gì?",
+  "lang": "vi",
+  "image": "🐄",
+  "options": [
+   "dấu hỏi",
+   "dấu huyền",
+   "dấu sắc",
+   "dấu ngã"
+  ],
+  "answer": "dấu huyền",
+  "explain": "Tiếng \"bò\" mang dấu huyền."
+ },
+ {
+  "id": "tv-130",
+  "subject": "tieng-viet",
+  "topic": "Dấu thanh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tiếng \"nho\" có thanh gì?",
+  "say": "Tiếng \"nho\" có thanh gì?",
+  "lang": "vi",
+  "image": "🍇",
+  "options": [
+   "dấu huyền",
+   "thanh ngang (không dấu)",
+   "dấu sắc",
+   "dấu nặng"
+  ],
+  "answer": "thanh ngang (không dấu)",
+  "explain": "Tiếng \"nho\" mang thanh ngang (không dấu)."
+ },
+ {
+  "id": "tv-131",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: m + eo + dấu huyền = ?",
+  "say": "Ghép âm m, vần eo, dấu huyền, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "heo",
+   "mèo",
+   "mũ",
+   "mây"
+  ],
+  "answer": "mèo",
+  "explain": "m + eo + dấu huyền = \"mèo\"."
+ },
+ {
+  "id": "tv-132",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: ng + ưa + dấu nặng = ?",
+  "say": "Ghép âm ng, vần ưa, dấu nặng, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "dưa",
+   "ngô",
+   "ngựa",
+   "sữa"
+  ],
+  "answer": "ngựa",
+  "explain": "ng + ưa + dấu nặng = \"ngựa\"."
+ },
+ {
+  "id": "tv-133",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: r + ăn + dấu sắc = ?",
+  "say": "Ghép âm r, vần ăn, dấu sắc, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "cặp",
+   "diều",
+   "sao",
+   "rắn"
+  ],
+  "answer": "rắn",
+  "explain": "r + ăn + dấu sắc = \"rắn\"."
+ },
+ {
+  "id": "tv-134",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: d + ê + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm d, vần ê, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "ghế",
+   "dê",
+   "dứa",
+   "lê"
+  ],
+  "answer": "dê",
+  "explain": "d + ê + thanh ngang (không dấu) = \"dê\"."
+ },
+ {
+  "id": "tv-135",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: d + ưa + dấu sắc = ?",
+  "say": "Ghép âm d, vần ưa, dấu sắc, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "lửa",
+   "sữa",
+   "dứa",
+   "dưa"
+  ],
+  "answer": "dứa",
+  "explain": "d + ưa + dấu sắc = \"dứa\"."
+ },
+ {
+  "id": "tv-136",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: k + em + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm k, vần em, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "heo",
+   "đèn",
+   "cam",
+   "kem"
+  ],
+  "answer": "kem",
+  "explain": "k + em + thanh ngang (không dấu) = \"kem\"."
+ },
+ {
+  "id": "tv-137",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: c + ăp + dấu nặng = ?",
+  "say": "Ghép âm c, vần ăp, dấu nặng, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "cây",
+   "cam",
+   "cặp",
+   "cỏ"
+  ],
+  "answer": "cặp",
+  "explain": "c + ăp + dấu nặng = \"cặp\"."
+ },
+ {
+  "id": "tv-138",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: t + au + dấu huyền = ?",
+  "say": "Ghép âm t, vần au, dấu huyền, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "tay",
+   "táo",
+   "tai",
+   "tàu"
+  ],
+  "answer": "tàu",
+  "explain": "t + au + dấu huyền = \"tàu\"."
+ },
+ {
+  "id": "tv-139",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: m + ây + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm m, vần ây, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "mây",
+   "mèo",
+   "cây",
+   "mũi"
+  ],
+  "answer": "mây",
+  "explain": "m + ây + thanh ngang (không dấu) = \"mây\"."
+ },
+ {
+  "id": "tv-140",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: tr + ông + dấu sắc = ?",
+  "say": "Ghép âm tr, vần ông, dấu sắc, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "trăng",
+   "trống",
+   "ông",
+   "trứng"
+  ],
+  "answer": "trống",
+  "explain": "tr + ông + dấu sắc = \"trống\"."
+ },
+ {
+  "id": "tv-141",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: m + ăt + dấu sắc = ?",
+  "say": "Ghép âm m, vần ăt, dấu sắc, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "mây",
+   "mắt",
+   "mũi",
+   "mũ"
+  ],
+  "answer": "mắt",
+  "explain": "m + ăt + dấu sắc = \"mắt\"."
+ },
+ {
+  "id": "tv-142",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: b + a + dấu huyền = ?",
+  "say": "Ghép âm b, vần a, dấu huyền, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "bà",
+   "lá",
+   "bánh",
+   "bò"
+  ],
+  "answer": "bà",
+  "explain": "b + a + dấu huyền = \"bà\"."
+ },
+ {
+  "id": "tv-143",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: v + it + dấu nặng = ?",
+  "say": "Ghép âm v, vần it, dấu nặng, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "heo",
+   "vịt",
+   "chuối",
+   "ngô"
+  ],
+  "answer": "vịt",
+  "explain": "v + it + dấu nặng = \"vịt\"."
+ },
+ {
+  "id": "tv-144",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: h + ô + dấu hỏi = ?",
+  "say": "Ghép âm h, vần ô, dấu hỏi, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "hổ",
+   "ô",
+   "bố",
+   "ngô"
+  ],
+  "answer": "hổ",
+  "explain": "h + ô + dấu hỏi = \"hổ\"."
+ },
+ {
+  "id": "tv-145",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: t + ôm + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm t, vần ôm, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "tôm",
+   "táo",
+   "tàu",
+   "tay"
+  ],
+  "answer": "tôm",
+  "explain": "t + ôm + thanh ngang (không dấu) = \"tôm\"."
+ },
+ {
+  "id": "tv-146",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: c + am + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm c, vần am, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "cơm",
+   "cá",
+   "cây",
+   "cam"
+  ],
+  "answer": "cam",
+  "explain": "c + am + thanh ngang (không dấu) = \"cam\"."
+ },
+ {
+  "id": "tv-147",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: ng + ô + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm ng, vần ô, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "ngô",
+   "ngựa",
+   "ô",
+   "bố"
+  ],
+  "answer": "ngô",
+  "explain": "ng + ô + thanh ngang (không dấu) = \"ngô\"."
+ },
+ {
+  "id": "tv-148",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: c + ơm + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm c, vần ơm, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "cơm",
+   "cua",
+   "cây",
+   "cừu"
+  ],
+  "answer": "cơm",
+  "explain": "c + ơm + thanh ngang (không dấu) = \"cơm\"."
+ },
+ {
+  "id": "tv-149",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: gh + ê + dấu sắc = ?",
+  "say": "Ghép âm gh, vần ê, dấu sắc, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "sách",
+   "ghế",
+   "chân",
+   "cừu"
+  ],
+  "answer": "ghế",
+  "explain": "gh + ê + dấu sắc = \"ghế\"."
+ },
+ {
+  "id": "tv-150",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: h + oa + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm h, vần oa, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "bé",
+   "đèn",
+   "hoa",
+   "bướm"
+  ],
+  "answer": "hoa",
+  "explain": "h + oa + thanh ngang (không dấu) = \"hoa\"."
+ },
+ {
+  "id": "tv-151",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: n + ui + dấu sắc = ?",
+  "say": "Ghép âm n, vần ui, dấu sắc, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "nắng",
+   "núi",
+   "nai",
+   "mũi"
+  ],
+  "answer": "núi",
+  "explain": "n + ui + dấu sắc = \"núi\"."
+ },
+ {
+  "id": "tv-152",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: d + iêu + dấu huyền = ?",
+  "say": "Ghép âm d, vần iêu, dấu huyền, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "dưa",
+   "dứa",
+   "diều",
+   "dâu"
+  ],
+  "answer": "diều",
+  "explain": "d + iêu + dấu huyền = \"diều\"."
+ },
+ {
+  "id": "tv-153",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: t + ay + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm t, vần ay, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "tay",
+   "tôm",
+   "giày",
+   "táo"
+  ],
+  "answer": "tay",
+  "explain": "t + ay + thanh ngang (không dấu) = \"tay\"."
+ },
+ {
+  "id": "tv-154",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: c + o + dấu hỏi = ?",
+  "say": "Ghép âm c, vần o, dấu hỏi, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "cỏ",
+   "cua",
+   "thỏ",
+   "cá"
+  ],
+  "answer": "cỏ",
+  "explain": "c + o + dấu hỏi = \"cỏ\"."
+ },
+ {
+  "id": "tv-155",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: h + eo + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm h, vần eo, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "heo",
+   "hoa",
+   "hổ",
+   "kéo"
+  ],
+  "answer": "heo",
+  "explain": "h + eo + thanh ngang (không dấu) = \"heo\"."
+ },
+ {
+  "id": "tv-156",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: ch + uôt + dấu nặng = ?",
+  "say": "Ghép âm ch, vần uôt, dấu nặng, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "chuột",
+   "chân",
+   "chim",
+   "chó"
+  ],
+  "answer": "chuột",
+  "explain": "ch + uôt + dấu nặng = \"chuột\"."
+ },
+ {
+  "id": "tv-157",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: n + ai + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm n, vần ai, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "nắng",
+   "nấm",
+   "nai",
+   "tai"
+  ],
+  "answer": "nai",
+  "explain": "n + ai + thanh ngang (không dấu) = \"nai\"."
+ },
+ {
+  "id": "tv-158",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: d + ưa + thanh ngang (không dấu) = ?",
+  "say": "Ghép âm d, vần ưa, thanh ngang (không dấu), được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "dưa",
+   "dâu",
+   "mưa",
+   "dê"
+  ],
+  "answer": "dưa",
+  "explain": "d + ưa + thanh ngang (không dấu) = \"dưa\"."
+ },
+ {
+  "id": "tv-159",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: k + eo + dấu nặng = ?",
+  "say": "Ghép âm k, vần eo, dấu nặng, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "heo",
+   "kem",
+   "kéo",
+   "kẹo"
+  ],
+  "answer": "kẹo",
+  "explain": "k + eo + dấu nặng = \"kẹo\"."
+ },
+ {
+  "id": "tv-160",
+  "subject": "tieng-viet",
+  "topic": "Ghép tiếng",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Ghép: v + ơ + dấu hỏi = ?",
+  "say": "Ghép âm v, vần ơ, dấu hỏi, được tiếng gì?",
+  "lang": "vi",
+  "options": [
+   "cam",
+   "vở",
+   "dứa",
+   "ghế"
+  ],
+  "answer": "vở",
+  "explain": "v + ơ + dấu hỏi = \"vở\"."
+ },
+ {
+  "id": "tv-161",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🐱",
+  "options": [
+   "mèo",
+   "áo",
+   "thuyền",
+   "xe"
+  ],
+  "answer": "mèo",
+  "explain": "Tranh vẽ \"mèo\"."
+ },
+ {
+  "id": "tv-162",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"vịt\"?",
+  "say": "Tranh nào là \"vịt\"?",
+  "lang": "vi",
+  "options": [
+   "🍃",
+   "👕",
+   "🦆",
+   "🐴"
+  ],
+  "answer": "🦆",
+  "explain": "\"vịt\" là 🦆."
+ },
+ {
+  "id": "tv-163",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🐷",
+  "options": [
+   "heo",
+   "mẹ",
+   "lê",
+   "kéo"
+  ],
+  "answer": "heo",
+  "explain": "Tranh vẽ \"heo\"."
+ },
+ {
+  "id": "tv-164",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"khỉ\"?",
+  "say": "Tranh nào là \"khỉ\"?",
+  "lang": "vi",
+  "options": [
+   "🦐",
+   "🪁",
+   "🚗",
+   "🐒"
+  ],
+  "answer": "🐒",
+  "explain": "\"khỉ\" là 🐒."
+ },
+ {
+  "id": "tv-165",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🐰",
+  "options": [
+   "lá",
+   "cua",
+   "thỏ",
+   "vịt"
+  ],
+  "answer": "thỏ",
+  "explain": "Tranh vẽ \"thỏ\"."
+ },
+ {
+  "id": "tv-166",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"ếch\"?",
+  "say": "Tranh nào là \"ếch\"?",
+  "lang": "vi",
+  "options": [
+   "🐭",
+   "🦆",
+   "🐻",
+   "🐸"
+  ],
+  "answer": "🐸",
+  "explain": "\"ếch\" là 🐸."
+ },
+ {
+  "id": "tv-167",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🦀",
+  "options": [
+   "vịt",
+   "ô",
+   "bánh",
+   "cua"
+  ],
+  "answer": "cua",
+  "explain": "Tranh vẽ \"cua\"."
+ },
+ {
+  "id": "tv-168",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"rùa\"?",
+  "say": "Tranh nào là \"rùa\"?",
+  "lang": "vi",
+  "options": [
+   "🦐",
+   "🍄",
+   "🐢",
+   "🐸"
+  ],
+  "answer": "🐢",
+  "explain": "\"rùa\" là 🐢."
+ },
+ {
+  "id": "tv-169",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🐑",
+  "options": [
+   "gấu",
+   "chó",
+   "kem",
+   "cừu"
+  ],
+  "answer": "cừu",
+  "explain": "Tranh vẽ \"cừu\"."
+ },
+ {
+  "id": "tv-170",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"chuối\"?",
+  "say": "Tranh nào là \"chuối\"?",
+  "lang": "vi",
+  "options": [
+   "🍌",
+   "🍦",
+   "📖",
+   "🔥"
+  ],
+  "answer": "🍌",
+  "explain": "\"chuối\" là 🍌."
+ },
+ {
+  "id": "tv-171",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🍍",
+  "options": [
+   "dứa",
+   "lửa",
+   "gà",
+   "hổ"
+  ],
+  "answer": "dứa",
+  "explain": "Tranh vẽ \"dứa\"."
+ },
+ {
+  "id": "tv-172",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"ngô\"?",
+  "say": "Tranh nào là \"ngô\"?",
+  "lang": "vi",
+  "options": [
+   "🍇",
+   "🌧️",
+   "🎸",
+   "🌽"
+  ],
+  "answer": "🌽",
+  "explain": "\"ngô\" là 🌽."
+ },
+ {
+  "id": "tv-173",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🍬",
+  "options": [
+   "thỏ",
+   "kẹo",
+   "ghế",
+   "lê"
+  ],
+  "answer": "kẹo",
+  "explain": "Tranh vẽ \"kẹo\"."
+ },
+ {
+  "id": "tv-174",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"trứng\"?",
+  "say": "Tranh nào là \"trứng\"?",
+  "lang": "vi",
+  "options": [
+   "🎒",
+   "🥚",
+   "🐱",
+   "🦐"
+  ],
+  "answer": "🥚",
+  "explain": "\"trứng\" là 🥚."
+ },
+ {
+  "id": "tv-175",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "📖",
+  "options": [
+   "hổ",
+   "dê",
+   "bà",
+   "sách"
+  ],
+  "answer": "sách",
+  "explain": "Tranh vẽ \"sách\"."
+ },
+ {
+  "id": "tv-176",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"thước\"?",
+  "say": "Tranh nào là \"thước\"?",
+  "lang": "vi",
+  "options": [
+   "🍚",
+   "📏",
+   "🐶",
+   "💡"
+  ],
+  "answer": "📏",
+  "explain": "\"thước\" là 📏."
+ },
+ {
+  "id": "tv-177",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "💡",
+  "options": [
+   "rùa",
+   "kẹo",
+   "chó",
+   "đèn"
+  ],
+  "answer": "đèn",
+  "explain": "Tranh vẽ \"đèn\"."
+ },
+ {
+  "id": "tv-178",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"tàu\"?",
+  "say": "Tranh nào là \"tàu\"?",
+  "lang": "vi",
+  "options": [
+   "🧢",
+   "🔥",
+   "✋",
+   "🚢"
+  ],
+  "answer": "🚢",
+  "explain": "\"tàu\" là 🚢."
+ },
+ {
+  "id": "tv-179",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🌸",
+  "options": [
+   "hoa",
+   "chuột",
+   "bướm",
+   "cơm"
+  ],
+  "answer": "hoa",
+  "explain": "Tranh vẽ \"hoa\"."
+ },
+ {
+  "id": "tv-180",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"trăng\"?",
+  "say": "Tranh nào là \"trăng\"?",
+  "lang": "vi",
+  "options": [
+   "👁️",
+   "🌙",
+   "👴",
+   "🌽"
+  ],
+  "answer": "🌙",
+  "explain": "\"trăng\" là 🌙."
+ },
+ {
+  "id": "tv-181",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "☀️",
+  "options": [
+   "núi",
+   "nai",
+   "tàu",
+   "nắng"
+  ],
+  "answer": "nắng",
+  "explain": "Tranh vẽ \"nắng\"."
+ },
+ {
+  "id": "tv-182",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"lửa\"?",
+  "say": "Tranh nào là \"lửa\"?",
+  "lang": "vi",
+  "options": [
+   "🔥",
+   "👟",
+   "🌽",
+   "🐻"
+  ],
+  "answer": "🔥",
+  "explain": "\"lửa\" là 🔥."
+ },
+ {
+  "id": "tv-183",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🎸",
+  "options": [
+   "chân",
+   "hoa",
+   "tai",
+   "đàn"
+  ],
+  "answer": "đàn",
+  "explain": "Tranh vẽ \"đàn\"."
+ },
+ {
+  "id": "tv-184",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"mũ\"?",
+  "say": "Tranh nào là \"mũ\"?",
+  "lang": "vi",
+  "options": [
+   "🥁",
+   "🌧️",
+   "🍞",
+   "🧢"
+  ],
+  "answer": "🧢",
+  "explain": "\"mũ\" là 🧢."
+ },
+ {
+  "id": "tv-185",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🧦",
+  "options": [
+   "vở",
+   "tai",
+   "gấu",
+   "tất"
+  ],
+  "answer": "tất",
+  "explain": "Tranh vẽ \"tất\"."
+ },
+ {
+  "id": "tv-186",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"tai\"?",
+  "say": "Tranh nào là \"tai\"?",
+  "lang": "vi",
+  "options": [
+   "👂",
+   "⛵",
+   "🍞",
+   "✏️"
+  ],
+  "answer": "👂",
+  "explain": "\"tai\" là 👂."
+ },
+ {
+  "id": "tv-187",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🦶",
+  "options": [
+   "tất",
+   "chân",
+   "xe",
+   "hổ"
+  ],
+  "answer": "chân",
+  "explain": "Tranh vẽ \"chân\"."
+ },
+ {
+  "id": "tv-188",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"bà\"?",
+  "say": "Tranh nào là \"bà\"?",
+  "lang": "vi",
+  "options": [
+   "🎸",
+   "🐭",
+   "👵",
+   "🍓"
+  ],
+  "answer": "👵",
+  "explain": "\"bà\" là 👵."
+ },
+ {
+  "id": "tv-189",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "👨",
+  "options": [
+   "bút",
+   "đàn",
+   "táo",
+   "bố"
+  ],
+  "answer": "bố",
+  "explain": "Tranh vẽ \"bố\"."
+ },
+ {
+  "id": "tv-190",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"chó\"?",
+  "say": "Tranh nào là \"chó\"?",
+  "lang": "vi",
+  "options": [
+   "🐶",
+   "🍐",
+   "🍞",
+   "🌧️"
+  ],
+  "answer": "🐶",
+  "explain": "\"chó\" là 🐶."
+ },
+ {
+  "id": "tv-191",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🐟",
+  "options": [
+   "voi",
+   "bánh",
+   "gà",
+   "cá"
+  ],
+  "answer": "cá",
+  "explain": "Tranh vẽ \"cá\"."
+ },
+ {
+  "id": "tv-192",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"ngựa\"?",
+  "say": "Tranh nào là \"ngựa\"?",
+  "lang": "vi",
+  "options": [
+   "🍞",
+   "🐑",
+   "🐻",
+   "🐴"
+  ],
+  "answer": "🐴",
+  "explain": "\"ngựa\" là 🐴."
+ },
+ {
+  "id": "tv-193",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🐯",
+  "options": [
+   "bánh",
+   "dâu",
+   "bóng",
+   "hổ"
+  ],
+  "answer": "hổ",
+  "explain": "Tranh vẽ \"hổ\"."
+ },
+ {
+  "id": "tv-194",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"chuột\"?",
+  "say": "Tranh nào là \"chuột\"?",
+  "lang": "vi",
+  "options": [
+   "🐴",
+   "🐭",
+   "🌳",
+   "🔔"
+  ],
+  "answer": "🐭",
+  "explain": "\"chuột\" là 🐭."
+ },
+ {
+  "id": "tv-195",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🐝",
+  "options": [
+   "cá",
+   "ong",
+   "lê",
+   "răng"
+  ],
+  "answer": "ong",
+  "explain": "Tranh vẽ \"ong\"."
+ },
+ {
+  "id": "tv-196",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"tôm\"?",
+  "say": "Tranh nào là \"tôm\"?",
+  "lang": "vi",
+  "options": [
+   "🦀",
+   "🦐",
+   "⛰️",
+   "👂"
+  ],
+  "answer": "🦐",
+  "explain": "\"tôm\" là 🦐."
+ },
+ {
+  "id": "tv-197",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🦌",
+  "options": [
+   "nai",
+   "cỏ",
+   "rùa",
+   "răng"
+  ],
+  "answer": "nai",
+  "explain": "Tranh vẽ \"nai\"."
+ },
+ {
+  "id": "tv-198",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"táo\"?",
+  "say": "Tranh nào là \"táo\"?",
+  "lang": "vi",
+  "options": [
+   "🐟",
+   "🍎",
+   "⛰️",
+   "🍐"
+  ],
+  "answer": "🍎",
+  "explain": "\"táo\" là 🍎."
+ },
+ {
+  "id": "tv-199",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh vẽ gì?",
+  "say": "Tranh vẽ gì?",
+  "lang": "vi",
+  "image": "🍇",
+  "options": [
+   "nho",
+   "cá",
+   "biển",
+   "ghế"
+  ],
+  "answer": "nho",
+  "explain": "Tranh vẽ \"nho\"."
+ },
+ {
+  "id": "tv-200",
+  "subject": "tieng-viet",
+  "topic": "Từ theo tranh",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Tranh nào là \"lê\"?",
+  "say": "Tranh nào là \"lê\"?",
+  "lang": "vi",
+  "options": [
+   "🧢",
+   "🍬",
+   "🐔",
+   "🍐"
+  ],
+  "answer": "🍐",
+  "explain": "\"lê\" là 🍐."
+ },
+ {
+  "id": "tv-201",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🐱",
+    "mèo"
+   ],
+   [
+    "🔥",
+    "lửa"
+   ],
+   [
+    "🍉",
+    "dưa"
+   ],
+   [
+    "🦷",
+    "răng"
+   ]
+  ],
+  "explain": "🐱 - mèo, 🔥 - lửa, 🍉 - dưa, 🦷 - răng."
+ },
+ {
+  "id": "tv-202",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🦌",
+    "nai"
+   ],
+   [
+    "🧦",
+    "tất"
+   ],
+   [
+    "🦀",
+    "cua"
+   ],
+   [
+    "🍉",
+    "dưa"
+   ]
+  ],
+  "explain": "🦌 - nai, 🧦 - tất, 🦀 - cua, 🍉 - dưa."
+ },
+ {
+  "id": "tv-203",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "☂️",
+    "ô"
+   ],
+   [
+    "🐸",
+    "ếch"
+   ],
+   [
+    "🐍",
+    "rắn"
+   ],
+   [
+    "🍊",
+    "cam"
+   ]
+  ],
+  "explain": "☂️ - ô, 🐸 - ếch, 🐍 - rắn, 🍊 - cam."
+ },
+ {
+  "id": "tv-204",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🐒",
+    "khỉ"
+   ],
+   [
+    "🔥",
+    "lửa"
+   ],
+   [
+    "🐄",
+    "bò"
+   ],
+   [
+    "✋",
+    "tay"
+   ]
+  ],
+  "explain": "🐒 - khỉ, 🔥 - lửa, 🐄 - bò, ✋ - tay."
+ },
+ {
+  "id": "tv-205",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🐷",
+    "heo"
+   ],
+   [
+    "📏",
+    "thước"
+   ],
+   [
+    "🌊",
+    "biển"
+   ],
+   [
+    "🌽",
+    "ngô"
+   ]
+  ],
+  "explain": "🐷 - heo, 📏 - thước, 🌊 - biển, 🌽 - ngô."
+ },
+ {
+  "id": "tv-206",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "👴",
+    "ông"
+   ],
+   [
+    "🌊",
+    "biển"
+   ],
+   [
+    "🐭",
+    "chuột"
+   ],
+   [
+    "☂️",
+    "ô"
+   ]
+  ],
+  "explain": "👴 - ông, 🌊 - biển, 🐭 - chuột, ☂️ - ô."
+ },
+ {
+  "id": "tv-207",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🌳",
+    "cây"
+   ],
+   [
+    "👨",
+    "bố"
+   ],
+   [
+    "👕",
+    "áo"
+   ],
+   [
+    "🍎",
+    "táo"
+   ]
+  ],
+  "explain": "🌳 - cây, 👨 - bố, 👕 - áo, 🍎 - táo."
+ },
+ {
+  "id": "tv-208",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🐸",
+    "ếch"
+   ],
+   [
+    "🍄",
+    "nấm"
+   ],
+   [
+    "👂",
+    "tai"
+   ],
+   [
+    "👵",
+    "bà"
+   ]
+  ],
+  "explain": "🐸 - ếch, 🍄 - nấm, 👂 - tai, 👵 - bà."
+ },
+ {
+  "id": "tv-209",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "👕",
+    "áo"
+   ],
+   [
+    "🎒",
+    "cặp"
+   ],
+   [
+    "🐱",
+    "mèo"
+   ],
+   [
+    "🦶",
+    "chân"
+   ]
+  ],
+  "explain": "👕 - áo, 🎒 - cặp, 🐱 - mèo, 🦶 - chân."
+ },
+ {
+  "id": "tv-210",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🍊",
+    "cam"
+   ],
+   [
+    "🍓",
+    "dâu"
+   ],
+   [
+    "🦌",
+    "nai"
+   ],
+   [
+    "🍌",
+    "chuối"
+   ]
+  ],
+  "explain": "🍊 - cam, 🍓 - dâu, 🦌 - nai, 🍌 - chuối."
+ },
+ {
+  "id": "tv-211",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🦆",
+    "vịt"
+   ],
+   [
+    "🍬",
+    "kẹo"
+   ],
+   [
+    "🐔",
+    "gà"
+   ],
+   [
+    "✏️",
+    "bút"
+   ]
+  ],
+  "explain": "🦆 - vịt, 🍬 - kẹo, 🐔 - gà, ✏️ - bút."
+ },
+ {
+  "id": "tv-212",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🥛",
+    "sữa"
+   ],
+   [
+    "🐘",
+    "voi"
+   ],
+   [
+    "⚽",
+    "bóng"
+   ],
+   [
+    "🌙",
+    "trăng"
+   ]
+  ],
+  "explain": "🥛 - sữa, 🐘 - voi, ⚽ - bóng, 🌙 - trăng."
+ },
+ {
+  "id": "tv-213",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🍇",
+    "nho"
+   ],
+   [
+    "📏",
+    "thước"
+   ],
+   [
+    "🦷",
+    "răng"
+   ],
+   [
+    "🐢",
+    "rùa"
+   ]
+  ],
+  "explain": "🍇 - nho, 📏 - thước, 🦷 - răng, 🐢 - rùa."
+ },
+ {
+  "id": "tv-214",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🪁",
+    "diều"
+   ],
+   [
+    "🍦",
+    "kem"
+   ],
+   [
+    "🌳",
+    "cây"
+   ],
+   [
+    "🍊",
+    "cam"
+   ]
+  ],
+  "explain": "🪁 - diều, 🍦 - kem, 🌳 - cây, 🍊 - cam."
+ },
+ {
+  "id": "tv-215",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🐯",
+    "hổ"
+   ],
+   [
+    "🐢",
+    "rùa"
+   ],
+   [
+    "🐒",
+    "khỉ"
+   ],
+   [
+    "🦀",
+    "cua"
+   ]
+  ],
+  "explain": "🐯 - hổ, 🐢 - rùa, 🐒 - khỉ, 🦀 - cua."
+ },
+ {
+  "id": "tv-216",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🌙",
+    "trăng"
+   ],
+   [
+    "⛰️",
+    "núi"
+   ],
+   [
+    "👂",
+    "tai"
+   ],
+   [
+    "🦌",
+    "nai"
+   ]
+  ],
+  "explain": "🌙 - trăng, ⛰️ - núi, 👂 - tai, 🦌 - nai."
+ },
+ {
+  "id": "tv-217",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🌸",
+    "hoa"
+   ],
+   [
+    "🦌",
+    "nai"
+   ],
+   [
+    "⛰️",
+    "núi"
+   ],
+   [
+    "🐷",
+    "heo"
+   ]
+  ],
+  "explain": "🌸 - hoa, 🦌 - nai, ⛰️ - núi, 🐷 - heo."
+ },
+ {
+  "id": "tv-218",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🐻",
+    "gấu"
+   ],
+   [
+    "🐯",
+    "hổ"
+   ],
+   [
+    "🌊",
+    "biển"
+   ],
+   [
+    "☀️",
+    "nắng"
+   ]
+  ],
+  "explain": "🐻 - gấu, 🐯 - hổ, 🌊 - biển, ☀️ - nắng."
+ },
+ {
+  "id": "tv-219",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🌿",
+    "cỏ"
+   ],
+   [
+    "🍞",
+    "bánh"
+   ],
+   [
+    "🍓",
+    "dâu"
+   ],
+   [
+    "🌸",
+    "hoa"
+   ]
+  ],
+  "explain": "🌿 - cỏ, 🍞 - bánh, 🍓 - dâu, 🌸 - hoa."
+ },
+ {
+  "id": "tv-220",
+  "subject": "tieng-viet",
+  "topic": "Nối tranh với từ",
+  "level": 1,
+  "type": "match",
+  "prompt": "Nối mỗi tranh với từ đúng:",
+  "say": "Nối mỗi tranh với từ đúng:",
+  "lang": "vi",
+  "pairs": [
+   [
+    "🪑",
+    "ghế"
+   ],
+   [
+    "🐭",
+    "chuột"
+   ],
+   [
+    "🐢",
+    "rùa"
+   ],
+   [
+    "🐐",
+    "dê"
+   ]
+  ],
+  "explain": "🪑 - ghế, 🐭 - chuột, 🐢 - rùa, 🐐 - dê."
+ },
+ {
+  "id": "tv-221",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Bé",
+   "đi",
+   "học"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Bé đi học.\""
+ },
+ {
+  "id": "tv-222",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Mẹ",
+   "nấu",
+   "cơm"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Mẹ nấu cơm.\""
+ },
+ {
+  "id": "tv-223",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Con",
+   "mèo",
+   "bắt",
+   "chuột"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Con mèo bắt chuột.\""
+ },
+ {
+  "id": "tv-224",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Bố",
+   "đọc",
+   "báo"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Bố đọc báo.\""
+ },
+ {
+  "id": "tv-225",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 3,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Em",
+   "vẽ",
+   "ông",
+   "mặt",
+   "trời"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Em vẽ ông mặt trời.\""
+ },
+ {
+  "id": "tv-226",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 3,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Bà",
+   "kể",
+   "chuyện",
+   "cổ",
+   "tích"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Bà kể chuyện cổ tích.\""
+ },
+ {
+  "id": "tv-227",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 3,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Gà",
+   "mẹ",
+   "dẫn",
+   "đàn",
+   "con"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Gà mẹ dẫn đàn con.\""
+ },
+ {
+  "id": "tv-228",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Con",
+   "chó",
+   "canh",
+   "nhà"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Con chó canh nhà.\""
+ },
+ {
+  "id": "tv-229",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Lan",
+   "tưới",
+   "cây"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Lan tưới cây.\""
+ },
+ {
+  "id": "tv-230",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Chim",
+   "hót",
+   "trên",
+   "cành"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Chim hót trên cành.\""
+ },
+ {
+  "id": "tv-231",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Bé",
+   "chơi",
+   "bóng"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Bé chơi bóng.\""
+ },
+ {
+  "id": "tv-232",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Mẹ",
+   "đi",
+   "chợ"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Mẹ đi chợ.\""
+ },
+ {
+  "id": "tv-233",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Trời",
+   "mưa",
+   "to"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Trời mưa to.\""
+ },
+ {
+  "id": "tv-234",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Hoa",
+   "nở",
+   "rất",
+   "đẹp"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Hoa nở rất đẹp.\""
+ },
+ {
+  "id": "tv-235",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Em",
+   "yêu",
+   "bà"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Em yêu bà.\""
+ },
+ {
+  "id": "tv-236",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 3,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Cô",
+   "giáo",
+   "dạy",
+   "em",
+   "đọc"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Cô giáo dạy em đọc.\""
+ },
+ {
+  "id": "tv-237",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Bé",
+   "rửa",
+   "tay",
+   "sạch"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Bé rửa tay sạch.\""
+ },
+ {
+  "id": "tv-238",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 3,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Con",
+   "cá",
+   "bơi",
+   "dưới",
+   "nước"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Con cá bơi dưới nước.\""
+ },
+ {
+  "id": "tv-239",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Ông",
+   "trồng",
+   "cây",
+   "cam"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Ông trồng cây cam.\""
+ },
+ {
+  "id": "tv-240",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Bé",
+   "ăn",
+   "quả",
+   "chuối"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Bé ăn quả chuối.\""
+ },
+ {
+  "id": "tv-241",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Bạn",
+   "Nam",
+   "đá",
+   "bóng"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Bạn Nam đá bóng.\""
+ },
+ {
+  "id": "tv-242",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Chị",
+   "Hà",
+   "hát",
+   "hay"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Chị Hà hát hay.\""
+ },
+ {
+  "id": "tv-243",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Em",
+   "quét",
+   "nhà"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Em quét nhà.\""
+ },
+ {
+  "id": "tv-244",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Mặt",
+   "trời",
+   "mọc"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Mặt trời mọc.\""
+ },
+ {
+  "id": "tv-245",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Con",
+   "bò",
+   "ăn",
+   "cỏ"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Con bò ăn cỏ.\""
+ },
+ {
+  "id": "tv-246",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Bé",
+   "ngủ",
+   "ngon"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Bé ngủ ngon.\""
+ },
+ {
+  "id": "tv-247",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Bố",
+   "lái",
+   "xe"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Bố lái xe.\""
+ },
+ {
+  "id": "tv-248",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 3,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Đàn",
+   "vịt",
+   "bơi",
+   "trên",
+   "ao"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Đàn vịt bơi trên ao.\""
+ },
+ {
+  "id": "tv-249",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Em",
+   "học",
+   "bài"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Em học bài.\""
+ },
+ {
+  "id": "tv-250",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Con",
+   "ong",
+   "làm",
+   "mật"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Con ong làm mật.\""
+ },
+ {
+  "id": "tv-251",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 3,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Bé",
+   "tô",
+   "màu",
+   "bức",
+   "tranh"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Bé tô màu bức tranh.\""
+ },
+ {
+  "id": "tv-252",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Mẹ",
+   "may",
+   "áo",
+   "mới"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Mẹ may áo mới.\""
+ },
+ {
+  "id": "tv-253",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Lá",
+   "cây",
+   "màu",
+   "xanh"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Lá cây màu xanh.\""
+ },
+ {
+  "id": "tv-254",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 3,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Em",
+   "đội",
+   "mũ",
+   "khi",
+   "ra",
+   "nắng"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Em đội mũ khi ra nắng.\""
+ },
+ {
+  "id": "tv-255",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Trăng",
+   "sáng",
+   "trên",
+   "trời"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Trăng sáng trên trời.\""
+ },
+ {
+  "id": "tv-256",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Bé",
+   "chào",
+   "cô",
+   "giáo"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Bé chào cô giáo.\""
+ },
+ {
+  "id": "tv-257",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 3,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Con",
+   "thỏ",
+   "ăn",
+   "cà",
+   "rốt"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Con thỏ ăn cà rốt.\""
+ },
+ {
+  "id": "tv-258",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Anh",
+   "trai",
+   "đọc",
+   "sách"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Anh trai đọc sách.\""
+ },
+ {
+  "id": "tv-259",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 2,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Gió",
+   "thổi",
+   "mát"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Gió thổi mát.\""
+ },
+ {
+  "id": "tv-260",
+  "subject": "tieng-viet",
+  "topic": "Sắp xếp câu",
+  "level": 3,
+  "type": "order",
+  "prompt": "Sắp xếp các từ thành câu đúng:",
+  "say": "Sắp xếp các từ thành câu đúng",
+  "lang": "vi",
+  "items": [
+   "Em",
+   "đánh",
+   "răng",
+   "mỗi",
+   "sáng"
+  ],
+  "joiner": " ",
+  "explain": "Câu đúng: \"Em đánh răng mỗi sáng.\""
+ },
+ {
+  "id": "tv-261",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Con mèo kêu chấm chấm meo.",
+  "lang": "vi",
+  "text": "Con mèo kêu ___ meo.",
+  "answer": "meo",
+  "accept": [
+   "meo"
+  ],
+  "options": [
+   "meo",
+   "ò ó",
+   "cạp",
+   "gâu"
+  ],
+  "explain": "Câu đúng: \"Con mèo kêu meo meo.\""
+ },
+ {
+  "id": "tv-262",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Con chó sủa gâu chấm chấm.",
+  "lang": "vi",
+  "text": "Con chó sủa gâu ___.",
+  "answer": "gâu",
+  "accept": [
+   "gâu"
+  ],
+  "options": [
+   "meo",
+   "ụt",
+   "quác",
+   "gâu"
+  ],
+  "explain": "Câu đúng: \"Con chó sủa gâu gâu.\""
+ },
+ {
+  "id": "tv-263",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Mặt trời mọc ở đằng chấm chấm.",
+  "lang": "vi",
+  "text": "Mặt trời mọc ở đằng ___.",
+  "answer": "đông",
+  "accept": [
+   "đông"
+  ],
+  "options": [
+   "nam",
+   "tây",
+   "đông",
+   "bắc"
+  ],
+  "explain": "Câu đúng: \"Mặt trời mọc ở đằng đông.\""
+ },
+ {
+  "id": "tv-264",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Em đi học bằng xe chấm chấm.",
+  "lang": "vi",
+  "text": "Em đi học bằng xe ___.",
+  "answer": "đạp",
+  "accept": [
+   "đạp"
+  ],
+  "options": [
+   "tăng",
+   "cẩu",
+   "đạp",
+   "lửa"
+  ],
+  "explain": "Câu đúng: \"Em đi học bằng xe đạp.\""
+ },
+ {
+  "id": "tv-265",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Quả chuối chín có màu chấm chấm.",
+  "lang": "vi",
+  "text": "Quả chuối chín có màu ___.",
+  "answer": "vàng",
+  "accept": [
+   "vàng"
+  ],
+  "options": [
+   "đen",
+   "tím",
+   "xanh dương",
+   "vàng"
+  ],
+  "explain": "Câu đúng: \"Quả chuối chín có màu vàng.\""
+ },
+ {
+  "id": "tv-266",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Lá cây có màu chấm chấm.",
+  "lang": "vi",
+  "text": "Lá cây có màu ___.",
+  "answer": "xanh",
+  "accept": [
+   "xanh"
+  ],
+  "options": [
+   "xanh",
+   "đỏ",
+   "hồng",
+   "tím"
+  ],
+  "explain": "Câu đúng: \"Lá cây có màu xanh.\""
+ },
+ {
+  "id": "tv-267",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Bé uống chấm chấm mỗi sáng.",
+  "lang": "vi",
+  "text": "Bé uống ___ mỗi sáng.",
+  "answer": "sữa",
+  "accept": [
+   "sữa"
+  ],
+  "options": [
+   "đá",
+   "đất",
+   "cát",
+   "sữa"
+  ],
+  "explain": "Câu đúng: \"Bé uống sữa mỗi sáng.\""
+ },
+ {
+  "id": "tv-268",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Ban đêm có chấm chấm và sao.",
+  "lang": "vi",
+  "text": "Ban đêm có ___ và sao.",
+  "answer": "trăng",
+  "accept": [
+   "trăng"
+  ],
+  "options": [
+   "mặt trời",
+   "trăng",
+   "cầu vồng",
+   "nắng"
+  ],
+  "explain": "Câu đúng: \"Ban đêm có trăng và sao.\""
+ },
+ {
+  "id": "tv-269",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Con cá sống dưới chấm chấm.",
+  "lang": "vi",
+  "text": "Con cá sống dưới ___.",
+  "answer": "nước",
+  "accept": [
+   "nước"
+  ],
+  "options": [
+   "mây",
+   "cây",
+   "nước",
+   "đất"
+  ],
+  "explain": "Câu đúng: \"Con cá sống dưới nước.\""
+ },
+ {
+  "id": "tv-270",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Con chim bay trên chấm chấm.",
+  "lang": "vi",
+  "text": "Con chim bay trên ___.",
+  "answer": "trời",
+  "accept": [
+   "trời"
+  ],
+  "options": [
+   "trời",
+   "nhà",
+   "nước",
+   "đất"
+  ],
+  "explain": "Câu đúng: \"Con chim bay trên trời.\""
+ },
+ {
+  "id": "tv-271",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Em rửa tay bằng chấm chấm.",
+  "lang": "vi",
+  "text": "Em rửa tay bằng ___.",
+  "answer": "xà phòng",
+  "accept": [
+   "xà phòng"
+  ],
+  "options": [
+   "sơn",
+   "cát",
+   "xà phòng",
+   "bùn"
+  ],
+  "explain": "Câu đúng: \"Em rửa tay bằng xà phòng.\""
+ },
+ {
+  "id": "tv-272",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Mùa hè trời rất chấm chấm.",
+  "lang": "vi",
+  "text": "Mùa hè trời rất ___.",
+  "answer": "nóng",
+  "accept": [
+   "nóng"
+  ],
+  "options": [
+   "buồn",
+   "lạnh",
+   "nóng",
+   "tối"
+  ],
+  "explain": "Câu đúng: \"Mùa hè trời rất nóng.\""
+ },
+ {
+  "id": "tv-273",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Con gà trống gáy ò ó chấm chấm.",
+  "lang": "vi",
+  "text": "Con gà trống gáy ò ó ___.",
+  "answer": "o",
+  "accept": [
+   "o"
+  ],
+  "options": [
+   "ụt",
+   "meo",
+   "o",
+   "gâu"
+  ],
+  "explain": "Câu đúng: \"Con gà trống gáy ò ó o.\""
+ },
+ {
+  "id": "tv-274",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Bé chào chấm chấm khi đến lớp.",
+  "lang": "vi",
+  "text": "Bé chào ___ khi đến lớp.",
+  "answer": "cô giáo",
+  "accept": [
+   "cô giáo"
+  ],
+  "options": [
+   "cây bút",
+   "cái bàn",
+   "cô giáo",
+   "con mèo"
+  ],
+  "explain": "Câu đúng: \"Bé chào cô giáo khi đến lớp.\""
+ },
+ {
+  "id": "tv-275",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Con ong làm ra chấm chấm.",
+  "lang": "vi",
+  "text": "Con ong làm ra ___.",
+  "answer": "mật",
+  "accept": [
+   "mật"
+  ],
+  "options": [
+   "trứng",
+   "sữa",
+   "len",
+   "mật"
+  ],
+  "explain": "Câu đúng: \"Con ong làm ra mật.\""
+ },
+ {
+  "id": "tv-276",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Con gà mái đẻ chấm chấm.",
+  "lang": "vi",
+  "text": "Con gà mái đẻ ___.",
+  "answer": "trứng",
+  "accept": [
+   "trứng"
+  ],
+  "options": [
+   "mật",
+   "sữa",
+   "len",
+   "trứng"
+  ],
+  "explain": "Câu đúng: \"Con gà mái đẻ trứng.\""
+ },
+ {
+  "id": "tv-277",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Cây cần nước và ánh chấm chấm.",
+  "lang": "vi",
+  "text": "Cây cần nước và ánh ___.",
+  "answer": "nắng",
+  "accept": [
+   "nắng"
+  ],
+  "options": [
+   "lửa",
+   "trăng",
+   "nắng",
+   "đèn"
+  ],
+  "explain": "Câu đúng: \"Cây cần nước và ánh nắng.\""
+ },
+ {
+  "id": "tv-278",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Em viết bài bằng chấm chấm chì.",
+  "lang": "vi",
+  "text": "Em viết bài bằng ___ chì.",
+  "answer": "bút",
+  "accept": [
+   "bút"
+  ],
+  "options": [
+   "bút",
+   "cặp",
+   "thước",
+   "kéo"
+  ],
+  "explain": "Câu đúng: \"Em viết bài bằng bút chì.\""
+ },
+ {
+  "id": "tv-279",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Trời mưa, em mang chấm chấm.",
+  "lang": "vi",
+  "text": "Trời mưa, em mang ___.",
+  "answer": "ô",
+  "accept": [
+   "ô"
+  ],
+  "options": [
+   "quạt",
+   "ô",
+   "kính",
+   "bóng"
+  ],
+  "explain": "Câu đúng: \"Trời mưa, em mang ô.\""
+ },
+ {
+  "id": "tv-280",
+  "subject": "tieng-viet",
+  "topic": "Điền từ vào câu",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Chọn từ điền vào chỗ trống:",
+  "say": "Một tuần có chấm chấm ngày.",
+  "lang": "vi",
+  "text": "Một tuần có ___ ngày.",
+  "answer": "bảy",
+  "accept": [
+   "bảy"
+  ],
+  "options": [
+   "ba",
+   "bảy",
+   "mười",
+   "năm"
+  ],
+  "explain": "Câu đúng: \"Một tuần có bảy ngày.\""
+ },
+ {
+  "id": "tv-281",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Nhà Lan có một con mèo mướp. Mèo rất thích nằm sưởi nắng.\nNhà Lan nuôi con gì?",
+  "say": "Nhà Lan có một con mèo mướp. Mèo rất thích nằm sưởi nắng. Nhà Lan nuôi con gì?",
+  "lang": "vi",
+  "options": [
+   "Con thỏ",
+   "Con mèo",
+   "Con gà",
+   "Con chó"
+  ],
+  "answer": "Con mèo",
+  "explain": "Theo bài đọc: Con mèo."
+ },
+ {
+  "id": "tv-282",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Sáng nay, mẹ đưa Nam đi học. Nam chào mẹ rồi vào lớp.\nAi đưa Nam đi học?",
+  "say": "Sáng nay, mẹ đưa Nam đi học. Nam chào mẹ rồi vào lớp. Ai đưa Nam đi học?",
+  "lang": "vi",
+  "options": [
+   "Mẹ",
+   "Bà",
+   "Chị",
+   "Bố"
+  ],
+  "answer": "Mẹ",
+  "explain": "Theo bài đọc: Mẹ."
+ },
+ {
+  "id": "tv-283",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Vườn nhà ông có cây cam. Cam chín vàng, ngọt lịm.\nVườn nhà ông có cây gì?",
+  "say": "Vườn nhà ông có cây cam. Cam chín vàng, ngọt lịm. Vườn nhà ông có cây gì?",
+  "lang": "vi",
+  "options": [
+   "Cây cam",
+   "Cây táo",
+   "Cây chuối",
+   "Cây xoài"
+  ],
+  "answer": "Cây cam",
+  "explain": "Theo bài đọc: Cây cam."
+ },
+ {
+  "id": "tv-284",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Bé Hoa có quả bóng màu đỏ. Bé chơi bóng cùng em.\nQuả bóng của Hoa màu gì?",
+  "say": "Bé Hoa có quả bóng màu đỏ. Bé chơi bóng cùng em. Quả bóng của Hoa màu gì?",
+  "lang": "vi",
+  "options": [
+   "Màu xanh",
+   "Màu vàng",
+   "Màu tím",
+   "Màu đỏ"
+  ],
+  "answer": "Màu đỏ",
+  "explain": "Theo bài đọc: Màu đỏ."
+ },
+ {
+  "id": "tv-285",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Đàn vịt con bơi trên ao. Vịt mẹ đi trước dẫn đường.\nĐàn vịt bơi ở đâu?",
+  "say": "Đàn vịt con bơi trên ao. Vịt mẹ đi trước dẫn đường. Đàn vịt bơi ở đâu?",
+  "lang": "vi",
+  "options": [
+   "Ngoài biển",
+   "Trên ao",
+   "Trong bể",
+   "Trên sông"
+  ],
+  "answer": "Trên ao",
+  "explain": "Theo bài đọc: Trên ao."
+ },
+ {
+  "id": "tv-286",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Chủ nhật, cả nhà Minh đi công viên. Minh được đi đu quay.\nNhà Minh đi công viên vào ngày nào?",
+  "say": "Chủ nhật, cả nhà Minh đi công viên. Minh được đi đu quay. Nhà Minh đi công viên vào ngày nào?",
+  "lang": "vi",
+  "options": [
+   "Thứ Ba",
+   "Thứ Sáu",
+   "Chủ nhật",
+   "Thứ Hai"
+  ],
+  "answer": "Chủ nhật",
+  "explain": "Theo bài đọc: Chủ nhật."
+ },
+ {
+  "id": "tv-287",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Con thỏ trắng có đôi tai dài. Thỏ thích ăn cà rốt.\nThỏ thích ăn gì?",
+  "say": "Con thỏ trắng có đôi tai dài. Thỏ thích ăn cà rốt. Thỏ thích ăn gì?",
+  "lang": "vi",
+  "options": [
+   "Xương",
+   "Thóc",
+   "Cá",
+   "Cà rốt"
+  ],
+  "answer": "Cà rốt",
+  "explain": "Theo bài đọc: Cà rốt."
+ },
+ {
+  "id": "tv-288",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Mùa xuân, cây đâm chồi nảy lộc. Hoa đào nở hồng rực rỡ.\nMùa xuân hoa gì nở?",
+  "say": "Mùa xuân, cây đâm chồi nảy lộc. Hoa đào nở hồng rực rỡ. Mùa xuân hoa gì nở?",
+  "lang": "vi",
+  "options": [
+   "Hoa phượng",
+   "Hoa cúc",
+   "Hoa sen",
+   "Hoa đào"
+  ],
+  "answer": "Hoa đào",
+  "explain": "Theo bài đọc: Hoa đào."
+ },
+ {
+  "id": "tv-289",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Bà kể cho An nghe chuyện cổ tích. An ngủ thiếp đi lúc nào không biết.\nAi kể chuyện cho An?",
+  "say": "Bà kể cho An nghe chuyện cổ tích. An ngủ thiếp đi lúc nào không biết. Ai kể chuyện cho An?",
+  "lang": "vi",
+  "options": [
+   "Mẹ",
+   "Cô giáo",
+   "Bà",
+   "Bố"
+  ],
+  "answer": "Bà",
+  "explain": "Theo bài đọc: Bà."
+ },
+ {
+  "id": "tv-290",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Chú gà trống gáy vang. Mọi người thức dậy đi làm.\nCon gì gáy vang buổi sáng?",
+  "say": "Chú gà trống gáy vang. Mọi người thức dậy đi làm. Con gì gáy vang buổi sáng?",
+  "lang": "vi",
+  "options": [
+   "Con vịt",
+   "Con mèo",
+   "Con chó",
+   "Gà trống"
+  ],
+  "answer": "Gà trống",
+  "explain": "Theo bài đọc: Gà trống."
+ },
+ {
+  "id": "tv-291",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Lớp em có ba mươi bạn. Cô giáo em rất hiền.\nCô giáo của em thế nào?",
+  "say": "Lớp em có ba mươi bạn. Cô giáo em rất hiền. Cô giáo của em thế nào?",
+  "lang": "vi",
+  "options": [
+   "Rất béo",
+   "Rất cao",
+   "Rất nghiêm",
+   "Rất hiền"
+  ],
+  "answer": "Rất hiền",
+  "explain": "Theo bài đọc: Rất hiền."
+ },
+ {
+  "id": "tv-292",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Trời mưa to. Bé ở nhà xem mưa rơi tí tách.\nKhi trời mưa to, bé ở đâu?",
+  "say": "Trời mưa to. Bé ở nhà xem mưa rơi tí tách. Khi trời mưa to, bé ở đâu?",
+  "lang": "vi",
+  "options": [
+   "Ở nhà",
+   "Ở trường",
+   "Ở công viên",
+   "Ở chợ"
+  ],
+  "answer": "Ở nhà",
+  "explain": "Theo bài đọc: Ở nhà."
+ },
+ {
+  "id": "tv-293",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Bố mua cho Mai chiếc cặp mới. Mai rất vui.\nBố mua gì cho Mai?",
+  "say": "Bố mua cho Mai chiếc cặp mới. Mai rất vui. Bố mua gì cho Mai?",
+  "lang": "vi",
+  "options": [
+   "Quyển sách",
+   "Chiếc cặp",
+   "Đôi giày",
+   "Cái mũ"
+  ],
+  "answer": "Chiếc cặp",
+  "explain": "Theo bài đọc: Chiếc cặp."
+ },
+ {
+  "id": "tv-294",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Chú chó Mực canh nhà rất giỏi. Có người lạ, Mực sủa gâu gâu.\nChú chó tên là gì?",
+  "say": "Chú chó Mực canh nhà rất giỏi. Có người lạ, Mực sủa gâu gâu. Chú chó tên là gì?",
+  "lang": "vi",
+  "options": [
+   "Mực",
+   "Mít",
+   "Vàng",
+   "Bông"
+  ],
+  "answer": "Mực",
+  "explain": "Theo bài đọc: Mực."
+ },
+ {
+  "id": "tv-295",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Hè này, Tú về quê thăm ông bà. Tú được tắm sông, thả diều.\nHè này Tú đi đâu?",
+  "say": "Hè này, Tú về quê thăm ông bà. Tú được tắm sông, thả diều. Hè này Tú đi đâu?",
+  "lang": "vi",
+  "options": [
+   "Đi sở thú",
+   "Lên núi",
+   "Về quê",
+   "Ra biển"
+  ],
+  "answer": "Về quê",
+  "explain": "Theo bài đọc: Về quê."
+ },
+ {
+  "id": "tv-296",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Ông mặt trời đỏ rực. Những tia nắng chiếu khắp nơi.\nÔng mặt trời có màu gì?",
+  "say": "Ông mặt trời đỏ rực. Những tia nắng chiếu khắp nơi. Ông mặt trời có màu gì?",
+  "lang": "vi",
+  "options": [
+   "Trắng tinh",
+   "Xanh lá",
+   "Tím biếc",
+   "Đỏ rực"
+  ],
+  "answer": "Đỏ rực",
+  "explain": "Theo bài đọc: Đỏ rực."
+ },
+ {
+  "id": "tv-297",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Em có một chiếc bút chì và một cục tẩy. Em giữ đồ dùng rất cẩn thận.\nEm giữ đồ dùng thế nào?",
+  "say": "Em có một chiếc bút chì và một cục tẩy. Em giữ đồ dùng rất cẩn thận. Em giữ đồ dùng thế nào?",
+  "lang": "vi",
+  "options": [
+   "Không quan tâm",
+   "Hay làm mất",
+   "Rất bừa bộn",
+   "Rất cẩn thận"
+  ],
+  "answer": "Rất cẩn thận",
+  "explain": "Theo bài đọc: Rất cẩn thận."
+ },
+ {
+  "id": "tv-298",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Con ong chăm chỉ hút mật hoa. Ong làm ra mật ngọt.\nCon ong làm ra gì?",
+  "say": "Con ong chăm chỉ hút mật hoa. Ong làm ra mật ngọt. Con ong làm ra gì?",
+  "lang": "vi",
+  "options": [
+   "Sữa tươi",
+   "Len",
+   "Mật ngọt",
+   "Trứng"
+  ],
+  "answer": "Mật ngọt",
+  "explain": "Theo bài đọc: Mật ngọt."
+ },
+ {
+  "id": "tv-299",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Linh giúp mẹ tưới rau. Rau trong vườn xanh mướt.\nLinh giúp mẹ làm gì?",
+  "say": "Linh giúp mẹ tưới rau. Rau trong vườn xanh mướt. Linh giúp mẹ làm gì?",
+  "lang": "vi",
+  "options": [
+   "Rửa bát",
+   "Quét nhà",
+   "Tưới rau",
+   "Nấu cơm"
+  ],
+  "answer": "Tưới rau",
+  "explain": "Theo bài đọc: Tưới rau."
+ },
+ {
+  "id": "tv-300",
+  "subject": "tieng-viet",
+  "topic": "Đọc hiểu",
+  "level": 3,
+  "type": "choice",
+  "prompt": "Buổi tối, cả nhà quây quần ăn cơm. Ai cũng vui vẻ.\nBuổi tối cả nhà làm gì?",
+  "say": "Buổi tối, cả nhà quây quần ăn cơm. Ai cũng vui vẻ. Buổi tối cả nhà làm gì?",
+  "lang": "vi",
+  "options": [
+   "Đi làm",
+   "Ăn cơm",
+   "Đi học",
+   "Đi ngủ trưa"
+  ],
+  "answer": "Ăn cơm",
+  "explain": "Theo bài đọc: Ăn cơm."
+ }
+]

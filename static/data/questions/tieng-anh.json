@@ -1,0 +1,6091 @@
+[
+ {
+  "id": "ta-001",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which letter comes after \"M\"?",
+  "say": "Which letter comes after M?",
+  "lang": "en",
+  "options": [
+   "N",
+   "I",
+   "B",
+   "M"
+  ],
+  "answer": "N",
+  "explain": "Sau chữ M là chữ N."
+ },
+ {
+  "id": "ta-002",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match capital and small letters (nối chữ hoa với chữ thường):",
+  "say": "Match the capital letters and the small letters",
+  "lang": "en",
+  "pairs": [
+   [
+    "Z",
+    "z"
+   ],
+   [
+    "C",
+    "c"
+   ],
+   [
+    "P",
+    "p"
+   ],
+   [
+    "R",
+    "r"
+   ]
+  ],
+  "explain": "Z - z, C - c, P - p, R - r."
+ },
+ {
+  "id": "ta-003",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 2,
+  "type": "order",
+  "prompt": "Put the letters in ABC order (xếp theo thứ tự bảng chữ cái):",
+  "say": "Put the letters in A B C order",
+  "lang": "en",
+  "items": [
+   "I",
+   "J",
+   "K",
+   "L"
+  ],
+  "joiner": " ",
+  "explain": "Thứ tự đúng: I J K L."
+ },
+ {
+  "id": "ta-004",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which letter comes after \"B\"?",
+  "say": "Which letter comes after B?",
+  "lang": "en",
+  "options": [
+   "U",
+   "C",
+   "J",
+   "D"
+  ],
+  "answer": "C",
+  "explain": "Sau chữ B là chữ C."
+ },
+ {
+  "id": "ta-005",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match capital and small letters (nối chữ hoa với chữ thường):",
+  "say": "Match the capital letters and the small letters",
+  "lang": "en",
+  "pairs": [
+   [
+    "N",
+    "n"
+   ],
+   [
+    "L",
+    "l"
+   ],
+   [
+    "I",
+    "i"
+   ],
+   [
+    "E",
+    "e"
+   ]
+  ],
+  "explain": "N - n, L - l, I - i, E - e."
+ },
+ {
+  "id": "ta-006",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 2,
+  "type": "order",
+  "prompt": "Put the letters in ABC order (xếp theo thứ tự bảng chữ cái):",
+  "say": "Put the letters in A B C order",
+  "lang": "en",
+  "items": [
+   "N",
+   "O",
+   "P",
+   "Q"
+  ],
+  "joiner": " ",
+  "explain": "Thứ tự đúng: N O P Q."
+ },
+ {
+  "id": "ta-007",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which letter comes after \"Q\"?",
+  "say": "Which letter comes after Q?",
+  "lang": "en",
+  "options": [
+   "X",
+   "R",
+   "P",
+   "C"
+  ],
+  "answer": "R",
+  "explain": "Sau chữ Q là chữ R."
+ },
+ {
+  "id": "ta-008",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match capital and small letters (nối chữ hoa với chữ thường):",
+  "say": "Match the capital letters and the small letters",
+  "lang": "en",
+  "pairs": [
+   [
+    "D",
+    "d"
+   ],
+   [
+    "Z",
+    "z"
+   ],
+   [
+    "M",
+    "m"
+   ],
+   [
+    "Y",
+    "y"
+   ]
+  ],
+  "explain": "D - d, Z - z, M - m, Y - y."
+ },
+ {
+  "id": "ta-009",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 2,
+  "type": "order",
+  "prompt": "Put the letters in ABC order (xếp theo thứ tự bảng chữ cái):",
+  "say": "Put the letters in A B C order",
+  "lang": "en",
+  "items": [
+   "D",
+   "E",
+   "F",
+   "G"
+  ],
+  "joiner": " ",
+  "explain": "Thứ tự đúng: D E F G."
+ },
+ {
+  "id": "ta-010",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which letter comes after \"Y\"?",
+  "say": "Which letter comes after Y?",
+  "lang": "en",
+  "options": [
+   "K",
+   "O",
+   "S",
+   "Z"
+  ],
+  "answer": "Z",
+  "explain": "Sau chữ Y là chữ Z."
+ },
+ {
+  "id": "ta-011",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match capital and small letters (nối chữ hoa với chữ thường):",
+  "say": "Match the capital letters and the small letters",
+  "lang": "en",
+  "pairs": [
+   [
+    "B",
+    "b"
+   ],
+   [
+    "U",
+    "u"
+   ],
+   [
+    "Y",
+    "y"
+   ],
+   [
+    "N",
+    "n"
+   ]
+  ],
+  "explain": "B - b, U - u, Y - y, N - n."
+ },
+ {
+  "id": "ta-012",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 2,
+  "type": "order",
+  "prompt": "Put the letters in ABC order (xếp theo thứ tự bảng chữ cái):",
+  "say": "Put the letters in A B C order",
+  "lang": "en",
+  "items": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "joiner": " ",
+  "explain": "Thứ tự đúng: A B C D."
+ },
+ {
+  "id": "ta-013",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which letter comes after \"F\"?",
+  "say": "Which letter comes after F?",
+  "lang": "en",
+  "options": [
+   "C",
+   "I",
+   "H",
+   "G"
+  ],
+  "answer": "G",
+  "explain": "Sau chữ F là chữ G."
+ },
+ {
+  "id": "ta-014",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match capital and small letters (nối chữ hoa với chữ thường):",
+  "say": "Match the capital letters and the small letters",
+  "lang": "en",
+  "pairs": [
+   [
+    "I",
+    "i"
+   ],
+   [
+    "L",
+    "l"
+   ],
+   [
+    "T",
+    "t"
+   ],
+   [
+    "J",
+    "j"
+   ]
+  ],
+  "explain": "I - i, L - l, T - t, J - j."
+ },
+ {
+  "id": "ta-015",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 2,
+  "type": "order",
+  "prompt": "Put the letters in ABC order (xếp theo thứ tự bảng chữ cái):",
+  "say": "Put the letters in A B C order",
+  "lang": "en",
+  "items": [
+   "K",
+   "L",
+   "M",
+   "N"
+  ],
+  "joiner": " ",
+  "explain": "Thứ tự đúng: K L M N."
+ },
+ {
+  "id": "ta-016",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which letter comes after \"X\"?",
+  "say": "Which letter comes after X?",
+  "lang": "en",
+  "options": [
+   "S",
+   "Z",
+   "Y",
+   "T"
+  ],
+  "answer": "Y",
+  "explain": "Sau chữ X là chữ Y."
+ },
+ {
+  "id": "ta-017",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match capital and small letters (nối chữ hoa với chữ thường):",
+  "say": "Match the capital letters and the small letters",
+  "lang": "en",
+  "pairs": [
+   [
+    "N",
+    "n"
+   ],
+   [
+    "J",
+    "j"
+   ],
+   [
+    "O",
+    "o"
+   ],
+   [
+    "G",
+    "g"
+   ]
+  ],
+  "explain": "N - n, J - j, O - o, G - g."
+ },
+ {
+  "id": "ta-018",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 2,
+  "type": "order",
+  "prompt": "Put the letters in ABC order (xếp theo thứ tự bảng chữ cái):",
+  "say": "Put the letters in A B C order",
+  "lang": "en",
+  "items": [
+   "H",
+   "I",
+   "J",
+   "K"
+  ],
+  "joiner": " ",
+  "explain": "Thứ tự đúng: H I J K."
+ },
+ {
+  "id": "ta-019",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which letter comes after \"A\"?",
+  "say": "Which letter comes after A?",
+  "lang": "en",
+  "options": [
+   "S",
+   "U",
+   "B",
+   "N"
+  ],
+  "answer": "B",
+  "explain": "Sau chữ A là chữ B."
+ },
+ {
+  "id": "ta-020",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match capital and small letters (nối chữ hoa với chữ thường):",
+  "say": "Match the capital letters and the small letters",
+  "lang": "en",
+  "pairs": [
+   [
+    "S",
+    "s"
+   ],
+   [
+    "W",
+    "w"
+   ],
+   [
+    "Q",
+    "q"
+   ],
+   [
+    "J",
+    "j"
+   ]
+  ],
+  "explain": "S - s, W - w, Q - q, J - j."
+ },
+ {
+  "id": "ta-021",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which letter comes after \"I\"?",
+  "say": "Which letter comes after I?",
+  "lang": "en",
+  "options": [
+   "L",
+   "J",
+   "V",
+   "N"
+  ],
+  "answer": "J",
+  "explain": "Sau chữ I là chữ J."
+ },
+ {
+  "id": "ta-022",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match capital and small letters (nối chữ hoa với chữ thường):",
+  "say": "Match the capital letters and the small letters",
+  "lang": "en",
+  "pairs": [
+   [
+    "K",
+    "k"
+   ],
+   [
+    "A",
+    "a"
+   ],
+   [
+    "M",
+    "m"
+   ],
+   [
+    "E",
+    "e"
+   ]
+  ],
+  "explain": "K - k, A - a, M - m, E - e."
+ },
+ {
+  "id": "ta-023",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which letter comes after \"D\"?",
+  "say": "Which letter comes after D?",
+  "lang": "en",
+  "options": [
+   "T",
+   "Y",
+   "H",
+   "E"
+  ],
+  "answer": "E",
+  "explain": "Sau chữ D là chữ E."
+ },
+ {
+  "id": "ta-024",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match capital and small letters (nối chữ hoa với chữ thường):",
+  "say": "Match the capital letters and the small letters",
+  "lang": "en",
+  "pairs": [
+   [
+    "E",
+    "e"
+   ],
+   [
+    "H",
+    "h"
+   ],
+   [
+    "U",
+    "u"
+   ],
+   [
+    "L",
+    "l"
+   ]
+  ],
+  "explain": "E - e, H - h, U - u, L - l."
+ },
+ {
+  "id": "ta-025",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 2,
+  "type": "order",
+  "prompt": "Put the letters in ABC order (xếp theo thứ tự bảng chữ cái):",
+  "say": "Put the letters in A B C order",
+  "lang": "en",
+  "items": [
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "joiner": " ",
+  "explain": "Thứ tự đúng: B C D E."
+ },
+ {
+  "id": "ta-026",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which letter comes after \"C\"?",
+  "say": "Which letter comes after C?",
+  "lang": "en",
+  "options": [
+   "R",
+   "D",
+   "Q",
+   "Y"
+  ],
+  "answer": "D",
+  "explain": "Sau chữ C là chữ D."
+ },
+ {
+  "id": "ta-027",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match capital and small letters (nối chữ hoa với chữ thường):",
+  "say": "Match the capital letters and the small letters",
+  "lang": "en",
+  "pairs": [
+   [
+    "M",
+    "m"
+   ],
+   [
+    "U",
+    "u"
+   ],
+   [
+    "X",
+    "x"
+   ],
+   [
+    "H",
+    "h"
+   ]
+  ],
+  "explain": "M - m, U - u, X - x, H - h."
+ },
+ {
+  "id": "ta-028",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 2,
+  "type": "order",
+  "prompt": "Put the letters in ABC order (xếp theo thứ tự bảng chữ cái):",
+  "say": "Put the letters in A B C order",
+  "lang": "en",
+  "items": [
+   "G",
+   "H",
+   "I",
+   "J"
+  ],
+  "joiner": " ",
+  "explain": "Thứ tự đúng: G H I J."
+ },
+ {
+  "id": "ta-029",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which letter comes after \"W\"?",
+  "say": "Which letter comes after W?",
+  "lang": "en",
+  "options": [
+   "X",
+   "Y",
+   "M",
+   "R"
+  ],
+  "answer": "X",
+  "explain": "Sau chữ W là chữ X."
+ },
+ {
+  "id": "ta-030",
+  "subject": "tieng-anh",
+  "topic": "Alphabet - Chữ cái",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match capital and small letters (nối chữ hoa với chữ thường):",
+  "say": "Match the capital letters and the small letters",
+  "lang": "en",
+  "pairs": [
+   [
+    "X",
+    "x"
+   ],
+   [
+    "J",
+    "j"
+   ],
+   [
+    "R",
+    "r"
+   ],
+   [
+    "Y",
+    "y"
+   ]
+  ],
+  "explain": "X - x, J - j, R - r, Y - y."
+ },
+ {
+  "id": "ta-031",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "count",
+  "prompt": "How many? (Có bao nhiêu?)",
+  "say": "How many?",
+  "lang": "en",
+  "image": "🎈",
+  "options": [
+   "eight",
+   "nine",
+   "one",
+   "three"
+  ],
+  "answer": "one",
+  "explain": "There are 1: \"one\"."
+ },
+ {
+  "id": "ta-032",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "choice",
+  "prompt": "\"eight\" is number...",
+  "say": "eight",
+  "lang": "en",
+  "options": [
+   "8",
+   "5",
+   "9",
+   "1"
+  ],
+  "answer": "8",
+  "explain": "\"eight\" = 8."
+ },
+ {
+  "id": "ta-033",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the number and the word (nối số với chữ):",
+  "say": "Match the numbers and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "3",
+    "three"
+   ],
+   [
+    "9",
+    "nine"
+   ],
+   [
+    "6",
+    "six"
+   ],
+   [
+    "10",
+    "ten"
+   ]
+  ],
+  "explain": "3 - three, 9 - nine, 6 - six, 10 - ten."
+ },
+ {
+  "id": "ta-034",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 2,
+  "type": "choice",
+  "prompt": "four + four = ?",
+  "say": "four plus four is...",
+  "lang": "en",
+  "options": [
+   "eight",
+   "ten",
+   "four",
+   "nine"
+  ],
+  "answer": "eight",
+  "explain": "4 + 4 = 8: \"eight\"."
+ },
+ {
+  "id": "ta-035",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "count",
+  "prompt": "How many? (Có bao nhiêu?)",
+  "say": "How many?",
+  "lang": "en",
+  "image": "🐥🐥🐥🐥🐥🐥🐥🐥🐥",
+  "options": [
+   "ten",
+   "nine",
+   "one",
+   "two"
+  ],
+  "answer": "nine",
+  "explain": "There are 9: \"nine\"."
+ },
+ {
+  "id": "ta-036",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "choice",
+  "prompt": "\"six\" is number...",
+  "say": "six",
+  "lang": "en",
+  "options": [
+   "6",
+   "10",
+   "2",
+   "8"
+  ],
+  "answer": "6",
+  "explain": "\"six\" = 6."
+ },
+ {
+  "id": "ta-037",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the number and the word (nối số với chữ):",
+  "say": "Match the numbers and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "5",
+    "five"
+   ],
+   [
+    "10",
+    "ten"
+   ],
+   [
+    "4",
+    "four"
+   ],
+   [
+    "2",
+    "two"
+   ]
+  ],
+  "explain": "5 - five, 10 - ten, 4 - four, 2 - two."
+ },
+ {
+  "id": "ta-038",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 2,
+  "type": "choice",
+  "prompt": "five + three = ?",
+  "say": "five plus three is...",
+  "lang": "en",
+  "options": [
+   "two",
+   "one",
+   "four",
+   "eight"
+  ],
+  "answer": "eight",
+  "explain": "5 + 3 = 8: \"eight\"."
+ },
+ {
+  "id": "ta-039",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "count",
+  "prompt": "How many? (Có bao nhiêu?)",
+  "say": "How many?",
+  "lang": "en",
+  "image": "🎈🎈",
+  "options": [
+   "seven",
+   "ten",
+   "two",
+   "five"
+  ],
+  "answer": "two",
+  "explain": "There are 2: \"two\"."
+ },
+ {
+  "id": "ta-040",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "choice",
+  "prompt": "\"two\" is number...",
+  "say": "two",
+  "lang": "en",
+  "options": [
+   "3",
+   "2",
+   "7",
+   "1"
+  ],
+  "answer": "2",
+  "explain": "\"two\" = 2."
+ },
+ {
+  "id": "ta-041",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the number and the word (nối số với chữ):",
+  "say": "Match the numbers and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "1",
+    "one"
+   ],
+   [
+    "4",
+    "four"
+   ],
+   [
+    "10",
+    "ten"
+   ],
+   [
+    "6",
+    "six"
+   ]
+  ],
+  "explain": "1 - one, 4 - four, 10 - ten, 6 - six."
+ },
+ {
+  "id": "ta-042",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 2,
+  "type": "choice",
+  "prompt": "four + one = ?",
+  "say": "four plus one is...",
+  "lang": "en",
+  "options": [
+   "four",
+   "ten",
+   "five",
+   "eight"
+  ],
+  "answer": "five",
+  "explain": "4 + 1 = 5: \"five\"."
+ },
+ {
+  "id": "ta-043",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "count",
+  "prompt": "How many? (Có bao nhiêu?)",
+  "say": "How many?",
+  "lang": "en",
+  "image": "⭐⭐⭐⭐⭐⭐",
+  "options": [
+   "eight",
+   "six",
+   "three",
+   "four"
+  ],
+  "answer": "six",
+  "explain": "There are 6: \"six\"."
+ },
+ {
+  "id": "ta-044",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "choice",
+  "prompt": "\"seven\" is number...",
+  "say": "seven",
+  "lang": "en",
+  "options": [
+   "5",
+   "1",
+   "7",
+   "10"
+  ],
+  "answer": "7",
+  "explain": "\"seven\" = 7."
+ },
+ {
+  "id": "ta-045",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the number and the word (nối số với chữ):",
+  "say": "Match the numbers and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "5",
+    "five"
+   ],
+   [
+    "8",
+    "eight"
+   ],
+   [
+    "9",
+    "nine"
+   ],
+   [
+    "6",
+    "six"
+   ]
+  ],
+  "explain": "5 - five, 8 - eight, 9 - nine, 6 - six."
+ },
+ {
+  "id": "ta-046",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 2,
+  "type": "choice",
+  "prompt": "two + four = ?",
+  "say": "two plus four is...",
+  "lang": "en",
+  "options": [
+   "nine",
+   "eight",
+   "six",
+   "five"
+  ],
+  "answer": "six",
+  "explain": "2 + 4 = 6: \"six\"."
+ },
+ {
+  "id": "ta-047",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "count",
+  "prompt": "How many? (Có bao nhiêu?)",
+  "say": "How many?",
+  "lang": "en",
+  "image": "⭐",
+  "options": [
+   "four",
+   "eight",
+   "one",
+   "seven"
+  ],
+  "answer": "one",
+  "explain": "There are 1: \"one\"."
+ },
+ {
+  "id": "ta-048",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "choice",
+  "prompt": "\"nine\" is number...",
+  "say": "nine",
+  "lang": "en",
+  "options": [
+   "3",
+   "5",
+   "9",
+   "10"
+  ],
+  "answer": "9",
+  "explain": "\"nine\" = 9."
+ },
+ {
+  "id": "ta-049",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the number and the word (nối số với chữ):",
+  "say": "Match the numbers and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "5",
+    "five"
+   ],
+   [
+    "9",
+    "nine"
+   ],
+   [
+    "4",
+    "four"
+   ],
+   [
+    "6",
+    "six"
+   ]
+  ],
+  "explain": "5 - five, 9 - nine, 4 - four, 6 - six."
+ },
+ {
+  "id": "ta-050",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 2,
+  "type": "choice",
+  "prompt": "three + five = ?",
+  "say": "three plus five is...",
+  "lang": "en",
+  "options": [
+   "four",
+   "two",
+   "eight",
+   "five"
+  ],
+  "answer": "eight",
+  "explain": "3 + 5 = 8: \"eight\"."
+ },
+ {
+  "id": "ta-051",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "count",
+  "prompt": "How many? (Có bao nhiêu?)",
+  "say": "How many?",
+  "lang": "en",
+  "image": "⭐⭐⭐⭐⭐⭐⭐⭐⭐",
+  "options": [
+   "five",
+   "nine",
+   "seven",
+   "three"
+  ],
+  "answer": "nine",
+  "explain": "There are 9: \"nine\"."
+ },
+ {
+  "id": "ta-052",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the number and the word (nối số với chữ):",
+  "say": "Match the numbers and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "5",
+    "five"
+   ],
+   [
+    "2",
+    "two"
+   ],
+   [
+    "6",
+    "six"
+   ],
+   [
+    "7",
+    "seven"
+   ]
+  ],
+  "explain": "5 - five, 2 - two, 6 - six, 7 - seven."
+ },
+ {
+  "id": "ta-053",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 2,
+  "type": "choice",
+  "prompt": "five + one = ?",
+  "say": "five plus one is...",
+  "lang": "en",
+  "options": [
+   "five",
+   "ten",
+   "two",
+   "six"
+  ],
+  "answer": "six",
+  "explain": "5 + 1 = 6: \"six\"."
+ },
+ {
+  "id": "ta-054",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "count",
+  "prompt": "How many? (Có bao nhiêu?)",
+  "say": "How many?",
+  "lang": "en",
+  "image": "🌸🌸🌸🌸",
+  "options": [
+   "ten",
+   "one",
+   "nine",
+   "four"
+  ],
+  "answer": "four",
+  "explain": "There are 4: \"four\"."
+ },
+ {
+  "id": "ta-055",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "choice",
+  "prompt": "\"ten\" is number...",
+  "say": "ten",
+  "lang": "en",
+  "options": [
+   "3",
+   "10",
+   "5",
+   "8"
+  ],
+  "answer": "10",
+  "explain": "\"ten\" = 10."
+ },
+ {
+  "id": "ta-056",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the number and the word (nối số với chữ):",
+  "say": "Match the numbers and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "6",
+    "six"
+   ],
+   [
+    "5",
+    "five"
+   ],
+   [
+    "10",
+    "ten"
+   ],
+   [
+    "3",
+    "three"
+   ]
+  ],
+  "explain": "6 - six, 5 - five, 10 - ten, 3 - three."
+ },
+ {
+  "id": "ta-057",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 2,
+  "type": "choice",
+  "prompt": "two + one = ?",
+  "say": "two plus one is...",
+  "lang": "en",
+  "options": [
+   "three",
+   "five",
+   "eight",
+   "nine"
+  ],
+  "answer": "three",
+  "explain": "2 + 1 = 3: \"three\"."
+ },
+ {
+  "id": "ta-058",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "count",
+  "prompt": "How many? (Có bao nhiêu?)",
+  "say": "How many?",
+  "lang": "en",
+  "image": "🐥🐥🐥🐥🐥🐥",
+  "options": [
+   "one",
+   "six",
+   "eight",
+   "three"
+  ],
+  "answer": "six",
+  "explain": "There are 6: \"six\"."
+ },
+ {
+  "id": "ta-059",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "choice",
+  "prompt": "\"three\" is number...",
+  "say": "three",
+  "lang": "en",
+  "options": [
+   "6",
+   "7",
+   "3",
+   "5"
+  ],
+  "answer": "3",
+  "explain": "\"three\" = 3."
+ },
+ {
+  "id": "ta-060",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the number and the word (nối số với chữ):",
+  "say": "Match the numbers and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "5",
+    "five"
+   ],
+   [
+    "9",
+    "nine"
+   ],
+   [
+    "3",
+    "three"
+   ],
+   [
+    "10",
+    "ten"
+   ]
+  ],
+  "explain": "5 - five, 9 - nine, 3 - three, 10 - ten."
+ },
+ {
+  "id": "ta-061",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 2,
+  "type": "choice",
+  "prompt": "three + four = ?",
+  "say": "three plus four is...",
+  "lang": "en",
+  "options": [
+   "six",
+   "five",
+   "seven",
+   "three"
+  ],
+  "answer": "seven",
+  "explain": "3 + 4 = 7: \"seven\"."
+ },
+ {
+  "id": "ta-062",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "count",
+  "prompt": "How many? (Có bao nhiêu?)",
+  "say": "How many?",
+  "lang": "en",
+  "image": "⭐⭐⭐⭐",
+  "options": [
+   "ten",
+   "five",
+   "four",
+   "nine"
+  ],
+  "answer": "four",
+  "explain": "There are 4: \"four\"."
+ },
+ {
+  "id": "ta-063",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the number and the word (nối số với chữ):",
+  "say": "Match the numbers and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "10",
+    "ten"
+   ],
+   [
+    "8",
+    "eight"
+   ],
+   [
+    "2",
+    "two"
+   ],
+   [
+    "3",
+    "three"
+   ]
+  ],
+  "explain": "10 - ten, 8 - eight, 2 - two, 3 - three."
+ },
+ {
+  "id": "ta-064",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 2,
+  "type": "choice",
+  "prompt": "four + five = ?",
+  "say": "four plus five is...",
+  "lang": "en",
+  "options": [
+   "six",
+   "ten",
+   "nine",
+   "one"
+  ],
+  "answer": "nine",
+  "explain": "4 + 5 = 9: \"nine\"."
+ },
+ {
+  "id": "ta-065",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "choice",
+  "prompt": "\"four\" is number...",
+  "say": "four",
+  "lang": "en",
+  "options": [
+   "3",
+   "9",
+   "1",
+   "4"
+  ],
+  "answer": "4",
+  "explain": "\"four\" = 4."
+ },
+ {
+  "id": "ta-066",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the number and the word (nối số với chữ):",
+  "say": "Match the numbers and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "2",
+    "two"
+   ],
+   [
+    "6",
+    "six"
+   ],
+   [
+    "5",
+    "five"
+   ],
+   [
+    "9",
+    "nine"
+   ]
+  ],
+  "explain": "2 - two, 6 - six, 5 - five, 9 - nine."
+ },
+ {
+  "id": "ta-067",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 2,
+  "type": "choice",
+  "prompt": "five + two = ?",
+  "say": "five plus two is...",
+  "lang": "en",
+  "options": [
+   "three",
+   "six",
+   "one",
+   "seven"
+  ],
+  "answer": "seven",
+  "explain": "5 + 2 = 7: \"seven\"."
+ },
+ {
+  "id": "ta-068",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "count",
+  "prompt": "How many? (Có bao nhiêu?)",
+  "say": "How many?",
+  "lang": "en",
+  "image": "🐥🐥",
+  "options": [
+   "four",
+   "two",
+   "ten",
+   "nine"
+  ],
+  "answer": "two",
+  "explain": "There are 2: \"two\"."
+ },
+ {
+  "id": "ta-069",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 2,
+  "type": "choice",
+  "prompt": "one + one = ?",
+  "say": "one plus one is...",
+  "lang": "en",
+  "options": [
+   "nine",
+   "seven",
+   "two",
+   "three"
+  ],
+  "answer": "two",
+  "explain": "1 + 1 = 2: \"two\"."
+ },
+ {
+  "id": "ta-070",
+  "subject": "tieng-anh",
+  "topic": "Numbers - Số đếm",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the number and the word (nối số với chữ):",
+  "say": "Match the numbers and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "6",
+    "six"
+   ],
+   [
+    "8",
+    "eight"
+   ],
+   [
+    "7",
+    "seven"
+   ],
+   [
+    "9",
+    "nine"
+   ]
+  ],
+  "explain": "6 - six, 8 - eight, 7 - seven, 9 - nine."
+ },
+ {
+  "id": "ta-071",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🔴",
+  "options": [
+   "red",
+   "white",
+   "blue",
+   "yellow"
+  ],
+  "answer": "red",
+  "explain": "🔴 is \"red\" (màu đỏ)."
+ },
+ {
+  "id": "ta-072",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"red\"?",
+  "say": "Which one is red?",
+  "lang": "en",
+  "options": [
+   "⚪",
+   "🔴",
+   "🟡",
+   "🟠"
+  ],
+  "answer": "🔴",
+  "explain": "\"red\" là màu đỏ: 🔴."
+ },
+ {
+  "id": "ta-073",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 2,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🍎",
+  "options": [
+   "brown",
+   "orange",
+   "red",
+   "purple"
+  ],
+  "answer": "red",
+  "explain": "🍎 is red (màu đỏ)."
+ },
+ {
+  "id": "ta-074",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "It is purple. True or false?",
+  "lang": "en",
+  "image": "🔴",
+  "statement": "It is purple.",
+  "answer": false,
+  "explain": "🔴 is red (màu đỏ)."
+ },
+ {
+  "id": "ta-075",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🟠",
+  "options": [
+   "brown",
+   "orange",
+   "blue",
+   "red"
+  ],
+  "answer": "orange",
+  "explain": "🟠 is \"orange\" (màu cam)."
+ },
+ {
+  "id": "ta-076",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"orange\"?",
+  "say": "Which one is orange?",
+  "lang": "en",
+  "options": [
+   "🟢",
+   "🟠",
+   "🟣",
+   "🔴"
+  ],
+  "answer": "🟠",
+  "explain": "\"orange\" là màu cam: 🟠."
+ },
+ {
+  "id": "ta-077",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 2,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🍊",
+  "options": [
+   "orange",
+   "purple",
+   "brown",
+   "white"
+  ],
+  "answer": "orange",
+  "explain": "🍊 is orange (màu cam)."
+ },
+ {
+  "id": "ta-078",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "It is orange. True or false?",
+  "lang": "en",
+  "image": "🟠",
+  "statement": "It is orange.",
+  "answer": true,
+  "explain": "🟠 is orange (màu cam)."
+ },
+ {
+  "id": "ta-079",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🟡",
+  "options": [
+   "yellow",
+   "orange",
+   "blue",
+   "brown"
+  ],
+  "answer": "yellow",
+  "explain": "🟡 is \"yellow\" (màu vàng)."
+ },
+ {
+  "id": "ta-080",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"yellow\"?",
+  "say": "Which one is yellow?",
+  "lang": "en",
+  "options": [
+   "🟤",
+   "🟡",
+   "⚪",
+   "🔴"
+  ],
+  "answer": "🟡",
+  "explain": "\"yellow\" là màu vàng: 🟡."
+ },
+ {
+  "id": "ta-081",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 2,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🍌",
+  "options": [
+   "green",
+   "purple",
+   "brown",
+   "yellow"
+  ],
+  "answer": "yellow",
+  "explain": "🍌 is yellow (màu vàng)."
+ },
+ {
+  "id": "ta-082",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "It is yellow. True or false?",
+  "lang": "en",
+  "image": "🟡",
+  "statement": "It is yellow.",
+  "answer": true,
+  "explain": "🟡 is yellow (màu vàng)."
+ },
+ {
+  "id": "ta-083",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🟢",
+  "options": [
+   "white",
+   "green",
+   "orange",
+   "purple"
+  ],
+  "answer": "green",
+  "explain": "🟢 is \"green\" (màu xanh lá)."
+ },
+ {
+  "id": "ta-084",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"green\"?",
+  "say": "Which one is green?",
+  "lang": "en",
+  "options": [
+   "🟤",
+   "🔴",
+   "🟢",
+   "⚫"
+  ],
+  "answer": "🟢",
+  "explain": "\"green\" là màu xanh lá: 🟢."
+ },
+ {
+  "id": "ta-085",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 2,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🥦",
+  "options": [
+   "red",
+   "white",
+   "green",
+   "brown"
+  ],
+  "answer": "green",
+  "explain": "🥦 is green (màu xanh lá)."
+ },
+ {
+  "id": "ta-086",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "It is green. True or false?",
+  "lang": "en",
+  "image": "🟢",
+  "statement": "It is green.",
+  "answer": true,
+  "explain": "🟢 is green (màu xanh lá)."
+ },
+ {
+  "id": "ta-087",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🔵",
+  "options": [
+   "blue",
+   "white",
+   "red",
+   "black"
+  ],
+  "answer": "blue",
+  "explain": "🔵 is \"blue\" (màu xanh dương)."
+ },
+ {
+  "id": "ta-088",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"blue\"?",
+  "say": "Which one is blue?",
+  "lang": "en",
+  "options": [
+   "🔵",
+   "⚫",
+   "⚪",
+   "🟡"
+  ],
+  "answer": "🔵",
+  "explain": "\"blue\" là màu xanh dương: 🔵."
+ },
+ {
+  "id": "ta-089",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 2,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🐳",
+  "options": [
+   "blue",
+   "green",
+   "red",
+   "purple"
+  ],
+  "answer": "blue",
+  "explain": "🐳 is blue (màu xanh dương)."
+ },
+ {
+  "id": "ta-090",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "It is blue. True or false?",
+  "lang": "en",
+  "image": "🔵",
+  "statement": "It is blue.",
+  "answer": true,
+  "explain": "🔵 is blue (màu xanh dương)."
+ },
+ {
+  "id": "ta-091",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🟣",
+  "options": [
+   "green",
+   "purple",
+   "white",
+   "blue"
+  ],
+  "answer": "purple",
+  "explain": "🟣 is \"purple\" (màu tím)."
+ },
+ {
+  "id": "ta-092",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"purple\"?",
+  "say": "Which one is purple?",
+  "lang": "en",
+  "options": [
+   "⚪",
+   "🟤",
+   "🟣",
+   "⚫"
+  ],
+  "answer": "🟣",
+  "explain": "\"purple\" là màu tím: 🟣."
+ },
+ {
+  "id": "ta-093",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 2,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🍇",
+  "options": [
+   "black",
+   "blue",
+   "green",
+   "purple"
+  ],
+  "answer": "purple",
+  "explain": "🍇 is purple (màu tím)."
+ },
+ {
+  "id": "ta-094",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "It is purple. True or false?",
+  "lang": "en",
+  "image": "🟣",
+  "statement": "It is purple.",
+  "answer": true,
+  "explain": "🟣 is purple (màu tím)."
+ },
+ {
+  "id": "ta-095",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🟤",
+  "options": [
+   "orange",
+   "brown",
+   "green",
+   "purple"
+  ],
+  "answer": "brown",
+  "explain": "🟤 is \"brown\" (màu nâu)."
+ },
+ {
+  "id": "ta-096",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"brown\"?",
+  "say": "Which one is brown?",
+  "lang": "en",
+  "options": [
+   "🟡",
+   "🟣",
+   "🟤",
+   "🟢"
+  ],
+  "answer": "🟤",
+  "explain": "\"brown\" là màu nâu: 🟤."
+ },
+ {
+  "id": "ta-097",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 2,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "🐻",
+  "options": [
+   "brown",
+   "yellow",
+   "black",
+   "orange"
+  ],
+  "answer": "brown",
+  "explain": "🐻 is brown (màu nâu)."
+ },
+ {
+  "id": "ta-098",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "It is brown. True or false?",
+  "lang": "en",
+  "image": "🟤",
+  "statement": "It is brown.",
+  "answer": true,
+  "explain": "🟤 is brown (màu nâu)."
+ },
+ {
+  "id": "ta-099",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What color is it?",
+  "say": "What color is it?",
+  "lang": "en",
+  "image": "⚫",
+  "options": [
+   "black",
+   "orange",
+   "blue",
+   "purple"
+  ],
+  "answer": "black",
+  "explain": "⚫ is \"black\" (màu đen)."
+ },
+ {
+  "id": "ta-100",
+  "subject": "tieng-anh",
+  "topic": "Colors - Màu sắc",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"black\"?",
+  "say": "Which one is black?",
+  "lang": "en",
+  "options": [
+   "⚫",
+   "⚪",
+   "🟠",
+   "🟢"
+  ],
+  "answer": "⚫",
+  "explain": "\"black\" là màu đen: ⚫."
+ },
+ {
+  "id": "ta-101",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🐱",
+  "options": [
+   "giraffe",
+   "sheep",
+   "cat",
+   "fox"
+  ],
+  "answer": "cat",
+  "explain": "🐱 is \"cat\" (con mèo)."
+ },
+ {
+  "id": "ta-102",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"cat\"?",
+  "say": "Which one is cat?",
+  "lang": "en",
+  "options": [
+   "🦁",
+   "🐱",
+   "🦆",
+   "🦓"
+  ],
+  "answer": "🐱",
+  "explain": "\"cat\" là con mèo: 🐱."
+ },
+ {
+  "id": "ta-103",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🐔",
+    "chicken"
+   ],
+   [
+    "🐰",
+    "rabbit"
+   ],
+   [
+    "🐸",
+    "frog"
+   ],
+   [
+    "🐄",
+    "cow"
+   ]
+  ],
+  "explain": "🐔 - chicken, 🐰 - rabbit, 🐸 - frog, 🐄 - cow."
+ },
+ {
+  "id": "ta-104",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a mouse. True or false?",
+  "lang": "en",
+  "image": "🐱",
+  "statement": "This is a mouse.",
+  "answer": false,
+  "explain": "🐱 is \"cat\" (con mèo)."
+ },
+ {
+  "id": "ta-105",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. cat",
+  "lang": "en",
+  "image": "🐱",
+  "text": "c___t",
+  "answer": "a",
+  "accept": [
+   "a",
+   "A"
+  ],
+  "options": [
+   "a",
+   "n",
+   "m",
+   "g"
+  ],
+  "explain": "The word is \"cat\"."
+ },
+ {
+  "id": "ta-106",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🐶",
+  "options": [
+   "elephant",
+   "sheep",
+   "dog",
+   "lion"
+  ],
+  "answer": "dog",
+  "explain": "🐶 is \"dog\" (con chó)."
+ },
+ {
+  "id": "ta-107",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"dog\"?",
+  "say": "Which one is dog?",
+  "lang": "en",
+  "options": [
+   "🐢",
+   "🦁",
+   "🐯",
+   "🐶"
+  ],
+  "answer": "🐶",
+  "explain": "\"dog\" là con chó: 🐶."
+ },
+ {
+  "id": "ta-108",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🦆",
+    "duck"
+   ],
+   [
+    "🐍",
+    "snake"
+   ],
+   [
+    "🐸",
+    "frog"
+   ],
+   [
+    "🐼",
+    "panda"
+   ]
+  ],
+  "explain": "🦆 - duck, 🐍 - snake, 🐸 - frog, 🐼 - panda."
+ },
+ {
+  "id": "ta-109",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a giraffe. True or false?",
+  "lang": "en",
+  "image": "🐶",
+  "statement": "This is a giraffe.",
+  "answer": false,
+  "explain": "🐶 is \"dog\" (con chó)."
+ },
+ {
+  "id": "ta-110",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. dog",
+  "lang": "en",
+  "image": "🐶",
+  "text": "d___g",
+  "answer": "o",
+  "accept": [
+   "o",
+   "O"
+  ],
+  "options": [
+   "o",
+   "p",
+   "d",
+   "c"
+  ],
+  "explain": "The word is \"dog\"."
+ },
+ {
+  "id": "ta-111",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🐦",
+  "options": [
+   "frog",
+   "turtle",
+   "bird",
+   "elephant"
+  ],
+  "answer": "bird",
+  "explain": "🐦 is \"bird\" (con chim)."
+ },
+ {
+  "id": "ta-112",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"bird\"?",
+  "say": "Which one is bird?",
+  "lang": "en",
+  "options": [
+   "🐢",
+   "🐸",
+   "🐦",
+   "🐻"
+  ],
+  "answer": "🐦",
+  "explain": "\"bird\" là con chim: 🐦."
+ },
+ {
+  "id": "ta-113",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🐔",
+    "chicken"
+   ],
+   [
+    "🦓",
+    "zebra"
+   ],
+   [
+    "🐸",
+    "frog"
+   ],
+   [
+    "🐱",
+    "cat"
+   ]
+  ],
+  "explain": "🐔 - chicken, 🦓 - zebra, 🐸 - frog, 🐱 - cat."
+ },
+ {
+  "id": "ta-114",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a bird. True or false?",
+  "lang": "en",
+  "image": "🐦",
+  "statement": "This is a bird.",
+  "answer": true,
+  "explain": "🐦 is \"bird\" (con chim)."
+ },
+ {
+  "id": "ta-115",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. bird",
+  "lang": "en",
+  "image": "🐦",
+  "text": "b___rd",
+  "answer": "i",
+  "accept": [
+   "i",
+   "I"
+  ],
+  "options": [
+   "a",
+   "i",
+   "p",
+   "n"
+  ],
+  "explain": "The word is \"bird\"."
+ },
+ {
+  "id": "ta-116",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🐟",
+  "options": [
+   "tiger",
+   "horse",
+   "bee",
+   "fish"
+  ],
+  "answer": "fish",
+  "explain": "🐟 is \"fish\" (con cá)."
+ },
+ {
+  "id": "ta-117",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"fish\"?",
+  "say": "Which one is fish?",
+  "lang": "en",
+  "options": [
+   "🐟",
+   "🐸",
+   "🐒",
+   "🐍"
+  ],
+  "answer": "🐟",
+  "explain": "\"fish\" là con cá: 🐟."
+ },
+ {
+  "id": "ta-118",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🐘",
+    "elephant"
+   ],
+   [
+    "🦓",
+    "zebra"
+   ],
+   [
+    "🐝",
+    "bee"
+   ],
+   [
+    "🐱",
+    "cat"
+   ]
+  ],
+  "explain": "🐘 - elephant, 🦓 - zebra, 🐝 - bee, 🐱 - cat."
+ },
+ {
+  "id": "ta-119",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a fish. True or false?",
+  "lang": "en",
+  "image": "🐟",
+  "statement": "This is a fish.",
+  "answer": true,
+  "explain": "🐟 is \"fish\" (con cá)."
+ },
+ {
+  "id": "ta-120",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. fish",
+  "lang": "en",
+  "image": "🐟",
+  "text": "fi___h",
+  "answer": "s",
+  "accept": [
+   "s",
+   "S"
+  ],
+  "options": [
+   "c",
+   "s",
+   "k",
+   "d"
+  ],
+  "explain": "The word is \"fish\"."
+ },
+ {
+  "id": "ta-121",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🦆",
+  "options": [
+   "bee",
+   "giraffe",
+   "fish",
+   "duck"
+  ],
+  "answer": "duck",
+  "explain": "🦆 is \"duck\" (con vịt)."
+ },
+ {
+  "id": "ta-122",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"duck\"?",
+  "say": "Which one is duck?",
+  "lang": "en",
+  "options": [
+   "🐷",
+   "🐸",
+   "🦆",
+   "🐢"
+  ],
+  "answer": "🦆",
+  "explain": "\"duck\" là con vịt: 🦆."
+ },
+ {
+  "id": "ta-123",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🐴",
+    "horse"
+   ],
+   [
+    "🐟",
+    "fish"
+   ],
+   [
+    "🐝",
+    "bee"
+   ],
+   [
+    "🐷",
+    "pig"
+   ]
+  ],
+  "explain": "🐴 - horse, 🐟 - fish, 🐝 - bee, 🐷 - pig."
+ },
+ {
+  "id": "ta-124",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a duck. True or false?",
+  "lang": "en",
+  "image": "🦆",
+  "statement": "This is a duck.",
+  "answer": true,
+  "explain": "🦆 is \"duck\" (con vịt)."
+ },
+ {
+  "id": "ta-125",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. duck",
+  "lang": "en",
+  "image": "🦆",
+  "text": "du___k",
+  "answer": "c",
+  "accept": [
+   "c",
+   "C"
+  ],
+  "options": [
+   "c",
+   "g",
+   "o",
+   "k"
+  ],
+  "explain": "The word is \"duck\"."
+ },
+ {
+  "id": "ta-126",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🐄",
+  "options": [
+   "fish",
+   "dog",
+   "cow",
+   "monkey"
+  ],
+  "answer": "cow",
+  "explain": "🐄 is \"cow\" (con bò)."
+ },
+ {
+  "id": "ta-127",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"cow\"?",
+  "say": "Which one is cow?",
+  "lang": "en",
+  "options": [
+   "🐑",
+   "🐯",
+   "🐄",
+   "🐘"
+  ],
+  "answer": "🐄",
+  "explain": "\"cow\" là con bò: 🐄."
+ },
+ {
+  "id": "ta-128",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🐼",
+    "panda"
+   ],
+   [
+    "🐻",
+    "bear"
+   ],
+   [
+    "🐝",
+    "bee"
+   ],
+   [
+    "🐄",
+    "cow"
+   ]
+  ],
+  "explain": "🐼 - panda, 🐻 - bear, 🐝 - bee, 🐄 - cow."
+ },
+ {
+  "id": "ta-129",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a cow. True or false?",
+  "lang": "en",
+  "image": "🐄",
+  "statement": "This is a cow.",
+  "answer": true,
+  "explain": "🐄 is \"cow\" (con bò)."
+ },
+ {
+  "id": "ta-130",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. cow",
+  "lang": "en",
+  "image": "🐄",
+  "text": "c___w",
+  "answer": "o",
+  "accept": [
+   "o",
+   "O"
+  ],
+  "options": [
+   "i",
+   "o",
+   "b",
+   "u"
+  ],
+  "explain": "The word is \"cow\"."
+ },
+ {
+  "id": "ta-131",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🐷",
+  "options": [
+   "elephant",
+   "frog",
+   "mouse",
+   "pig"
+  ],
+  "answer": "pig",
+  "explain": "🐷 is \"pig\" (con lợn)."
+ },
+ {
+  "id": "ta-132",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"pig\"?",
+  "say": "Which one is pig?",
+  "lang": "en",
+  "options": [
+   "🐱",
+   "🐸",
+   "🐷",
+   "🐍"
+  ],
+  "answer": "🐷",
+  "explain": "\"pig\" là con lợn: 🐷."
+ },
+ {
+  "id": "ta-133",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🐭",
+    "mouse"
+   ],
+   [
+    "🐘",
+    "elephant"
+   ],
+   [
+    "🐻",
+    "bear"
+   ],
+   [
+    "🦆",
+    "duck"
+   ]
+  ],
+  "explain": "🐭 - mouse, 🐘 - elephant, 🐻 - bear, 🦆 - duck."
+ },
+ {
+  "id": "ta-134",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a pig. True or false?",
+  "lang": "en",
+  "image": "🐷",
+  "statement": "This is a pig.",
+  "answer": true,
+  "explain": "🐷 is \"pig\" (con lợn)."
+ },
+ {
+  "id": "ta-135",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. pig",
+  "lang": "en",
+  "image": "🐷",
+  "text": "p___g",
+  "answer": "i",
+  "accept": [
+   "i",
+   "I"
+  ],
+  "options": [
+   "u",
+   "e",
+   "i",
+   "d"
+  ],
+  "explain": "The word is \"pig\"."
+ },
+ {
+  "id": "ta-136",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🐴",
+  "options": [
+   "pig",
+   "cat",
+   "horse",
+   "bird"
+  ],
+  "answer": "horse",
+  "explain": "🐴 is \"horse\" (con ngựa)."
+ },
+ {
+  "id": "ta-137",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"horse\"?",
+  "say": "Which one is horse?",
+  "lang": "en",
+  "options": [
+   "🐴",
+   "🐒",
+   "🦁",
+   "🐔"
+  ],
+  "answer": "🐴",
+  "explain": "\"horse\" là con ngựa: 🐴."
+ },
+ {
+  "id": "ta-138",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🐑",
+    "sheep"
+   ],
+   [
+    "🐢",
+    "turtle"
+   ],
+   [
+    "🐸",
+    "frog"
+   ],
+   [
+    "🐶",
+    "dog"
+   ]
+  ],
+  "explain": "🐑 - sheep, 🐢 - turtle, 🐸 - frog, 🐶 - dog."
+ },
+ {
+  "id": "ta-139",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a chicken. True or false?",
+  "lang": "en",
+  "image": "🐴",
+  "statement": "This is a chicken.",
+  "answer": false,
+  "explain": "🐴 is \"horse\" (con ngựa)."
+ },
+ {
+  "id": "ta-140",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. horse",
+  "lang": "en",
+  "image": "🐴",
+  "text": "ho___se",
+  "answer": "r",
+  "accept": [
+   "r",
+   "R"
+  ],
+  "options": [
+   "r",
+   "a",
+   "b",
+   "d"
+  ],
+  "explain": "The word is \"horse\"."
+ },
+ {
+  "id": "ta-141",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🐑",
+  "options": [
+   "snake",
+   "fish",
+   "dog",
+   "sheep"
+  ],
+  "answer": "sheep",
+  "explain": "🐑 is \"sheep\" (con cừu)."
+ },
+ {
+  "id": "ta-142",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"sheep\"?",
+  "say": "Which one is sheep?",
+  "lang": "en",
+  "options": [
+   "🦓",
+   "🐑",
+   "🦒",
+   "🐸"
+  ],
+  "answer": "🐑",
+  "explain": "\"sheep\" là con cừu: 🐑."
+ },
+ {
+  "id": "ta-143",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🐢",
+    "turtle"
+   ],
+   [
+    "🐯",
+    "tiger"
+   ],
+   [
+    "🐒",
+    "monkey"
+   ],
+   [
+    "🦓",
+    "zebra"
+   ]
+  ],
+  "explain": "🐢 - turtle, 🐯 - tiger, 🐒 - monkey, 🦓 - zebra."
+ },
+ {
+  "id": "ta-144",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a fish. True or false?",
+  "lang": "en",
+  "image": "🐑",
+  "statement": "This is a fish.",
+  "answer": false,
+  "explain": "🐑 is \"sheep\" (con cừu)."
+ },
+ {
+  "id": "ta-145",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. sheep",
+  "lang": "en",
+  "image": "🐑",
+  "text": "sh___ep",
+  "answer": "e",
+  "accept": [
+   "e",
+   "E"
+  ],
+  "options": [
+   "c",
+   "u",
+   "g",
+   "e"
+  ],
+  "explain": "The word is \"sheep\"."
+ },
+ {
+  "id": "ta-146",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🐰",
+  "options": [
+   "frog",
+   "cow",
+   "tiger",
+   "rabbit"
+  ],
+  "answer": "rabbit",
+  "explain": "🐰 is \"rabbit\" (con thỏ)."
+ },
+ {
+  "id": "ta-147",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"rabbit\"?",
+  "say": "Which one is rabbit?",
+  "lang": "en",
+  "options": [
+   "🐰",
+   "🐘",
+   "🐷",
+   "🐝"
+  ],
+  "answer": "🐰",
+  "explain": "\"rabbit\" là con thỏ: 🐰."
+ },
+ {
+  "id": "ta-148",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🐻",
+    "bear"
+   ],
+   [
+    "🐑",
+    "sheep"
+   ],
+   [
+    "🐘",
+    "elephant"
+   ],
+   [
+    "🐷",
+    "pig"
+   ]
+  ],
+  "explain": "🐻 - bear, 🐑 - sheep, 🐘 - elephant, 🐷 - pig."
+ },
+ {
+  "id": "ta-149",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a rabbit. True or false?",
+  "lang": "en",
+  "image": "🐰",
+  "statement": "This is a rabbit.",
+  "answer": true,
+  "explain": "🐰 is \"rabbit\" (con thỏ)."
+ },
+ {
+  "id": "ta-150",
+  "subject": "tieng-anh",
+  "topic": "Animals - Con vật",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. rabbit",
+  "lang": "en",
+  "image": "🐰",
+  "text": "rabb___t",
+  "answer": "i",
+  "accept": [
+   "i",
+   "I"
+  ],
+  "options": [
+   "o",
+   "k",
+   "i",
+   "t"
+  ],
+  "explain": "The word is \"rabbit\"."
+ },
+ {
+  "id": "ta-151",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🍎",
+  "options": [
+   "cherry",
+   "grapes",
+   "lemon",
+   "apple"
+  ],
+  "answer": "apple",
+  "explain": "🍎 is \"apple\" (quả táo)."
+ },
+ {
+  "id": "ta-152",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"apple\"?",
+  "say": "Which one is apple?",
+  "lang": "en",
+  "options": [
+   "🍎",
+   "🍌",
+   "🥛",
+   "🍍"
+  ],
+  "answer": "🍎",
+  "explain": "\"apple\" là quả táo: 🍎."
+ },
+ {
+  "id": "ta-153",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🍉",
+    "watermelon"
+   ],
+   [
+    "🍞",
+    "bread"
+   ],
+   [
+    "🍑",
+    "peach"
+   ],
+   [
+    "🍐",
+    "pear"
+   ]
+  ],
+  "explain": "🍉 - watermelon, 🍞 - bread, 🍑 - peach, 🍐 - pear."
+ },
+ {
+  "id": "ta-154",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is an apple. True or false?",
+  "lang": "en",
+  "image": "🍎",
+  "statement": "This is an apple.",
+  "answer": true,
+  "explain": "🍎 is \"apple\" (quả táo)."
+ },
+ {
+  "id": "ta-155",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. apple",
+  "lang": "en",
+  "image": "🍎",
+  "text": "ap___le",
+  "answer": "p",
+  "accept": [
+   "p",
+   "P"
+  ],
+  "options": [
+   "t",
+   "d",
+   "p",
+   "o"
+  ],
+  "explain": "The word is \"apple\"."
+ },
+ {
+  "id": "ta-156",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🍌",
+  "options": [
+   "strawberry",
+   "grapes",
+   "banana",
+   "lemon"
+  ],
+  "answer": "banana",
+  "explain": "🍌 is \"banana\" (quả chuối)."
+ },
+ {
+  "id": "ta-157",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"banana\"?",
+  "say": "Which one is banana?",
+  "lang": "en",
+  "options": [
+   "🍌",
+   "🥭",
+   "🍇",
+   "🍑"
+  ],
+  "answer": "🍌",
+  "explain": "\"banana\" là quả chuối: 🍌."
+ },
+ {
+  "id": "ta-158",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🍇",
+    "grapes"
+   ],
+   [
+    "🥚",
+    "egg"
+   ],
+   [
+    "🍎",
+    "apple"
+   ],
+   [
+    "🍞",
+    "bread"
+   ]
+  ],
+  "explain": "🍇 - grapes, 🥚 - egg, 🍎 - apple, 🍞 - bread."
+ },
+ {
+  "id": "ta-159",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is an orange. True or false?",
+  "lang": "en",
+  "image": "🍌",
+  "statement": "This is an orange.",
+  "answer": false,
+  "explain": "🍌 is \"banana\" (quả chuối)."
+ },
+ {
+  "id": "ta-160",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. banana",
+  "lang": "en",
+  "image": "🍌",
+  "text": "bana___a",
+  "answer": "n",
+  "accept": [
+   "n",
+   "N"
+  ],
+  "options": [
+   "n",
+   "o",
+   "e",
+   "u"
+  ],
+  "explain": "The word is \"banana\"."
+ },
+ {
+  "id": "ta-161",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🍊",
+  "options": [
+   "bread",
+   "watermelon",
+   "orange",
+   "cherry"
+  ],
+  "answer": "orange",
+  "explain": "🍊 is \"orange\" (quả cam)."
+ },
+ {
+  "id": "ta-162",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"orange\"?",
+  "say": "Which one is orange?",
+  "lang": "en",
+  "options": [
+   "🥭",
+   "🍊",
+   "🍞",
+   "🍌"
+  ],
+  "answer": "🍊",
+  "explain": "\"orange\" là quả cam: 🍊."
+ },
+ {
+  "id": "ta-163",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🍎",
+    "apple"
+   ],
+   [
+    "🍐",
+    "pear"
+   ],
+   [
+    "🥭",
+    "mango"
+   ],
+   [
+    "🍓",
+    "strawberry"
+   ]
+  ],
+  "explain": "🍎 - apple, 🍐 - pear, 🥭 - mango, 🍓 - strawberry."
+ },
+ {
+  "id": "ta-164",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is an orange. True or false?",
+  "lang": "en",
+  "image": "🍊",
+  "statement": "This is an orange.",
+  "answer": true,
+  "explain": "🍊 is \"orange\" (quả cam)."
+ },
+ {
+  "id": "ta-165",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. orange",
+  "lang": "en",
+  "image": "🍊",
+  "text": "o___ange",
+  "answer": "r",
+  "accept": [
+   "r",
+   "R"
+  ],
+  "options": [
+   "g",
+   "r",
+   "u",
+   "a"
+  ],
+  "explain": "The word is \"orange\"."
+ },
+ {
+  "id": "ta-166",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🍇",
+  "options": [
+   "bread",
+   "grapes",
+   "pear",
+   "banana"
+  ],
+  "answer": "grapes",
+  "explain": "🍇 is \"grapes\" (quả nho)."
+ },
+ {
+  "id": "ta-167",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"grapes\"?",
+  "say": "Which one is grapes?",
+  "lang": "en",
+  "options": [
+   "🥚",
+   "🍰",
+   "🍇",
+   "🥛"
+  ],
+  "answer": "🍇",
+  "explain": "\"grapes\" là quả nho: 🍇."
+ },
+ {
+  "id": "ta-168",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🍇",
+    "grapes"
+   ],
+   [
+    "🥛",
+    "milk"
+   ],
+   [
+    "🍋",
+    "lemon"
+   ],
+   [
+    "🍎",
+    "apple"
+   ]
+  ],
+  "explain": "🍇 - grapes, 🥛 - milk, 🍋 - lemon, 🍎 - apple."
+ },
+ {
+  "id": "ta-169",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "These are grapes. True or false?",
+  "lang": "en",
+  "image": "🍇",
+  "statement": "These are grapes.",
+  "answer": true,
+  "explain": "🍇 is \"grapes\" (quả nho)."
+ },
+ {
+  "id": "ta-170",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. grapes",
+  "lang": "en",
+  "image": "🍇",
+  "text": "gra___es",
+  "answer": "p",
+  "accept": [
+   "p",
+   "P"
+  ],
+  "options": [
+   "d",
+   "p",
+   "e",
+   "o"
+  ],
+  "explain": "The word is \"grapes\"."
+ },
+ {
+  "id": "ta-171",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🍉",
+  "options": [
+   "watermelon",
+   "pineapple",
+   "apple",
+   "banana"
+  ],
+  "answer": "watermelon",
+  "explain": "🍉 is \"watermelon\" (dưa hấu)."
+ },
+ {
+  "id": "ta-172",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"watermelon\"?",
+  "say": "Which one is watermelon?",
+  "lang": "en",
+  "options": [
+   "🍉",
+   "🍐",
+   "🥭",
+   "🍋"
+  ],
+  "answer": "🍉",
+  "explain": "\"watermelon\" là dưa hấu: 🍉."
+ },
+ {
+  "id": "ta-173",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🍌",
+    "banana"
+   ],
+   [
+    "🍐",
+    "pear"
+   ],
+   [
+    "🍞",
+    "bread"
+   ],
+   [
+    "🍍",
+    "pineapple"
+   ]
+  ],
+  "explain": "🍌 - banana, 🍐 - pear, 🍞 - bread, 🍍 - pineapple."
+ },
+ {
+  "id": "ta-174",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a strawberry. True or false?",
+  "lang": "en",
+  "image": "🍉",
+  "statement": "This is a strawberry.",
+  "answer": false,
+  "explain": "🍉 is \"watermelon\" (dưa hấu)."
+ },
+ {
+  "id": "ta-175",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. watermelon",
+  "lang": "en",
+  "image": "🍉",
+  "text": "wa___ermelon",
+  "answer": "t",
+  "accept": [
+   "t",
+   "T"
+  ],
+  "options": [
+   "t",
+   "n",
+   "i",
+   "b"
+  ],
+  "explain": "The word is \"watermelon\"."
+ },
+ {
+  "id": "ta-176",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🍓",
+  "options": [
+   "grapes",
+   "cake",
+   "milk",
+   "strawberry"
+  ],
+  "answer": "strawberry",
+  "explain": "🍓 is \"strawberry\" (dâu tây)."
+ },
+ {
+  "id": "ta-177",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"strawberry\"?",
+  "say": "Which one is strawberry?",
+  "lang": "en",
+  "options": [
+   "🍓",
+   "🍌",
+   "🥭",
+   "🍐"
+  ],
+  "answer": "🍓",
+  "explain": "\"strawberry\" là dâu tây: 🍓."
+ },
+ {
+  "id": "ta-178",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🍉",
+    "watermelon"
+   ],
+   [
+    "🍰",
+    "cake"
+   ],
+   [
+    "🥭",
+    "mango"
+   ],
+   [
+    "🍒",
+    "cherry"
+   ]
+  ],
+  "explain": "🍉 - watermelon, 🍰 - cake, 🥭 - mango, 🍒 - cherry."
+ },
+ {
+  "id": "ta-179",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a strawberry. True or false?",
+  "lang": "en",
+  "image": "🍓",
+  "statement": "This is a strawberry.",
+  "answer": true,
+  "explain": "🍓 is \"strawberry\" (dâu tây)."
+ },
+ {
+  "id": "ta-180",
+  "subject": "tieng-anh",
+  "topic": "Food - Đồ ăn",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. strawberry",
+  "lang": "en",
+  "image": "🍓",
+  "text": "strawb___rry",
+  "answer": "e",
+  "accept": [
+   "e",
+   "E"
+  ],
+  "options": [
+   "e",
+   "g",
+   "u",
+   "k"
+  ],
+  "explain": "The word is \"strawberry\"."
+ },
+ {
+  "id": "ta-181",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "🖊️",
+  "options": [
+   "pen",
+   "kite",
+   "ruler",
+   "pencil"
+  ],
+  "answer": "pen",
+  "explain": "🖊️ is \"pen\" (bút mực)."
+ },
+ {
+  "id": "ta-182",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"pen\"?",
+  "say": "Which one is pen?",
+  "lang": "en",
+  "options": [
+   "🪑",
+   "🕐",
+   "🖊️",
+   "📏"
+  ],
+  "answer": "🖊️",
+  "explain": "\"pen\" là bút mực: 🖊️."
+ },
+ {
+  "id": "ta-183",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🖍️",
+    "crayon"
+   ],
+   [
+    "📖",
+    "book"
+   ],
+   [
+    "🖊️",
+    "pen"
+   ],
+   [
+    "🎒",
+    "bag"
+   ]
+  ],
+  "explain": "🖍️ - crayon, 📖 - book, 🖊️ - pen, 🎒 - bag."
+ },
+ {
+  "id": "ta-184",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a pen. True or false?",
+  "lang": "en",
+  "image": "🖊️",
+  "statement": "This is a pen.",
+  "answer": true,
+  "explain": "🖊️ is \"pen\" (bút mực)."
+ },
+ {
+  "id": "ta-185",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. pen",
+  "lang": "en",
+  "image": "🖊️",
+  "text": "p___n",
+  "answer": "e",
+  "accept": [
+   "e",
+   "E"
+  ],
+  "options": [
+   "k",
+   "g",
+   "i",
+   "e"
+  ],
+  "explain": "The word is \"pen\"."
+ },
+ {
+  "id": "ta-186",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "✏️",
+  "options": [
+   "crayon",
+   "pencil",
+   "chair",
+   "ruler"
+  ],
+  "answer": "pencil",
+  "explain": "✏️ is \"pencil\" (bút chì)."
+ },
+ {
+  "id": "ta-187",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"pencil\"?",
+  "say": "Which one is pencil?",
+  "lang": "en",
+  "options": [
+   "🪑",
+   "🖍️",
+   "✏️",
+   "✂️"
+  ],
+  "answer": "✏️",
+  "explain": "\"pencil\" là bút chì: ✏️."
+ },
+ {
+  "id": "ta-188",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "📖",
+    "book"
+   ],
+   [
+    "🖊️",
+    "pen"
+   ],
+   [
+    "🪑",
+    "chair"
+   ],
+   [
+    "⚽",
+    "ball"
+   ]
+  ],
+  "explain": "📖 - book, 🖊️ - pen, 🪑 - chair, ⚽ - ball."
+ },
+ {
+  "id": "ta-189",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a clock. True or false?",
+  "lang": "en",
+  "image": "✏️",
+  "statement": "This is a clock.",
+  "answer": false,
+  "explain": "✏️ is \"pencil\" (bút chì)."
+ },
+ {
+  "id": "ta-190",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. pencil",
+  "lang": "en",
+  "image": "✏️",
+  "text": "pe___cil",
+  "answer": "n",
+  "accept": [
+   "n",
+   "N"
+  ],
+  "options": [
+   "o",
+   "p",
+   "n",
+   "c"
+  ],
+  "explain": "The word is \"pencil\"."
+ },
+ {
+  "id": "ta-191",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "📖",
+  "options": [
+   "chair",
+   "notebook",
+   "ball",
+   "book"
+  ],
+  "answer": "book",
+  "explain": "📖 is \"book\" (quyển sách)."
+ },
+ {
+  "id": "ta-192",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"book\"?",
+  "say": "Which one is book?",
+  "lang": "en",
+  "options": [
+   "📖",
+   "🎒",
+   "🖊️",
+   "✏️"
+  ],
+  "answer": "📖",
+  "explain": "\"book\" là quyển sách: 📖."
+ },
+ {
+  "id": "ta-193",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🕐",
+    "clock"
+   ],
+   [
+    "📒",
+    "notebook"
+   ],
+   [
+    "🖊️",
+    "pen"
+   ],
+   [
+    "📖",
+    "book"
+   ]
+  ],
+  "explain": "🕐 - clock, 📒 - notebook, 🖊️ - pen, 📖 - book."
+ },
+ {
+  "id": "ta-194",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a ball. True or false?",
+  "lang": "en",
+  "image": "📖",
+  "statement": "This is a ball.",
+  "answer": false,
+  "explain": "📖 is \"book\" (quyển sách)."
+ },
+ {
+  "id": "ta-195",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. book",
+  "lang": "en",
+  "image": "📖",
+  "text": "bo___k",
+  "answer": "o",
+  "accept": [
+   "o",
+   "O"
+  ],
+  "options": [
+   "e",
+   "o",
+   "m",
+   "a"
+  ],
+  "explain": "The word is \"book\"."
+ },
+ {
+  "id": "ta-196",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "📏",
+  "options": [
+   "ruler",
+   "clock",
+   "scissors",
+   "ball"
+  ],
+  "answer": "ruler",
+  "explain": "📏 is \"ruler\" (thước kẻ)."
+ },
+ {
+  "id": "ta-197",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"ruler\"?",
+  "say": "Which one is ruler?",
+  "lang": "en",
+  "options": [
+   "✂️",
+   "🎒",
+   "📒",
+   "📏"
+  ],
+  "answer": "📏",
+  "explain": "\"ruler\" là thước kẻ: 📏."
+ },
+ {
+  "id": "ta-198",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "✏️",
+    "pencil"
+   ],
+   [
+    "🖍️",
+    "crayon"
+   ],
+   [
+    "✂️",
+    "scissors"
+   ],
+   [
+    "🪑",
+    "chair"
+   ]
+  ],
+  "explain": "✏️ - pencil, 🖍️ - crayon, ✂️ - scissors, 🪑 - chair."
+ },
+ {
+  "id": "ta-199",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a kite. True or false?",
+  "lang": "en",
+  "image": "📏",
+  "statement": "This is a kite.",
+  "answer": false,
+  "explain": "📏 is \"ruler\" (thước kẻ)."
+ },
+ {
+  "id": "ta-200",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. ruler",
+  "lang": "en",
+  "image": "📏",
+  "text": "rul___r",
+  "answer": "e",
+  "accept": [
+   "e",
+   "E"
+  ],
+  "options": [
+   "k",
+   "b",
+   "g",
+   "e"
+  ],
+  "explain": "The word is \"ruler\"."
+ },
+ {
+  "id": "ta-201",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "✂️",
+  "options": [
+   "scissors",
+   "book",
+   "ball",
+   "crayon"
+  ],
+  "answer": "scissors",
+  "explain": "✂️ is \"scissors\" (cái kéo)."
+ },
+ {
+  "id": "ta-202",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"scissors\"?",
+  "say": "Which one is scissors?",
+  "lang": "en",
+  "options": [
+   "✂️",
+   "🖍️",
+   "🕐",
+   "🖊️"
+  ],
+  "answer": "✂️",
+  "explain": "\"scissors\" là cái kéo: ✂️."
+ },
+ {
+  "id": "ta-203",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🪁",
+    "kite"
+   ],
+   [
+    "✂️",
+    "scissors"
+   ],
+   [
+    "✏️",
+    "pencil"
+   ],
+   [
+    "🎒",
+    "bag"
+   ]
+  ],
+  "explain": "🪁 - kite, ✂️ - scissors, ✏️ - pencil, 🎒 - bag."
+ },
+ {
+  "id": "ta-204",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "These are scissors. True or false?",
+  "lang": "en",
+  "image": "✂️",
+  "statement": "These are scissors.",
+  "answer": true,
+  "explain": "✂️ is \"scissors\" (cái kéo)."
+ },
+ {
+  "id": "ta-205",
+  "subject": "tieng-anh",
+  "topic": "School things - Đồ dùng",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. scissors",
+  "lang": "en",
+  "image": "✂️",
+  "text": "scisso___s",
+  "answer": "r",
+  "accept": [
+   "r",
+   "R"
+  ],
+  "options": [
+   "u",
+   "r",
+   "e",
+   "s"
+  ],
+  "explain": "The word is \"scissors\"."
+ },
+ {
+  "id": "ta-206",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "👩",
+  "options": [
+   "sister",
+   "baby",
+   "mother",
+   "father"
+  ],
+  "answer": "mother",
+  "explain": "👩 is \"mother\" (mẹ)."
+ },
+ {
+  "id": "ta-207",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"mother\"?",
+  "say": "Which one is mother?",
+  "lang": "en",
+  "options": [
+   "👩",
+   "👨",
+   "👴",
+   "👧"
+  ],
+  "answer": "👩",
+  "explain": "\"mother\" là mẹ: 👩."
+ },
+ {
+  "id": "ta-208",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "👴",
+    "grandfather"
+   ],
+   [
+    "👵",
+    "grandmother"
+   ],
+   [
+    "👨",
+    "father"
+   ],
+   [
+    "👧",
+    "sister"
+   ]
+  ],
+  "explain": "👴 - grandfather, 👵 - grandmother, 👨 - father, 👧 - sister."
+ },
+ {
+  "id": "ta-209",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a mother. True or false?",
+  "lang": "en",
+  "image": "👩",
+  "statement": "This is a mother.",
+  "answer": true,
+  "explain": "👩 is \"mother\" (mẹ)."
+ },
+ {
+  "id": "ta-210",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. mother",
+  "lang": "en",
+  "image": "👩",
+  "text": "mo___her",
+  "answer": "t",
+  "accept": [
+   "t",
+   "T"
+  ],
+  "options": [
+   "k",
+   "m",
+   "t",
+   "a"
+  ],
+  "explain": "The word is \"mother\"."
+ },
+ {
+  "id": "ta-211",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "👨",
+  "options": [
+   "sister",
+   "mother",
+   "father",
+   "grandmother"
+  ],
+  "answer": "father",
+  "explain": "👨 is \"father\" (bố)."
+ },
+ {
+  "id": "ta-212",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"father\"?",
+  "say": "Which one is father?",
+  "lang": "en",
+  "options": [
+   "👦",
+   "👨",
+   "👧",
+   "👶"
+  ],
+  "answer": "👨",
+  "explain": "\"father\" là bố: 👨."
+ },
+ {
+  "id": "ta-213",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "👴",
+    "grandfather"
+   ],
+   [
+    "👵",
+    "grandmother"
+   ],
+   [
+    "👦",
+    "brother"
+   ],
+   [
+    "👪",
+    "family"
+   ]
+  ],
+  "explain": "👴 - grandfather, 👵 - grandmother, 👦 - brother, 👪 - family."
+ },
+ {
+  "id": "ta-214",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a father. True or false?",
+  "lang": "en",
+  "image": "👨",
+  "statement": "This is a father.",
+  "answer": true,
+  "explain": "👨 is \"father\" (bố)."
+ },
+ {
+  "id": "ta-215",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. father",
+  "lang": "en",
+  "image": "👨",
+  "text": "fat___er",
+  "answer": "h",
+  "accept": [
+   "h",
+   "H"
+  ],
+  "options": [
+   "h",
+   "m",
+   "u",
+   "p"
+  ],
+  "explain": "The word is \"father\"."
+ },
+ {
+  "id": "ta-216",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "👶",
+  "options": [
+   "baby",
+   "grandmother",
+   "brother",
+   "grandfather"
+  ],
+  "answer": "baby",
+  "explain": "👶 is \"baby\" (em bé)."
+ },
+ {
+  "id": "ta-217",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"baby\"?",
+  "say": "Which one is baby?",
+  "lang": "en",
+  "options": [
+   "👩",
+   "👶",
+   "👨",
+   "👧"
+  ],
+  "answer": "👶",
+  "explain": "\"baby\" là em bé: 👶."
+ },
+ {
+  "id": "ta-218",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "👧",
+    "sister"
+   ],
+   [
+    "👦",
+    "brother"
+   ],
+   [
+    "👪",
+    "family"
+   ],
+   [
+    "👩",
+    "mother"
+   ]
+  ],
+  "explain": "👧 - sister, 👦 - brother, 👪 - family, 👩 - mother."
+ },
+ {
+  "id": "ta-219",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a sister. True or false?",
+  "lang": "en",
+  "image": "👶",
+  "statement": "This is a sister.",
+  "answer": false,
+  "explain": "👶 is \"baby\" (em bé)."
+ },
+ {
+  "id": "ta-220",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. baby",
+  "lang": "en",
+  "image": "👶",
+  "text": "ba___y",
+  "answer": "b",
+  "accept": [
+   "b",
+   "B"
+  ],
+  "options": [
+   "k",
+   "t",
+   "p",
+   "b"
+  ],
+  "explain": "The word is \"baby\"."
+ },
+ {
+  "id": "ta-221",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "👵",
+  "options": [
+   "baby",
+   "grandfather",
+   "brother",
+   "grandmother"
+  ],
+  "answer": "grandmother",
+  "explain": "👵 is \"grandmother\" (bà)."
+ },
+ {
+  "id": "ta-222",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"grandmother\"?",
+  "say": "Which one is grandmother?",
+  "lang": "en",
+  "options": [
+   "👨",
+   "👵",
+   "👶",
+   "👪"
+  ],
+  "answer": "👵",
+  "explain": "\"grandmother\" là bà: 👵."
+ },
+ {
+  "id": "ta-223",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "👴",
+    "grandfather"
+   ],
+   [
+    "👧",
+    "sister"
+   ],
+   [
+    "👩",
+    "mother"
+   ],
+   [
+    "👨",
+    "father"
+   ]
+  ],
+  "explain": "👴 - grandfather, 👧 - sister, 👩 - mother, 👨 - father."
+ },
+ {
+  "id": "ta-224",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a grandmother. True or false?",
+  "lang": "en",
+  "image": "👵",
+  "statement": "This is a grandmother.",
+  "answer": true,
+  "explain": "👵 is \"grandmother\" (bà)."
+ },
+ {
+  "id": "ta-225",
+  "subject": "tieng-anh",
+  "topic": "Family - Gia đình",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. grandmother",
+  "lang": "en",
+  "image": "👵",
+  "text": "grand___other",
+  "answer": "m",
+  "accept": [
+   "m",
+   "M"
+  ],
+  "options": [
+   "b",
+   "g",
+   "m",
+   "k"
+  ],
+  "explain": "The word is \"grandmother\"."
+ },
+ {
+  "id": "ta-226",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "👁️",
+  "options": [
+   "mouth",
+   "foot",
+   "leg",
+   "eye"
+  ],
+  "answer": "eye",
+  "explain": "👁️ is \"eye\" (mắt)."
+ },
+ {
+  "id": "ta-227",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"eye\"?",
+  "say": "Which one is eye?",
+  "lang": "en",
+  "options": [
+   "👂",
+   "👃",
+   "👁️",
+   "🦶"
+  ],
+  "answer": "👁️",
+  "explain": "\"eye\" là mắt: 👁️."
+ },
+ {
+  "id": "ta-228",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "👄",
+    "mouth"
+   ],
+   [
+    "🦶",
+    "foot"
+   ],
+   [
+    "👂",
+    "ear"
+   ],
+   [
+    "✋",
+    "hand"
+   ]
+  ],
+  "explain": "👄 - mouth, 🦶 - foot, 👂 - ear, ✋ - hand."
+ },
+ {
+  "id": "ta-229",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a nose. True or false?",
+  "lang": "en",
+  "image": "👁️",
+  "statement": "This is a nose.",
+  "answer": false,
+  "explain": "👁️ is \"eye\" (mắt)."
+ },
+ {
+  "id": "ta-230",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. eye",
+  "lang": "en",
+  "image": "👁️",
+  "text": "e___e",
+  "answer": "y",
+  "accept": [
+   "y",
+   "Y"
+  ],
+  "options": [
+   "y",
+   "s",
+   "n",
+   "r"
+  ],
+  "explain": "The word is \"eye\"."
+ },
+ {
+  "id": "ta-231",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "👂",
+  "options": [
+   "leg",
+   "nose",
+   "hand",
+   "ear"
+  ],
+  "answer": "ear",
+  "explain": "👂 is \"ear\" (tai)."
+ },
+ {
+  "id": "ta-232",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"ear\"?",
+  "say": "Which one is ear?",
+  "lang": "en",
+  "options": [
+   "🦵",
+   "👄",
+   "👂",
+   "👃"
+  ],
+  "answer": "👂",
+  "explain": "\"ear\" là tai: 👂."
+ },
+ {
+  "id": "ta-233",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "👁️",
+    "eye"
+   ],
+   [
+    "🦵",
+    "leg"
+   ],
+   [
+    "👄",
+    "mouth"
+   ],
+   [
+    "👃",
+    "nose"
+   ]
+  ],
+  "explain": "👁️ - eye, 🦵 - leg, 👄 - mouth, 👃 - nose."
+ },
+ {
+  "id": "ta-234",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a leg. True or false?",
+  "lang": "en",
+  "image": "👂",
+  "statement": "This is a leg.",
+  "answer": false,
+  "explain": "👂 is \"ear\" (tai)."
+ },
+ {
+  "id": "ta-235",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. ear",
+  "lang": "en",
+  "image": "👂",
+  "text": "e___r",
+  "answer": "a",
+  "accept": [
+   "a",
+   "A"
+  ],
+  "options": [
+   "l",
+   "a",
+   "t",
+   "m"
+  ],
+  "explain": "The word is \"ear\"."
+ },
+ {
+  "id": "ta-236",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "👃",
+  "options": [
+   "mouth",
+   "nose",
+   "leg",
+   "foot"
+  ],
+  "answer": "nose",
+  "explain": "👃 is \"nose\" (mũi)."
+ },
+ {
+  "id": "ta-237",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"nose\"?",
+  "say": "Which one is nose?",
+  "lang": "en",
+  "options": [
+   "👃",
+   "🦶",
+   "🦵",
+   "👄"
+  ],
+  "answer": "👃",
+  "explain": "\"nose\" là mũi: 👃."
+ },
+ {
+  "id": "ta-238",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🦵",
+    "leg"
+   ],
+   [
+    "👄",
+    "mouth"
+   ],
+   [
+    "✋",
+    "hand"
+   ],
+   [
+    "👂",
+    "ear"
+   ]
+  ],
+  "explain": "🦵 - leg, 👄 - mouth, ✋ - hand, 👂 - ear."
+ },
+ {
+  "id": "ta-239",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is an ear. True or false?",
+  "lang": "en",
+  "image": "👃",
+  "statement": "This is an ear.",
+  "answer": false,
+  "explain": "👃 is \"nose\" (mũi)."
+ },
+ {
+  "id": "ta-240",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. nose",
+  "lang": "en",
+  "image": "👃",
+  "text": "no___e",
+  "answer": "s",
+  "accept": [
+   "s",
+   "S"
+  ],
+  "options": [
+   "t",
+   "u",
+   "s",
+   "a"
+  ],
+  "explain": "The word is \"nose\"."
+ },
+ {
+  "id": "ta-241",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "👄",
+  "options": [
+   "eye",
+   "ear",
+   "tooth",
+   "mouth"
+  ],
+  "answer": "mouth",
+  "explain": "👄 is \"mouth\" (miệng)."
+ },
+ {
+  "id": "ta-242",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"mouth\"?",
+  "say": "Which one is mouth?",
+  "lang": "en",
+  "options": [
+   "🦷",
+   "👄",
+   "🦵",
+   "👁️"
+  ],
+  "answer": "👄",
+  "explain": "\"mouth\" là miệng: 👄."
+ },
+ {
+  "id": "ta-243",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "✋",
+    "hand"
+   ],
+   [
+    "🦶",
+    "foot"
+   ],
+   [
+    "👂",
+    "ear"
+   ],
+   [
+    "🦵",
+    "leg"
+   ]
+  ],
+  "explain": "✋ - hand, 🦶 - foot, 👂 - ear, 🦵 - leg."
+ },
+ {
+  "id": "ta-244",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a leg. True or false?",
+  "lang": "en",
+  "image": "👄",
+  "statement": "This is a leg.",
+  "answer": false,
+  "explain": "👄 is \"mouth\" (miệng)."
+ },
+ {
+  "id": "ta-245",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. mouth",
+  "lang": "en",
+  "image": "👄",
+  "text": "mo___th",
+  "answer": "u",
+  "accept": [
+   "u",
+   "U"
+  ],
+  "options": [
+   "u",
+   "d",
+   "o",
+   "m"
+  ],
+  "explain": "The word is \"mouth\"."
+ },
+ {
+  "id": "ta-246",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "choice",
+  "prompt": "What is it?",
+  "say": "What is it?",
+  "lang": "en",
+  "image": "✋",
+  "options": [
+   "leg",
+   "eye",
+   "hand",
+   "tooth"
+  ],
+  "answer": "hand",
+  "explain": "✋ is \"hand\" (bàn tay)."
+ },
+ {
+  "id": "ta-247",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "choice",
+  "prompt": "Which one is \"hand\"?",
+  "say": "Which one is hand?",
+  "lang": "en",
+  "options": [
+   "✋",
+   "👂",
+   "🦵",
+   "🦷"
+  ],
+  "answer": "✋",
+  "explain": "\"hand\" là bàn tay: ✋."
+ },
+ {
+  "id": "ta-248",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "match",
+  "prompt": "Match the picture and the word (nối tranh với từ):",
+  "say": "Match the pictures and the words",
+  "lang": "en",
+  "pairs": [
+   [
+    "🦷",
+    "tooth"
+   ],
+   [
+    "👃",
+    "nose"
+   ],
+   [
+    "🦵",
+    "leg"
+   ],
+   [
+    "🦶",
+    "foot"
+   ]
+  ],
+  "explain": "🦷 - tooth, 👃 - nose, 🦵 - leg, 🦶 - foot."
+ },
+ {
+  "id": "ta-249",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 1,
+  "type": "truefalse",
+  "prompt": "True or false? (Đúng hay sai?)",
+  "say": "This is a hand. True or false?",
+  "lang": "en",
+  "image": "✋",
+  "statement": "This is a hand.",
+  "answer": true,
+  "explain": "✋ is \"hand\" (bàn tay)."
+ },
+ {
+  "id": "ta-250",
+  "subject": "tieng-anh",
+  "topic": "Body - Cơ thể",
+  "level": 2,
+  "type": "fill",
+  "prompt": "Fill in the missing letter (điền chữ cái còn thiếu):",
+  "say": "Fill in the missing letter. hand",
+  "lang": "en",
+  "image": "✋",
+  "text": "ha___d",
+  "answer": "n",
+  "accept": [
+   "n",
+   "N"
+  ],
+  "options": [
+   "k",
+   "n",
+   "e",
+   "l"
+  ],
+  "explain": "The word is \"hand\"."
+ },
+ {
+  "id": "ta-251",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Gặp bạn, em nói:",
+  "say": "Gặp bạn, em nói:",
+  "lang": "vi",
+  "options": [
+   "Good night!",
+   "Stand up, please.",
+   "I'm six years old.",
+   "Hello!"
+  ],
+  "answer": "Hello!",
+  "explain": "\"Hello!\" nghĩa là \"Xin chào!\""
+ },
+ {
+  "id": "ta-252",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"Hello!\" nghĩa là gì?",
+  "say": "Hello!",
+  "lang": "en",
+  "options": [
+   "Mời ngồi xuống.",
+   "Cảm ơn!",
+   "Xin chào!",
+   "Rất vui được gặp bạn!"
+  ],
+  "answer": "Xin chào!",
+  "explain": "\"Hello!\" = \"Xin chào!\""
+ },
+ {
+  "id": "ta-253",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Lúc chia tay, em nói:",
+  "say": "Lúc chia tay, em nói:",
+  "lang": "vi",
+  "options": [
+   "Nice to meet you!",
+   "My name is Nam.",
+   "Hello!",
+   "Goodbye!"
+  ],
+  "answer": "Goodbye!",
+  "explain": "\"Goodbye!\" nghĩa là \"Tạm biệt!\""
+ },
+ {
+  "id": "ta-254",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"Goodbye!\" nghĩa là gì?",
+  "say": "Goodbye!",
+  "lang": "en",
+  "options": [
+   "Tạm biệt!",
+   "Chào buổi sáng!",
+   "Xin lỗi!",
+   "Mời đứng lên."
+  ],
+  "answer": "Tạm biệt!",
+  "explain": "\"Goodbye!\" = \"Tạm biệt!\""
+ },
+ {
+  "id": "ta-255",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Buổi sáng gặp cô giáo, em nói:",
+  "say": "Buổi sáng gặp cô giáo, em nói:",
+  "lang": "vi",
+  "options": [
+   "I'm six years old.",
+   "Hello!",
+   "Good morning!",
+   "Sorry!"
+  ],
+  "answer": "Good morning!",
+  "explain": "\"Good morning!\" nghĩa là \"Chào buổi sáng!\""
+ },
+ {
+  "id": "ta-256",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"Good morning!\" nghĩa là gì?",
+  "say": "Good morning!",
+  "lang": "en",
+  "options": [
+   "Chúc ngủ ngon!",
+   "Mời đứng lên.",
+   "Mình khoẻ, cảm ơn.",
+   "Chào buổi sáng!"
+  ],
+  "answer": "Chào buổi sáng!",
+  "explain": "\"Good morning!\" = \"Chào buổi sáng!\""
+ },
+ {
+  "id": "ta-257",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Trước khi đi ngủ, em nói:",
+  "say": "Trước khi đi ngủ, em nói:",
+  "lang": "vi",
+  "options": [
+   "Nice to meet you!",
+   "Stand up, please.",
+   "Hello!",
+   "Good night!"
+  ],
+  "answer": "Good night!",
+  "explain": "\"Good night!\" nghĩa là \"Chúc ngủ ngon!\""
+ },
+ {
+  "id": "ta-258",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"Good night!\" nghĩa là gì?",
+  "say": "Good night!",
+  "lang": "en",
+  "options": [
+   "Chúc ngủ ngon!",
+   "Mình khoẻ, cảm ơn.",
+   "Cảm ơn!",
+   "Rất vui được gặp bạn!"
+  ],
+  "answer": "Chúc ngủ ngon!",
+  "explain": "\"Good night!\" = \"Chúc ngủ ngon!\""
+ },
+ {
+  "id": "ta-259",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Được bạn cho quà, em nói:",
+  "say": "Được bạn cho quà, em nói:",
+  "lang": "vi",
+  "options": [
+   "Hello!",
+   "Thank you!",
+   "Goodbye!",
+   "Sit down, please."
+  ],
+  "answer": "Thank you!",
+  "explain": "\"Thank you!\" nghĩa là \"Cảm ơn!\""
+ },
+ {
+  "id": "ta-260",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"Thank you!\" nghĩa là gì?",
+  "say": "Thank you!",
+  "lang": "en",
+  "options": [
+   "Mời đứng lên.",
+   "Cảm ơn!",
+   "Chúc mừng sinh nhật!",
+   "Mình khoẻ, cảm ơn."
+  ],
+  "answer": "Cảm ơn!",
+  "explain": "\"Thank you!\" = \"Cảm ơn!\""
+ },
+ {
+  "id": "ta-261",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Lỡ làm rơi bút của bạn, em nói:",
+  "say": "Lỡ làm rơi bút của bạn, em nói:",
+  "lang": "vi",
+  "options": [
+   "Goodbye!",
+   "Happy birthday!",
+   "Good morning!",
+   "Sorry!"
+  ],
+  "answer": "Sorry!",
+  "explain": "\"Sorry!\" nghĩa là \"Xin lỗi!\""
+ },
+ {
+  "id": "ta-262",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"Sorry!\" nghĩa là gì?",
+  "say": "Sorry!",
+  "lang": "en",
+  "options": [
+   "Mời ngồi xuống.",
+   "Xin lỗi!",
+   "Chúc mừng sinh nhật!",
+   "Cảm ơn!"
+  ],
+  "answer": "Xin lỗi!",
+  "explain": "\"Sorry!\" = \"Xin lỗi!\""
+ },
+ {
+  "id": "ta-263",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Bạn hỏi \"How are you?\", em trả lời:",
+  "say": "Bạn hỏi \"How are you?\", em trả lời:",
+  "lang": "vi",
+  "options": [
+   "I'm fine, thank you.",
+   "Sit down, please.",
+   "Happy birthday!",
+   "Sorry!"
+  ],
+  "answer": "I'm fine, thank you.",
+  "explain": "\"I'm fine, thank you.\" nghĩa là \"Mình khoẻ, cảm ơn.\""
+ },
+ {
+  "id": "ta-264",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"I'm fine, thank you.\" nghĩa là gì?",
+  "say": "I'm fine, thank you.",
+  "lang": "en",
+  "options": [
+   "Rất vui được gặp bạn!",
+   "Mình khoẻ, cảm ơn.",
+   "Tên mình là Nam.",
+   "Cảm ơn!"
+  ],
+  "answer": "Mình khoẻ, cảm ơn.",
+  "explain": "\"I'm fine, thank you.\" = \"Mình khoẻ, cảm ơn.\""
+ },
+ {
+  "id": "ta-265",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Bạn hỏi \"What's your name?\", Nam trả lời:",
+  "say": "Bạn hỏi \"What's your name?\", Nam trả lời:",
+  "lang": "vi",
+  "options": [
+   "My name is Nam.",
+   "Good morning!",
+   "Sit down, please.",
+   "Sorry!"
+  ],
+  "answer": "My name is Nam.",
+  "explain": "\"My name is Nam.\" nghĩa là \"Tên mình là Nam.\""
+ },
+ {
+  "id": "ta-266",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"My name is Nam.\" nghĩa là gì?",
+  "say": "My name is Nam.",
+  "lang": "en",
+  "options": [
+   "Tên mình là Nam.",
+   "Chào buổi sáng!",
+   "Xin lỗi!",
+   "Mời đứng lên."
+  ],
+  "answer": "Tên mình là Nam.",
+  "explain": "\"My name is Nam.\" = \"Tên mình là Nam.\""
+ },
+ {
+  "id": "ta-267",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Bạn hỏi \"How old are you?\", em (6 tuổi) trả lời:",
+  "say": "Bạn hỏi \"How old are you?\", em (6 tuổi) trả lời:",
+  "lang": "vi",
+  "options": [
+   "Good morning!",
+   "Good night!",
+   "My name is Nam.",
+   "I'm six years old."
+  ],
+  "answer": "I'm six years old.",
+  "explain": "\"I'm six years old.\" nghĩa là \"Mình sáu tuổi.\""
+ },
+ {
+  "id": "ta-268",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"I'm six years old.\" nghĩa là gì?",
+  "say": "I'm six years old.",
+  "lang": "en",
+  "options": [
+   "Xin lỗi!",
+   "Chúc mừng sinh nhật!",
+   "Chúc ngủ ngon!",
+   "Mình sáu tuổi."
+  ],
+  "answer": "Mình sáu tuổi.",
+  "explain": "\"I'm six years old.\" = \"Mình sáu tuổi.\""
+ },
+ {
+  "id": "ta-269",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Làm quen với bạn mới, em nói:",
+  "say": "Làm quen với bạn mới, em nói:",
+  "lang": "vi",
+  "options": [
+   "I'm six years old.",
+   "Stand up, please.",
+   "Nice to meet you!",
+   "Sit down, please."
+  ],
+  "answer": "Nice to meet you!",
+  "explain": "\"Nice to meet you!\" nghĩa là \"Rất vui được gặp bạn!\""
+ },
+ {
+  "id": "ta-270",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"Nice to meet you!\" nghĩa là gì?",
+  "say": "Nice to meet you!",
+  "lang": "en",
+  "options": [
+   "Chúc mừng sinh nhật!",
+   "Chúc ngủ ngon!",
+   "Tạm biệt!",
+   "Rất vui được gặp bạn!"
+  ],
+  "answer": "Rất vui được gặp bạn!",
+  "explain": "\"Nice to meet you!\" = \"Rất vui được gặp bạn!\""
+ },
+ {
+  "id": "ta-271",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Cô giáo muốn cả lớp đứng lên, cô nói:",
+  "say": "Cô giáo muốn cả lớp đứng lên, cô nói:",
+  "lang": "vi",
+  "options": [
+   "Nice to meet you!",
+   "Sorry!",
+   "I'm fine, thank you.",
+   "Stand up, please."
+  ],
+  "answer": "Stand up, please.",
+  "explain": "\"Stand up, please.\" nghĩa là \"Mời đứng lên.\""
+ },
+ {
+  "id": "ta-272",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"Stand up, please.\" nghĩa là gì?",
+  "say": "Stand up, please.",
+  "lang": "en",
+  "options": [
+   "Mời ngồi xuống.",
+   "Rất vui được gặp bạn!",
+   "Cảm ơn!",
+   "Mời đứng lên."
+  ],
+  "answer": "Mời đứng lên.",
+  "explain": "\"Stand up, please.\" = \"Mời đứng lên.\""
+ },
+ {
+  "id": "ta-273",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Cô giáo muốn cả lớp ngồi xuống, cô nói:",
+  "say": "Cô giáo muốn cả lớp ngồi xuống, cô nói:",
+  "lang": "vi",
+  "options": [
+   "I'm fine, thank you.",
+   "Hello!",
+   "Sit down, please.",
+   "Goodbye!"
+  ],
+  "answer": "Sit down, please.",
+  "explain": "\"Sit down, please.\" nghĩa là \"Mời ngồi xuống.\""
+ },
+ {
+  "id": "ta-274",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "\"Sit down, please.\" nghĩa là gì?",
+  "say": "Sit down, please.",
+  "lang": "en",
+  "options": [
+   "Mời ngồi xuống.",
+   "Xin chào!",
+   "Tạm biệt!",
+   "Mời đứng lên."
+  ],
+  "answer": "Mời ngồi xuống.",
+  "explain": "\"Sit down, please.\" = \"Mời ngồi xuống.\""
+ },
+ {
+  "id": "ta-275",
+  "subject": "tieng-anh",
+  "topic": "Greetings - Chào hỏi",
+  "level": 2,
+  "type": "choice",
+  "prompt": "Hôm nay là sinh nhật bạn, em nói:",
+  "say": "Hôm nay là sinh nhật bạn, em nói:",
+  "lang": "vi",
+  "options": [
+   "Good night!",
+   "Happy birthday!",
+   "Nice to meet you!",
+   "I'm six years old."
+  ],
+  "answer": "Happy birthday!",
+  "explain": "\"Happy birthday!\" nghĩa là \"Chúc mừng sinh nhật!\""
+ },
+ {
+  "id": "ta-276",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word cat",
+  "lang": "en",
+  "image": "🐱",
+  "items": [
+   "c",
+   "a",
+   "t"
+  ],
+  "joiner": "",
+  "explain": "🐱 = \"cat\"."
+ },
+ {
+  "id": "ta-277",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word dog",
+  "lang": "en",
+  "image": "🐶",
+  "items": [
+   "d",
+   "o",
+   "g"
+  ],
+  "joiner": "",
+  "explain": "🐶 = \"dog\"."
+ },
+ {
+  "id": "ta-278",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word bird",
+  "lang": "en",
+  "image": "🐦",
+  "items": [
+   "b",
+   "i",
+   "r",
+   "d"
+  ],
+  "joiner": "",
+  "explain": "🐦 = \"bird\"."
+ },
+ {
+  "id": "ta-279",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word fish",
+  "lang": "en",
+  "image": "🐟",
+  "items": [
+   "f",
+   "i",
+   "s",
+   "h"
+  ],
+  "joiner": "",
+  "explain": "🐟 = \"fish\"."
+ },
+ {
+  "id": "ta-280",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word duck",
+  "lang": "en",
+  "image": "🦆",
+  "items": [
+   "d",
+   "u",
+   "c",
+   "k"
+  ],
+  "joiner": "",
+  "explain": "🦆 = \"duck\"."
+ },
+ {
+  "id": "ta-281",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word cow",
+  "lang": "en",
+  "image": "🐄",
+  "items": [
+   "c",
+   "o",
+   "w"
+  ],
+  "joiner": "",
+  "explain": "🐄 = \"cow\"."
+ },
+ {
+  "id": "ta-282",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word pig",
+  "lang": "en",
+  "image": "🐷",
+  "items": [
+   "p",
+   "i",
+   "g"
+  ],
+  "joiner": "",
+  "explain": "🐷 = \"pig\"."
+ },
+ {
+  "id": "ta-283",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word horse",
+  "lang": "en",
+  "image": "🐴",
+  "items": [
+   "h",
+   "o",
+   "r",
+   "s",
+   "e"
+  ],
+  "joiner": "",
+  "explain": "🐴 = \"horse\"."
+ },
+ {
+  "id": "ta-284",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word sheep",
+  "lang": "en",
+  "image": "🐑",
+  "items": [
+   "s",
+   "h",
+   "e",
+   "e",
+   "p"
+  ],
+  "joiner": "",
+  "explain": "🐑 = \"sheep\"."
+ },
+ {
+  "id": "ta-285",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word tiger",
+  "lang": "en",
+  "image": "🐯",
+  "items": [
+   "t",
+   "i",
+   "g",
+   "e",
+   "r"
+  ],
+  "joiner": "",
+  "explain": "🐯 = \"tiger\"."
+ },
+ {
+  "id": "ta-286",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word lion",
+  "lang": "en",
+  "image": "🦁",
+  "items": [
+   "l",
+   "i",
+   "o",
+   "n"
+  ],
+  "joiner": "",
+  "explain": "🦁 = \"lion\"."
+ },
+ {
+  "id": "ta-287",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word bear",
+  "lang": "en",
+  "image": "🐻",
+  "items": [
+   "b",
+   "e",
+   "a",
+   "r"
+  ],
+  "joiner": "",
+  "explain": "🐻 = \"bear\"."
+ },
+ {
+  "id": "ta-288",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word frog",
+  "lang": "en",
+  "image": "🐸",
+  "items": [
+   "f",
+   "r",
+   "o",
+   "g"
+  ],
+  "joiner": "",
+  "explain": "🐸 = \"frog\"."
+ },
+ {
+  "id": "ta-289",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word mouse",
+  "lang": "en",
+  "image": "🐭",
+  "items": [
+   "m",
+   "o",
+   "u",
+   "s",
+   "e"
+  ],
+  "joiner": "",
+  "explain": "🐭 = \"mouse\"."
+ },
+ {
+  "id": "ta-290",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word snake",
+  "lang": "en",
+  "image": "🐍",
+  "items": [
+   "s",
+   "n",
+   "a",
+   "k",
+   "e"
+  ],
+  "joiner": "",
+  "explain": "🐍 = \"snake\"."
+ },
+ {
+  "id": "ta-291",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word zebra",
+  "lang": "en",
+  "image": "🦓",
+  "items": [
+   "z",
+   "e",
+   "b",
+   "r",
+   "a"
+  ],
+  "joiner": "",
+  "explain": "🦓 = \"zebra\"."
+ },
+ {
+  "id": "ta-292",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word panda",
+  "lang": "en",
+  "image": "🐼",
+  "items": [
+   "p",
+   "a",
+   "n",
+   "d",
+   "a"
+  ],
+  "joiner": "",
+  "explain": "🐼 = \"panda\"."
+ },
+ {
+  "id": "ta-293",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word fox",
+  "lang": "en",
+  "image": "🦊",
+  "items": [
+   "f",
+   "o",
+   "x"
+  ],
+  "joiner": "",
+  "explain": "🦊 = \"fox\"."
+ },
+ {
+  "id": "ta-294",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word bee",
+  "lang": "en",
+  "image": "🐝",
+  "items": [
+   "b",
+   "e",
+   "e"
+  ],
+  "joiner": "",
+  "explain": "🐝 = \"bee\"."
+ },
+ {
+  "id": "ta-295",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word apple",
+  "lang": "en",
+  "image": "🍎",
+  "items": [
+   "a",
+   "p",
+   "p",
+   "l",
+   "e"
+  ],
+  "joiner": "",
+  "explain": "🍎 = \"apple\"."
+ },
+ {
+  "id": "ta-296",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word pear",
+  "lang": "en",
+  "image": "🍐",
+  "items": [
+   "p",
+   "e",
+   "a",
+   "r"
+  ],
+  "joiner": "",
+  "explain": "🍐 = \"pear\"."
+ },
+ {
+  "id": "ta-297",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word lemon",
+  "lang": "en",
+  "image": "🍋",
+  "items": [
+   "l",
+   "e",
+   "m",
+   "o",
+   "n"
+  ],
+  "joiner": "",
+  "explain": "🍋 = \"lemon\"."
+ },
+ {
+  "id": "ta-298",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word peach",
+  "lang": "en",
+  "image": "🍑",
+  "items": [
+   "p",
+   "e",
+   "a",
+   "c",
+   "h"
+  ],
+  "joiner": "",
+  "explain": "🍑 = \"peach\"."
+ },
+ {
+  "id": "ta-299",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word mango",
+  "lang": "en",
+  "image": "🥭",
+  "items": [
+   "m",
+   "a",
+   "n",
+   "g",
+   "o"
+  ],
+  "joiner": "",
+  "explain": "🥭 = \"mango\"."
+ },
+ {
+  "id": "ta-300",
+  "subject": "tieng-anh",
+  "topic": "Spelling - Đánh vần",
+  "level": 3,
+  "type": "order",
+  "prompt": "Put the letters in order to make the word (xếp chữ cái thành từ):",
+  "say": "Spell the word milk",
+  "lang": "en",
+  "image": "🥛",
+  "items": [
+   "m",
+   "i",
+   "l",
+   "k"
+  ],
+  "joiner": "",
+  "explain": "🥛 = \"milk\"."
+ }
+]

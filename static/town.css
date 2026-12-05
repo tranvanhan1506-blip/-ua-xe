@@ -1,0 +1,165 @@
+/* ---------- Trang chủ: khu phố 3D ---------- */
+body.town { display: block; height: 100vh; overflow: hidden; }
+#stage { position: fixed; inset: 0; bottom: var(--taskbar-h); }
+#stage canvas { display: block; }
+
+.town-hint, .town-flash {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: calc(100vw - 32px);
+  margin: 0;
+  z-index: 5;
+}
+.town-hint {
+  top: 70px;
+  padding: 6px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .8);
+  color: #1d3557;
+}
+.town-flash { top: 112px; }
+#stage canvas { touch-action: none; }
+
+.shop-label {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--taskbar-h) + 20px);
+  transform: translate(-50%, 10px);
+  padding: 10px 20px;
+  border-radius: 14px;
+  background: #e63946;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  opacity: 0;
+  transition: opacity .2s, transform .2s;
+  pointer-events: none;
+  z-index: 5;
+}
+.shop-label.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* Bong bóng tên khi bấm vào toà nhà */
+.name-bubble {
+  position: fixed;
+  left: 50%;
+  top: 130px;
+  transform: translateX(-50%);
+  max-width: calc(100vw - 32px);
+  padding: 14px 40px 14px 20px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+  text-align: center;
+  z-index: 6;
+}
+.name-bubble[hidden] { display: none; }
+.name-bubble button { width: auto; }
+.name-bubble .name-en {
+  border: 0;
+  border-radius: 10px;
+  padding: 6px 14px;
+  background: #e0f2fe;
+  color: #075985;
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.name-bubble .name-vi { margin-top: 6px; color: #1d3557; font-size: 17px; }
+.name-bubble .name-go {
+  display: block;
+  margin: 10px auto 0;
+  border: 0;
+  border-radius: 10px;
+  padding: 8px 16px;
+  background: #e63946;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.name-bubble .name-go[hidden] { display: none; }
+.name-bubble .name-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  border: 0;
+  background: none;
+  padding: 4px 6px;
+  font-size: 18px;
+  color: #6c757d;
+  cursor: pointer;
+}
+.name-bubble .name-close:hover { transform: none; box-shadow: none; color: #111; }
+
+/* Thả thú hoang */
+.wild-btn {
+  position: fixed;
+  left: 16px;
+  bottom: calc(var(--taskbar-h) + 16px);
+  width: auto;
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #f4a261, #e76f51);
+  font-size: 17px;
+  z-index: 6;
+}
+.wild-panel {
+  position: fixed;
+  left: 16px;
+  bottom: calc(var(--taskbar-h) + 70px);
+  width: min(560px, calc(100vw - 32px));
+  max-height: 55vh;
+  overflow: auto;
+  padding: 12px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .2);
+  z-index: 6;
+}
+.wild-panel[hidden] { display: none; }
+.wild-panel header { position: relative; margin-bottom: 8px; padding-right: 30px; color: #1d3557; }
+.wild-panel .wild-close {
+  position: absolute; top: -4px; right: 0; width: auto; padding: 4px 8px;
+  background: none; color: #6c757d; font-size: 18px;
+}
+.wild-panel .wild-close:hover { transform: none; box-shadow: none; color: #111; }
+.wild-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+.wild-group { margin: 12px 0 8px; font-size: 15px; color: #1d3557; }
+.wild-item {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  width: auto; padding: 8px 4px; border: 2px solid transparent; border-radius: 12px;
+  background: #f1f5f9; color: #1d3557; font-size: 14px; font-weight: 600;
+}
+.wild-item small { color: #6c757d; font-weight: 400; font-size: 12px; }
+.wild-item .wild-emoji { font-size: 28px; line-height: 1.1; }
+.wild-item:hover { box-shadow: none; transform: translateY(-1px); background: #e2e8f0; }
+.wild-item.on { border-color: #e76f51; background: #fff1e6; }
+.wild-hint {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--taskbar-h) + 20px);
+  transform: translateX(-50%);
+  max-width: calc(100vw - 32px);
+  padding: 8px 16px;
+  border-radius: 12px;
+  background: #e76f51;
+  color: #fff;
+  font-weight: 700;
+  z-index: 6;
+}
+.wild-hint[hidden] { display: none; }
+
+/* Nút đặt lại bản đồ */
+.reset-btn {
+  position: fixed;
+  right: 16px;
+  bottom: calc(var(--taskbar-h) + 16px);
+  width: auto;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .9);
+  color: #1d3557;
+  font-size: 14px;
+  z-index: 6;
+}
+.reset-btn:hover { background: #fff; box-shadow: 0 4px 12px rgba(0, 0, 0, .15); transform: none; }

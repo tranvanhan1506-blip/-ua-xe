@@ -1,0 +1,19 @@
+/* ---------- Trang thư viện câu hỏi (/cau-hoi) ---------- */
+body.questions-page {
+  display: block;
+  overflow: auto;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #e0f7fa 0%, #fff8e1 100%);
+}
+.qp { max-width: 760px; margin: 0 auto; padding: 76px 16px calc(var(--taskbar-h, 64px) + 24px); }
+.qp h1 { margin: 0 0 10px; font-size: 26px; color: #1d3557; }
+.qp-filters { margin-bottom: 16px; padding: 14px 16px; border-radius: 16px; background: rgba(255, 255, 255, .85); }
+.qp-row { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.qp-row + .qp-row { margin-top: 10px; }
+.qp-row label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #6c757d; }
+.qp-row select { padding: 6px 8px; border: 2px solid #dee2e6; border-radius: 10px; font-size: 15px; }
+.qp-nav button { width: auto; padding: 8px 14px; font-size: 15px; }
+.qp-nav #q-pos { min-width: 70px; text-align: center; font-weight: 700; color: #1d3557; }
+.qp-score { margin-left: auto; color: #1d3557; }
+.qp-id { color: #adb5bd; font-size: 12px; text-align: right; }
+.qp-empty { padding: 30px; text-align: center; color: #6c757d; background: #fff; border-radius: 16px; }

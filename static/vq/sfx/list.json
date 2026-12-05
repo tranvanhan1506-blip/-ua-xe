@@ -1,0 +1,163 @@
+{
+"slash": [
+"slash_0.mp3",
+"slash_1.mp3",
+"slash_2.mp3",
+"slash_3.mp3",
+"slash_4.mp3",
+"slash_5.mp3"
+],
+"slashHeavy": [
+"slashHeavy_0.mp3",
+"slashHeavy_1.mp3",
+"slashHeavy_2.mp3",
+"slashHeavy_3.mp3",
+"slashHeavy_4.mp3",
+"slashHeavy_5.mp3",
+"slashHeavy_6.mp3"
+],
+"hit": [
+"hit_0.mp3",
+"hit_1.mp3",
+"hit_2.mp3",
+"hit_3.mp3",
+"hit_4.mp3"
+],
+"dash": [
+"dash_0.mp3",
+"dash_1.mp3",
+"dash_2.mp3"
+],
+"wind": [
+"wind_0.mp3",
+"wind_1.mp3",
+"wind_2.mp3"
+],
+"slam": [
+"slam_0.mp3",
+"slam_1.mp3",
+"slam_2.mp3",
+"slam_3.mp3",
+"slam_4.mp3"
+],
+"blood": [
+"blood_0.mp3",
+"blood_1.mp3",
+"blood_2.mp3",
+"blood_3.mp3"
+],
+"charge": [
+"charge_0.mp3",
+"charge_1.mp3",
+"charge_2.mp3"
+],
+"ultimate": [
+"ultimate_0.mp3",
+"ultimate_1.mp3"
+],
+"fire": [
+"fire_0.mp3",
+"fire_1.mp3",
+"fire_2.mp3",
+"fire_3.mp3",
+"fire_4.mp3",
+"fire_5.mp3",
+"fire_6.mp3"
+],
+"ice": [
+"ice_0.mp3",
+"ice_1.mp3",
+"ice_2.mp3",
+"ice_3.mp3",
+"ice_4.mp3"
+],
+"growl": [
+"growl_0.mp3",
+"growl_1.mp3",
+"growl_2.mp3",
+"growl_3.mp3",
+"growl_4.mp3",
+"growl_5.mp3",
+"growl_6.mp3",
+"growl_7.mp3",
+"growl_8.mp3",
+"growl_9.mp3",
+"growl_10.mp3",
+"growl_11.mp3",
+"growl_12.mp3"
+],
+"roar": [
+"roar_0.mp3",
+"roar_1.mp3",
+"roar_2.mp3",
+"roar_3.mp3",
+"roar_4.mp3",
+"roar_5.mp3",
+"roar_6.mp3",
+"roar_7.mp3",
+"roar_8.mp3"
+],
+"swipe": [
+"swipe_0.mp3",
+"swipe_1.mp3",
+"swipe_2.mp3",
+"swipe_3.mp3",
+"swipe_4.mp3"
+],
+"die": [
+"die_0.mp3",
+"die_1.mp3",
+"die_2.mp3",
+"die_3.mp3",
+"die_4.mp3",
+"die_5.mp3"
+],
+"thud": [
+"thud_0.mp3",
+"thud_1.mp3",
+"thud_2.mp3",
+"thud_3.mp3",
+"thud_4.mp3"
+],
+"coin": [
+"coin_0.mp3",
+"coin_1.mp3",
+"coin_2.mp3",
+"coin_3.mp3"
+],
+"explosion": [
+"explosion_0.mp3"
+],
+"step": [
+"step_0.mp3",
+"step_1.mp3",
+"step_2.mp3",
+"step_3.mp3",
+"step_4.mp3"
+],
+"stepGrass": [
+"stepGrass_0.mp3",
+"stepGrass_1.mp3",
+"stepGrass_2.mp3",
+"stepGrass_3.mp3",
+"stepGrass_4.mp3"
+],
+"amb_birds": [
+"amb_birds.mp3"
+],
+"amb_wind": [
+"amb_wind.mp3"
+],
+"amb_river": [
+"amb_river.mp3"
+],
+"amb_crowd": [
+"amb_crowd.mp3"
+],
+"music_calm": [
+"music_calm.mp3"
+],
+"music_war": [
+"music_war.mp3"
+]
+}
