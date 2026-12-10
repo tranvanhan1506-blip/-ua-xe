@@ -3,8 +3,10 @@
 // Trình duyệt có thể chặn tự nói khi chưa tương tác -> chờ lần bấm/gõ phím đầu tiên rồi nói.
 document.addEventListener("DOMContentLoaded", () => {
   const greetEl = document.querySelector("[data-greet]");
-  if (!greetEl || !("speechSynthesis" in window)) return;
+  if (!greetEl) return;
   const text = `Hello, ${greetEl.dataset.greet}!`;
+  if (window.AndroidTTS) { speak(text); return; }        // bản APK: giọng Android, không bị chặn tự nói
+  if (!("speechSynthesis" in window)) return;
   const utter = speak(text);
   let started = false;
   utter.onstart = () => { started = true; };

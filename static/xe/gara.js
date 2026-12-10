@@ -131,7 +131,34 @@ function style() {
 .g-slot.ok { border-color: #ffd43b; border-style: solid; box-shadow: 0 0 16px #ffd43b; }
 .g-slot.no { opacity: .35; }
 .g-slot .g-x { position: absolute; top: 2px; right: 4px; border: 0; background: none; color: #ff8787; font-size: 15px; cursor: pointer; }
-.g-ghost { position: fixed; z-index: 200; pointer-events: none; background: #1c7ed6; color: #fff; padding: 6px 10px; border-radius: 10px; font-weight: 700; font-size: 14px; box-shadow: 0 8px 20px rgba(0,0,0,.4); transform: translate(-50%, -120%); }`;
+.g-ghost { position: fixed; z-index: 200; pointer-events: none; background: #1c7ed6; color: #fff; padding: 6px 10px; border-radius: 10px; font-weight: 700; font-size: 14px; box-shadow: 0 8px 20px rgba(0,0,0,.4); transform: translate(-50%, -120%); }
+/* ĐIỆN THOẠI XOAY NGANG (cao ~390 px): bảng cũ chỉ còn ~250 px, tiêu đề + nút chiếm hết -> lưới món cao 0, không thấy gì để chọn.
+   Gọn lại: bảng cao gần hết màn (đè lên thanh tác vụ), chữ nhỏ, bỏ dòng ghi công, ô lắp thấp. Thẻ cho vuốt dọc để cuộn danh sách. */
+.g-card { touch-action: pan-y; }
+@media (max-height: 560px) {
+  .gara { top: 6px; bottom: 6px; right: 6px; width: min(430px, 50vw); border-radius: 14px; }
+  .gara h2 { padding: 6px 12px 0; font-size: 15px; }
+  .gara .g-coins { font-size: 14px; }
+  .gara .g-tabs, .gara .g-filt { padding: 3px 8px; gap: 4px; }
+  .gara .g-tabs button { padding: 4px 9px; font-size: 13px; }
+  .gara .g-filt button { padding: 2px 7px; font-size: 16px; }
+  .gara .g-msg { min-height: 0; padding: 0 10px; font-size: 12px; }
+  .gara .g-pv { margin: 2px 8px 4px; padding: 5px 8px; font-size: 12px; }
+  .gara .g-pv button { padding: 5px 9px; font-size: 13px; }
+  .gara .g-grid { padding: 2px 8px 8px; gap: 6px; min-height: 90px; }
+  .g-card { padding: 5px 7px; }
+  .g-card .g-top { font-size: 12.5px; }
+  .g-card .g-ic { font-size: 18px; }
+  .g-card .g-d { font-size: 10.5px; }
+  .gara .g-credit { display: none; }
+  .gara .g-done { margin: 0 8px 8px; padding: 7px; font-size: 15px; border-radius: 10px; }
+  .g-slots { left: 6px; bottom: 6px; right: calc(min(430px, 50vw) + 14px); gap: 4px; }
+  .g-slot { min-height: 54px; padding: 3px; border-radius: 10px; }
+  .g-slot b { font-size: 18px; }
+  .g-slot .g-sn { font-size: 9.5px; }
+  .g-slot .g-in { font-size: 10px; }
+  .g-slot .g-x { font-size: 13px; top: 0; right: 2px; }
+}`;
   document.head.append(s);
 }
 const hex = (n) => "#" + n.toString(16).padStart(6, "0");
@@ -178,7 +205,7 @@ export function openGarage({ carKey, carName = "", coins = () => 0, spend, onCha
     if (r && r.ok) {
       own.add(it.id); write(K_OWN, [...own]);
       if (pv === it.id) { equip(it.id); say(`Đã mua và lắp ${it.name}!`); return; }      // mua từ thanh xem thử: lắp luôn
-      say(`Đã mua ${it.name} - kéo vào ô ${SLOTS.find((s) => s.key === it.slot).icon} để lắp`);
+      say(`Đã mua ${it.name} - sang 🎒 Kho đồ bấm Lắp (hoặc kéo vào ô ${SLOTS.find((s) => s.key === it.slot).icon})`);
     }
     else say("Không mua được, thử lại nhé.");
     draw();
@@ -259,6 +286,7 @@ export function openGarage({ carKey, carName = "", coins = () => 0, spend, onCha
       };
       const up = (ev) => {
         removeEventListener("pointermove", mv); removeEventListener("pointerup", up); removeEventListener("pointercancel", up);
+        if (ev.type === "pointercancel") { if (ghost) { ghost.remove(); draw(); } return; }   // điện thoại: ngón tay vuốt cuộn danh sách -> không chọn, không lắp
         if (!ghost) { if (!fromSlot) { sel = sel === id ? null : id; preview(id); } return; }   // chạm thẻ: chọn + xem thử
         ghost.remove();
         const t = document.elementFromPoint(ev.clientX, ev.clientY), slot = t && t.closest(".g-slot");

@@ -2,7 +2,9 @@
 //   speak("Elephant")              -> giọng tiếng Anh
 //   speak("Ba cộng bốn", "vi-VN")  -> giọng tiếng Việt (nếu máy có cài giọng tiếng Việt)
 //   speakSeq([["Turn left", "en-US"], ["Rẽ trái", "vi-VN"]])  -> đọc lần lượt nhiều câu (tiếng Anh rồi tiếng Việt...)
+//   Trong bản APK (WebView không có giọng đọc) -> dùng giọng Android qua window.AndroidTTS (tools/apk/MainActivity.java)
 function speak(text, lang = "en-US", { queue = false } = {}) {
+  if (window.AndroidTTS) { window.AndroidTTS.speak(String(text), lang, !!queue); return {}; }
   if (!("speechSynthesis" in window)) return;
   if (!queue) speechSynthesis.cancel();
   const utter = new SpeechSynthesisUtterance(text);
@@ -16,6 +18,7 @@ function speak(text, lang = "en-US", { queue = false } = {}) {
 }
 
 function speakSeq(parts) {
+  if (window.AndroidTTS) { window.AndroidTTS.stop(); parts.forEach(([text, lang]) => speak(text, lang, { queue: true })); return; }
   if (!("speechSynthesis" in window)) return;
   speechSynthesis.cancel();
   parts.forEach(([text, lang]) => speak(text, lang, { queue: true }));
